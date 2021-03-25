@@ -2,7 +2,7 @@
 This will be the main documentation i will be updating throughout the semester as i document my work.
 
 ## History
-* **Week of 22-28th March**
+* **Week of March 22-28th**
 
     | Type Of Work | Task | Duration
     | :---: | --- | --- |
