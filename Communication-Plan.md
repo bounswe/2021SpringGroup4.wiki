@@ -1,5 +1,3 @@
-# Communication Plan 
-
 ## One Time Meetings
 
 | Attenders  | Platform | Agenda | When |
