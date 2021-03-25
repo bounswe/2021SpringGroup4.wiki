@@ -1,6 +1,7 @@
 ## Description
 This will be the main documentation i will be updating throughout the semester as i document my work.
 
+## History
 * **Week of 22-28 March**
 
     | Type Of Work | Task | Duration
