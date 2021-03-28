@@ -11,4 +11,4 @@ Feel free to contact me !
 
 Mail: yagmur.selek@boun.edu.tr
 
-My weekly effort Page: https://github.com/bounswe/2021SpringGroup4.wiki.git
+My weekly effort Page: https://github.com/bounswe/2021SpringGroup4/wiki/Ya%C4%9Fmur-Selek-Weekly-Effort-Page
