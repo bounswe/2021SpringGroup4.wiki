@@ -1,10 +1,16 @@
-## One Time Meetings
+## First Meeting
 
-| Attenders  | Platform | Agenda | When |
-| ------------- | ------------- | ------------- | ------------- |
-| Everyone  | Zoom  |  Setting up and initial planning | March 25th, at 9.30 pm |
+| Platform📲  | Attenders👤 | Agenda📋 | Time⏰ |
+| :-------------: | :-------------: | :-------------: | :-------------: |
+| Zoom  | Everyone  |  Initial planning, First improvements of GitHub repository | March 25th, at 9.30 pm |
 
-## Weekly Meetings
-| Attenders  | Platform | Agenda | When |
-| ------------- | ------------- | ------------- | ------------- |
-| Everyone  | Zoom  |  Discussion and Feedback | TBA |
+## General Communication
+
+Our group communication is provided as follows:
+
+| Platform📲  | Attenders👤 | Agenda📋 | Time⏰ |
+| :-----------: | :-------------: | :-------------: | :-------------: |
+| WhatsApp | Everyone | Quick discussion | Anytime |
+| Slack | Everyone | Quick discussion | Anytime |
+| Zoom  | Everyone  |  Weekly update | TBA |
+| GitHub | Everyone | General information of project, Documentation of work and effort | Anytime |
