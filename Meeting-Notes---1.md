@@ -54,6 +54,7 @@
 
 # 7. First Meeting Photo
   We took a photo to immortalize our first meeting.
+![grup4foto](https://user-images.githubusercontent.com/52867310/112771021-4d06fc00-9032-11eb-81f0-05cf696dbd8c.jpeg)
 
 
 
