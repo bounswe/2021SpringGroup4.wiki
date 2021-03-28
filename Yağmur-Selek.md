@@ -9,4 +9,5 @@ My current interest is to survive.
 
 Feel free to contact me !
 
-yagmur.selek@boun.edu.tr
+mail: yagmur.selek@boun.edu.tr
+My weekly effort Page: https://github.com/bounswe/2021SpringGroup4.wiki.git
