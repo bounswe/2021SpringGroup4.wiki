@@ -1,4 +1,4 @@
-# Week1 23-29 March
+# First Week 23-29 March
 ***
 Learning about github
 (type of work = Exploration)
