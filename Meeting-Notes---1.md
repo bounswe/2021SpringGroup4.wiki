@@ -52,7 +52,8 @@
 | 11            | Create personal wiki pages, document personal efforts | everyone | 29.03.2021, 23.59 | 
 
 
-
+# 7. First Meeting Photo
+  We took a photo to immortalize our first meeting.
 
 
 
