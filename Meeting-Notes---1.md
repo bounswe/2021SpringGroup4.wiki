@@ -44,11 +44,11 @@
 | 3             | Creating the Slack Server  | Tolga Kerimoğlu | Already Done |
 | 4             | Creating the Slack Server  | Tolga Kerimoğlu | Already Done |
 | 5             | Meeting notes | Yağmur Selek | 29.03.2021, 23.59 |
-| 6             | Editing Slack Channels | Berkay Gümüş, Salih Furkan Akkurt | time ? |
-| 7             | Summarize git research, Git For Ages 4 And Up | Muhammed İrfan Bozkurt | time ?|
-| 8             | Keep track of git repository research | İhsan Mert Atalay | time ?|
-| 9             | Find some useful label ideas and decide appropriate colors for them | Yiğit Sarıoğlu, Mehmet Hilmi Dündar | Time ? |
-| 10            | Study about git, Discover github repositories and post them to slack, document personal efforts | everyone | Time ? | 
+| 6             | Editing Slack Channels | Berkay Gümüş, Salih Furkan Akkurt | 29.03.2021, 23.59 |
+| 7             | Summarize git research, Git For Ages 4 And Up | Muhammed İrfan Bozkurt | 29.03.2021, 23.59|
+| 8             | Keep track of git repository research | İhsan Mert Atalay | 29.03.2021, 23.59|
+| 9             | Find some useful label ideas and decide appropriate colors for them | Yiğit Sarıoğlu, Mehmet Hilmi Dündar | 29.03.2021, 23.59 |
+| 10            | Study about git, Discover github repositories and post them to slack, document personal efforts | everyone | 29.03.2021, 23.59 | 
 
 
 
