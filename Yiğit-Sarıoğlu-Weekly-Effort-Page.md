@@ -1,5 +1,5 @@
 # Description
-This page shows my personal efforts and works throughout the semester. And each week it will updated.
+This page shows my personal efforts and works throughout the semester. And it will be updated every week.
 
 # History
 **1.st Week [22-30 March 2021]**
