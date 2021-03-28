@@ -40,15 +40,18 @@
 | Task No       | Task          | Main Responsible | Due Date |
 | ------------- | ------------- | ------------- | ------------- |
 | 1             | Modifying the README from our repository and wiki homepage| Tolga Kerimoğlu | Already Done |
-| 2             | Communication Plan |  Ece Dilara Aslan | 02.04.2021, 23.59|
+| 2             | Edit and beautify the Communication Plan wiki page |  Ece Dilara Aslan | 02.04.2021, 23.59|
 | 3             | Creating the Slack Server  | Tolga Kerimoğlu | Already Done |
-| 4             | Creating the Slack Server  | Tolga Kerimoğlu | Already Done |
+| 4             | Creating the issues  | Tolga Kerimoğlu, Ece Dilara Aslan | 28.03.2021 |
 | 5             | Meeting notes | Yağmur Selek | 29.03.2021, 23.59 |
 | 6             | Editing Slack Channels | Berkay Gümüş, Salih Furkan Akkurt | 29.03.2021, 23.59 |
-| 7             | Summarize git research, Git For Ages 4 And Up | Muhammed İrfan Bozkurt | 29.03.2021, 23.59|
-| 8             | Keep track of git repository research | İhsan Mert Atalay | 29.03.2021, 23.59|
+| 7             | Summarize git research, Put together a Git reference | Muhammed İrfan Bozkurt | 29.03.2021, 23.59|
+| 8             | Keep track of git repository research, summarize everyone's research on GitHub repos | İhsan Mert Atalay | 29.03.2021, 23.59|
 | 9             | Find some useful label ideas and decide appropriate colors for them | Yiğit Sarıoğlu, Mehmet Hilmi Dündar | 29.03.2021, 23.59 |
-| 10            | Study about git, Discover github repositories and post them to slack, document personal efforts | everyone | 29.03.2021, 23.59 | 
+| 10            | Study and learn about git, Discover github repositories and post them to slack | everyone | 29.03.2021, 23.59 | 
+| 11            | Create personal wiki pages, document personal efforts | everyone | 29.03.2021, 23.59 | 
+
+
 
 
 
