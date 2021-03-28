@@ -1,0 +1,1 @@
+I am studying computer engineering at Boğaziçi University. I am interested in NLP. Email: salihfurqan@gmail.com 
