@@ -3,13 +3,13 @@ This page carries the intention to help out team members on how to use git with 
 
 
 
-	init 		:	after you cd to the folder on which you want to use git, simply "git init"
+	# init 		:	after you cd to the folder on which you want to use git, simply "git init"
 				for git to create a /.git folder to initialize an empty Git repository.
 				This isn't talking to anybody else, no connection required, just a folder system
 				for git to work. You can put anything in it.
 
 
-	clone 		:	used to target an existing repository and create a clone, or copy of the target 
+	# clone 	:	used to target an existing repository and create a clone, or copy of the target 
 				repository.. 
 
 				Target repo can be local or remote.
@@ -110,8 +110,8 @@ This page carries the intention to help out team members on how to use git with 
 
 	branch 		-->		check out 		-->		edit	  -->	  test     -->    add 
 	feature				feature                                     													 
-                                                                                                   |		   |
-												   |	         |					                    
+                                                                                                   |             |
+												   |             |					                    
 
   	merge         <--		check out		<--		test	  <--	  merge	   <--	 commit   
        feature			        master					                  master
