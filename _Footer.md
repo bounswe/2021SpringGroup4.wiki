@@ -1,8 +1,0 @@
-* **Week of March 22-28th**
-
-    | Type Of Work | Task | Duration
-    | :---: | --- | --- |
-    | `Study` | Git tutorial "Git For Ages 4 and Up" | ~ 2 hours |
-    | `Documentation`| Created a summary for casual Git usage | ~ 1 hour |
-    | `Meeting` | Attended the group's first meeting | 1 hour |
-    | `Documentation` | Created this page and my personal wiki page | 15 minutes |
