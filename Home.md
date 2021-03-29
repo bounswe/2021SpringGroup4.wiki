@@ -1,1 +1,24 @@
-Welcome to the 2021SpringGroup4 wiki!
+# Welcome to the 2021 Spring Group4 Wiki! 
+
+## About Us
+
+We are Computer Engineering Students in Boğaziçi University who take CMPE 352 course in Spring 2021 semester.
+
+## Members
+
+* [Salih Furkan Akkurt](https://github.com/bounswe/2021SpringGroup4/wiki/Salih-Furkan-Akkurt)
+* [Ece Dilara Aslan](https://github.com/bounswe/2021SpringGroup4/wiki/Ece-Dilara-Aslan)
+* [İhsan Mert Atalay](https://github.com/bounswe/2021SpringGroup4/wiki/%C4%B0hsan-Mert-Atalay)
+* [Muhammed İrfan Bozkurt](https://github.com/bounswe/2021SpringGroup4/wiki/Muhammed-Irfan-Bozkurt)
+* Mehmet Hilmi Dündar
+* [Berkay Gümüş](https://github.com/bounswe/2021SpringGroup4/wiki/Berkay-G%C3%BCm%C3%BC%C5%9F)
+* [Tolga Kerimoğlu](https://github.com/bounswe/2021SpringGroup4/wiki/Tolga-Kerimo%C4%9Flu)
+* [Yiğit Sarıoğlu](https://github.com/bounswe/2021SpringGroup4/wiki/Yi%C4%9Fit-Sar%C4%B1o%C4%9Flu)
+* [Yağmur Selek](https://github.com/bounswe/2021SpringGroup4/wiki/Ya%C4%9Fmur-Selek)
+
+## Communication Plan
+Plans and methods to communicate with each other : [Communication Plan](https://github.com/bounswe/2021SpringGroup4/wiki/Communication-Plan)
+
+## Meeting Notes
+You can reach our meeting notes with link below.
+* [Meeting Notes 1 - 26/03/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---1)
