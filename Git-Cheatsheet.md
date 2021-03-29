@@ -114,7 +114,7 @@ This page carries the intention to help out team members on how to use git with 
 												   |              |					                    
 
   	merge         <--		check out		<--		test	  <--	  merge	   <--	 commit   
-    feature			    master		    		                  master
+    feature			        master		    		                         master
 
 
 	log		:	Displays a history of commits, which can be detailed with additional
