@@ -9,5 +9,6 @@ Repos:
 mpv-player: I liked that they put together many useful user-made scripts together under wiki. Also that they have a page 'stuff to do' for those interested in helping the project.  
 
 **Week 2, 29 mar:** (to be done)  
-Created some Slack Channels, type:logistic, 29 mar, 20m
-Skimmed through and edited 'git cheatsheet' on our wiki, type:study, 29 mar, 30m
+Created some Slack Channels, type:logistic, 29 mar, 20m  
+Skimmed through and edited 'git cheatsheet' on our wiki, type:study, 29 mar, 30m  
+
