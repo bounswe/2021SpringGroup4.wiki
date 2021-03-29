@@ -1,10 +1,12 @@
-# Welcome to the 2021 Spring Group4 Wiki! 
+# 🥇 Welcome to the 2021 Spring Group4 Wiki! 
 
-## About Us
+## 💯 About Us
 
 We are Computer Engineering Students in Boğaziçi University who take CMPE 352 course in Spring 2021 semester.
 
-## Members
+<img src="https://user-images.githubusercontent.com/52867310/112771021-4d06fc00-9032-11eb-81f0-05cf696dbd8c.jpeg" width="800" height="450">
+
+## 🔢  Members
 
 * [Salih Furkan Akkurt](https://github.com/bounswe/2021SpringGroup4/wiki/Salih-Furkan-Akkurt)
 * [Ece Dilara Aslan](https://github.com/bounswe/2021SpringGroup4/wiki/Ece-Dilara-Aslan)
