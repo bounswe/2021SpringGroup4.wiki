@@ -8,7 +8,9 @@ This page shows my personal efforts and works throughout the semester. And it wi
 | ------------- | ------------- | ------------- |
 | Attended to group first meeting on zoom  | 1 hour     |  Organization  | 
 | Created Personal wiki page              | 20 minutes  |  Documentation  | 
-| Created Effort documentation wiki page  | 40 minutes  |  Documentation  | 
+| Created Effort documentation wiki page  | 20 minutes  |  Documentation  | 
+| Edited wiki home page                   | 30 minutes  |  Documentation  | 
+| Edited wiki sidebar                     | 30 minutes  |  Documentation  |
 | Research new label ideas for issues     | 1 hours     |     Research  | 
 | Github Repo Research                    | 2 hours     |     Research | 
 | Study git as a version management system    | 1 hours  |  Study | 
