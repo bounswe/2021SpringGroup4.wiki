@@ -1,4 +1,4 @@
-This page carries the intention to help out team members on how to use git with basic commands & tricks. It's subject to updates.
+This page carries the intention to help out team members on how to use git with basic commands & tricks. It's subject to updates via editing.
 
 
 
@@ -111,7 +111,7 @@ This page carries the intention to help out team members on how to use git with 
 	branch 		-->		check out 		-->		edit	  -->	  test     -->    add 
 	feature				feature                                     													 
                                                                                                    |		   |
-												   |	           |					                    
+												   |	         |					                    
 
   	merge         <--		check out		<--		test	  <--	  merge	   <--	 commit   
        feature			        master					                  master
