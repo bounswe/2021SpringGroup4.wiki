@@ -1,4 +1,4 @@
-Welcome to my personal wiki page,
+Welcome to my personal wiki page 
 
 ## About me
 
