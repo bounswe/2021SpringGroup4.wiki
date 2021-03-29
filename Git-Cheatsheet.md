@@ -21,7 +21,7 @@ This page carries the intention to help out team members on how to use git with 
 				it'll clone all the git subsystem of that repo including branches, every single
 				commit, where the head was, etc.
 
-				ex: "git clone URL <localrepo>" clones repo in URL into given local repo
+				ex: "git clone URL <local_repo>" clones repo in URL into given local repo
 
 	status  	:	Shows you how different you are from the current version of the project on git 
 				servers.. 
@@ -59,7 +59,7 @@ This page carries the intention to help out team members on how to use git with 
 	exists being ready to push. Add just adds more files on top of it, doing what it always does.
 	  This means commit and add work in a cycle until the contributor pushes the changes.
 
-	- Every "add" is unqiue with its ID, hence, every "commit" is unique in a repository.
+	- Every "add" is unique with its ID, hence, every "commit" is unique in a repository.
 
 	- Once you commit, the commit object is immutable and never changes.
 
@@ -74,10 +74,10 @@ This page carries the intention to help out team members on how to use git with 
 				ex: "git branch" 				will list you all branches in your repo.
 				    "git branch <branch>" 		        will create a new branch called <branch>.
 										won't check out the newly created branch.
-				    "git branch -d <branch>"                    will safely delete spesific branch, meaning it 
+				    "git branch -d <branch>"                    will safely delete specific branch, meaning it 
                                                                                 will prevent deletion in case there are unmerged 
                                                                                 changes.
-				    "-m"					will rename your branch.
+				    "git branch -m <new_name>"			will rename your branch.
 
 	checkout	:	Allows you to switch between branches, so your next change/push will affect 
 				the branch/line of development of your choosing.
@@ -92,7 +92,7 @@ This page carries the intention to help out team members on how to use git with 
 
 				Say you're working with 2 branches: master and feature. Once you check out feature,
 				then you commit some changes, the newly created commit object will only advance
-				the feature branch/tag. Those changes won't be commited, hence won't be pushed on
+				the feature branch/tag. Those changes won't be committed, hence won't be pushed on
 				the master branch.
 
 
@@ -103,8 +103,8 @@ This page carries the intention to help out team members on how to use git with 
 	  When you checkout to a new branch, or to an existing branch, HEAD will point the new one.
 
 	- What is "staging"? When you "add" a file to your local repo, the git now knows what changes
-	occured.. That's basically what staging is.
-	  These changes take affect when you acutally "commit" the ch anges to an object file. 
+	occurred.. That's basically what staging is.
+	  These changes take affect when you actually "commit" the changes to an object file. 
 
 	- A typical git workflow would look like this:
 
@@ -121,7 +121,7 @@ This page carries the intention to help out team members on how to use git with 
 				flags like "--all", "--decorate", "--pretty"...
 
 	merge		:	Most common use is to merge two different branches into one common history.
-				Git will find the LCA of two branches, and considering all the commited
+				Git will find the LCA of two branches, and considering all the committed
 				changes for these branches, and unify them as one node in the development
 				tree..
 
@@ -170,7 +170,7 @@ This page carries the intention to help out team members on how to use git with 
 	Now git doesn't have to create a new commit object, it already did it!
 	  No more tests are necessary. Your lowest node in development tree has to work.
 
-	- So far we haven't dealth with remote computers, but only worked on our local. Only way git allows
+	- So far we haven't dealt with remote computers, but only worked on our local. Only way git allows
 	you to interact with remote systems are the commands "push", "pull", "fetch" (and "clone").
 
 
@@ -186,7 +186,7 @@ This page carries the intention to help out team members on how to use git with 
 				So "origin" means your repo's lastly updated version as a working tree in the
 				remote server.
 
-				when you go "origin/branchname", you mean the branch named branchname in the
+				when you go "origin/branch_name", you mean the branch named branch_name in the
 				remote clone of your repository.
 
 				ex: "git push origin master" to push your master into origin.
@@ -197,6 +197,6 @@ This page carries the intention to help out team members on how to use git with 
 				is downloaded, git pull will enter a merge workflow. A new merge commit will 
 				be-created and HEAD updated to point at the new commit.
 
-				When you're locally developing your project, but some pushes occured since you
+				When you're locally developing your project, but some pushes occurred since you
 				last pulled, git pull will download the new content and "merge" with your
 				local changes.
