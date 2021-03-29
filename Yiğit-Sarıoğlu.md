@@ -8,3 +8,4 @@ It's me Yiğit, I am currently a Computer Engineering student (3rd year) at Boga
 
 See you soon ! 👍 
  
+![](https://media.giphy.com/media/JpBJrf5Z5XWO3o7Tf0/giphy.gif)
