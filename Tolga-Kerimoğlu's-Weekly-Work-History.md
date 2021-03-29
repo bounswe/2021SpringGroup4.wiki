@@ -10,5 +10,5 @@ This will be the main documentation i will be updating throughout the semester a
     | `Organization`| Created the (very cool) readme file, initialized the wiki and created the Slack server | 30 minutes |
     | `Moderation`<br/> `Meeting` | Attended and moderated the group's first meeting | 1 hour |
     | `Organization` | Created and assigned issues for each task discussed in the weekly meeting with proper labels and descriptions | 1.5 hours |
-    | `Documentation` | Created this page and my personal wiki page | 15 minutes |
+    | `Documentation` | Created this page and [my personal wiki page](https://github.com/bounswe/2021SpringGroup4/wiki/Tolga-Kerimo%C4%9Flu) | 15 minutes |
     | `Documentation` | Created a [wiki page](https://github.com/bounswe/2021SpringGroup4/wiki/Tolga-Kerimo%C4%9Flu's-Favorite-Repositories) documenting my favorite repositories | 1 hour |
