@@ -50,6 +50,8 @@ This page carries the intention to help out team members on how to use git with 
 	commit		:	Creates a "commit object" out of your local repo, and includes the ID and the tags
 				given by add. 
 
+				A commit's ID can be referred to with some starting digits of its complete ID if it distinguishes it from others.
+
 				This commit object is ready to be pushed onto the server.
 
 				ex: "git commit" or "git commit -m 'commit message'"
@@ -121,18 +123,18 @@ This page carries the intention to help out team members on how to use git with 
 				flags like "--all", "--decorate", "--pretty"...
 
 	merge		:	Most common use is to merge two different branches into one common history.
-				Git will find the LCA of two branches, and considering all the committed
+				Git will find the LCA (lowest common ancestor) of two branches, and considering all the committed
 				changes for these branches, and unify them as one node in the development
 				tree..
 
-				should git encounters a piece of data that is changed in both histories it 
+				should git encounter a piece of data that is changed in both histories it 
 				will be unable to automatically combine them. This scenario is a version control 
-				conflict and Git will need user intervention to continue. 
+				conflict and git will need user intervention to continue. 
 
 				merge will also merge the different commit objects of branches into one, and will
 				move the head pointer to the newly merged development node.
 
-				ex: # Start a new feature
+				ex:     # Start a new feature
 					git checkout new-feature master		        //create new branch
 					# Edit some files
 					git add <file>
@@ -150,7 +152,7 @@ This page carries the intention to help out team members on how to use git with 
 				and their IDs (hashed strings), and then, "git reset --hard <beginning of ID>"
 				to return back to that commit.
 
-				see git never throws things away. So when you turn back to a prev. commit, 
+				Git never throws things away. So when you turn back to a prev. commit, 
 				its kids will be orphans in the development tree. You can always turn back
 				to these orphans when you want.
 
