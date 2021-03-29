@@ -110,8 +110,8 @@ This page carries the intention to help out team members on how to use git with 
 
 	branch 		-->		check out 		-->		edit	  -->	  test     -->    add 
 	feature				feature                                     													 
-                                                                                                   |             |
-												   |             |					                    
+                                                                                                 |              |
+												   |              |					                    
 
   	merge         <--		check out		<--		test	  <--	  merge	   <--	 commit   
        feature			        master					                  master
