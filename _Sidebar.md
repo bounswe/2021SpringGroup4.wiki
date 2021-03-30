@@ -4,6 +4,7 @@
 :telephone_receiver: [**Communication Plan**](https://github.com/bounswe/2021SpringGroup4/wiki/Communication-Plan)
 ### Meetings
 * [Meeting Notes 1](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---1)
+* [Meeting Notes 2](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---2)
 ### Research
 * [Git Cheatsheet](https://github.com/bounswe/2021SpringGroup4/wiki/Git-Cheatsheet)
 ### Team Members
