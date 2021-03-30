@@ -18,3 +18,4 @@
 * [Yiğit Sarıoğlu](https://github.com/bounswe/2021SpringGroup4/wiki/Yi%C4%9Fit-Sar%C4%B1o%C4%9Flu)
 * [Yağmur Selek](https://github.com/bounswe/2021SpringGroup4/wiki/Ya%C4%9Fmur-Selek)
 ### Templates
+* [Meeting Notes Template](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes-Template)
