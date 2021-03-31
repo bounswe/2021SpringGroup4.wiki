@@ -25,3 +25,4 @@ Plans and methods to communicate with each other : [Communication Plan](https://
 ## Meeting Notes
 You can reach our meeting notes with link below.
 * [Meeting Notes 1 - 26/03/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---1)
+* [Meeting Notes 2 - 30/03/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---2)
