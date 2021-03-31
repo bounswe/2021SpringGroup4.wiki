@@ -26,5 +26,5 @@
 *   **4.1.** Since the ps hours are now clear, we will decide the weekly meeting time for good.  
 *   **4.2.** Task distribution will be made for this week. 
 *   **4.3.** We will examine the projects given and rank them in order of suitability to our group.
-*   **4.3.** We will discuss about how can we improve our repository according to the instructor's feedback for other groups.
+*   **4.3.** We will discuss about how we can improve our repository according to the instructor's feedback for other groups.
 
