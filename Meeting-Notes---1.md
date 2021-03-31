@@ -44,7 +44,7 @@
 | 3             | Edit and beautify the Communication Plan wiki page |  Ece Dilara Aslan | 02.04.2021, 23.59|
 | 4             | Creating the Slack Server  | Tolga Kerimoğlu | Already Done |
 | 5             | Creating the issues  | Tolga Kerimoğlu, Ece Dilara Aslan | 28.03.2021 |
-| 6             | Meeting notes, note taker for whole semester | Yağmur Selek | 29.03.2021, 23.59 |
+| 6             | Meeting notes, Note Taker during spring2021 | Yağmur Selek | 29.03.2021, 23.59 |
 | 7             | Editing Slack Channels | Berkay Gümüş, Salih Furkan Akkurt | 29.03.2021, 23.59 |
 | 8             | Summarize git research, Put together a Git reference | Muhammed İrfan Bozkurt | 29.03.2021, 23.59|
 | 9             | Keep track of git repository research, summarize everyone's research on GitHub repos | İhsan Mert Atalay | 29.03.2021, 23.59|
