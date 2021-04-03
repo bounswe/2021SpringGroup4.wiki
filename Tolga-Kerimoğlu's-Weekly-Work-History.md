@@ -14,7 +14,7 @@ This will be the main documentation i will be updating throughout the semester a
     | `Documentation` | Created this page and [my personal wiki page](https://github.com/bounswe/2021SpringGroup4/wiki/Tolga-Kerimo%C4%9Flu) | 15 minutes |
     | `Documentation` | Created a [wiki page](https://github.com/bounswe/2021SpringGroup4/wiki/Tolga-Kerimo%C4%9Flu's-Favorite-Repositories) documenting my favorite repositories | 1 hour |
 
-* **Week of March 29th - April 5th**
+* **Week of March 29th - April 4th**
 
     | Type Of Work | Task | Duration
     | :---: | --- | --- |
