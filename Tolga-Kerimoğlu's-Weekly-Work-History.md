@@ -13,3 +13,12 @@ This will be the main documentation i will be updating throughout the semester a
     | `Organization` | Created and assigned issues for each task discussed in the weekly meeting with proper labels and descriptions | 1.5 hours |
     | `Documentation` | Created this page and [my personal wiki page](https://github.com/bounswe/2021SpringGroup4/wiki/Tolga-Kerimo%C4%9Flu) | 15 minutes |
     | `Documentation` | Created a [wiki page](https://github.com/bounswe/2021SpringGroup4/wiki/Tolga-Kerimo%C4%9Flu's-Favorite-Repositories) documenting my favorite repositories | 1 hour |
+
+* **Week of March 29th - April 5th**
+
+    | Type Of Work | Task | Duration
+    | :---: | --- | --- |
+    | `Study` | Went over the slides of the last lecture and did some digging on requirement engineering | 2 hours |
+    | `Organization`| Created a personal page template to be used by the entire group | 30 minutes |
+    | `Moderation`<br/> `Meeting` | Attended and moderated the group's fweekly meeting| 1 hour |
+    | `Organization` | Created and assigned issues for each task discussed in the weekly meeting with proper labels and descriptions | 30 minutes |
