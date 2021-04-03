@@ -2,12 +2,16 @@
 
 :house: [**Home**](https://github.com/bounswe/2021SpringGroup4/wiki)\
 :telephone_receiver: [**Communication Plan**](https://github.com/bounswe/2021SpringGroup4/wiki/Communication-Plan)
-### Meetings
-* [Meeting Notes 1 - 26/03/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---1)
-* [Meeting Notes 2 - 30/03/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---2)
-### Research
-* [Git Cheatsheet](https://github.com/bounswe/2021SpringGroup4/wiki/Git-Cheatsheet)
-### Team Members 
+
+:clipboard: **Meeting Notes**<br>
+- [Meeting 1 - 26/03/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---1)<br>
+- [Meeting 2 - 30/03/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---2)<br>
+
+:mag: **Research**<br>
+- [Git Cheatsheet](https://github.com/bounswe/2021SpringGroup4/wiki/Git-Cheatsheet)
+- [How to write an SRS document?](https://www.perforce.com/blog/alm/how-write-software-requirements-specification-srs-document)
+
+:busts_in_silhouette: **Team Members**<br>
 * [Salih Furkan Akkurt](https://github.com/bounswe/2021SpringGroup4/wiki/Salih-Furkan-Akkurt)
 * [Ece Dilara Aslan](https://github.com/bounswe/2021SpringGroup4/wiki/Ece-Dilara-Aslan)
 * [İhsan Mert Atalay](https://github.com/bounswe/2021SpringGroup4/wiki/%C4%B0hsan-Mert-Atalay)
@@ -17,6 +21,7 @@
 * [Tolga Kerimoğlu](https://github.com/bounswe/2021SpringGroup4/wiki/Tolga-Kerimo%C4%9Flu)
 * [Yiğit Sarıoğlu](https://github.com/bounswe/2021SpringGroup4/wiki/Yi%C4%9Fit-Sar%C4%B1o%C4%9Flu)
 * [Yağmur Selek](https://github.com/bounswe/2021SpringGroup4/wiki/Ya%C4%9Fmur-Selek)
-### Templates
+
+:file_folder: **Templates**<br>
 * [Meeting Notes Template](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes-Template)
 * [SRS Template](https://github.com/bounswe/2021SpringGroup4/wiki/SRS-Template)
