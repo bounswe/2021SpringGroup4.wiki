@@ -19,10 +19,10 @@ We are Computer Engineering Students in Boğaziçi University who take CMPE 352 
 * [Yiğit Sarıoğlu](https://github.com/bounswe/2021SpringGroup4/wiki/Yi%C4%9Fit-Sar%C4%B1o%C4%9Flu)
 * [Yağmur Selek](https://github.com/bounswe/2021SpringGroup4/wiki/Ya%C4%9Fmur-Selek)
 
-## Communication Plan
+## :calling: Communication Plan
 Plans and methods to communicate with each other : [Communication Plan](https://github.com/bounswe/2021SpringGroup4/wiki/Communication-Plan)
 
-## Meeting Notes
+## :clipboard: Meeting Notes
 You can reach our meeting notes with link below.
 * [Meeting Notes 1 - 26/03/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---1)
 * [Meeting Notes 2 - 30/03/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---2)
