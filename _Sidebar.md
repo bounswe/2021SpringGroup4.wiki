@@ -19,3 +19,4 @@
 * [Yağmur Selek](https://github.com/bounswe/2021SpringGroup4/wiki/Ya%C4%9Fmur-Selek)
 ### Templates
 * [Meeting Notes Template](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes-Template)
+* [SRS Template](https://github.com/bounswe/2021SpringGroup4/wiki/SRS-Template)
