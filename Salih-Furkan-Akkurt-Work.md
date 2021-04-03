@@ -16,5 +16,8 @@ mpv-player: I liked that they put together many useful user-made scripts togethe
 **Week 2, 29 mar:** (to be done)  
 Created some Slack channels, logistic, 29 mar, 20m  
 Skimmed through and edited 'git cheatsheet' on our wiki, study, 29 mar, 30m  
+Read Requirements Elicitation.pdf, study, 3 apr, 10m
+Read project 1 description from ‘Cmpe352 Project Descriptions.pdf’, study, 3 apr, 10m
+Read Project Lifecycles and Requirements.pdf, study, 3 apr, 20m
 
 task structure: task_name, work_type, date, duration
