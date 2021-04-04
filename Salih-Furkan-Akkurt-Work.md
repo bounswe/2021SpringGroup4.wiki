@@ -13,11 +13,13 @@ research items:
 Repos: [mpv](https://github.com/mpv-player/mpv), [cltk](https://github.com/cltk/cltk)  
 mpv-player: I liked that they put together many useful user-made scripts together under wiki. Also that they have a page 'stuff to do' for those interested in helping the project.  
 
-**Week 2, 29 mar:** (to be done)  
+**Week 2, 29 mar:**  
 Created some Slack channels, logistic, 29 mar, 20m  
 Skimmed through and edited 'git cheatsheet' on our wiki, study, 29 mar, 30m  
 Group meeting, logistic, 30 mar 9:30pm, 1h  
 Read 'Requirements Elicitation.pdf', project 1 description from 'Cmpe352 Project Descriptions.pdf', 'Project Lifecycles and Requirements.pdf', and [link](https://www.perforce.com/blog/alm/how-write-software-requirements-specification-srs-document), study, 3 apr, 1h  
-Group meeting related to SRS, logistic, 3 apr, duration  
+Group meeting related to SRS, logistic, 3 apr, 40m  
+
+**Week 3, 5 apr:** (to be done)  
 
 task structure: task_name, work_type, date, duration
