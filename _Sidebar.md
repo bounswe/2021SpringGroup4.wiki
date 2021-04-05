@@ -2,6 +2,10 @@
 
 :house: [**Home**](https://github.com/bounswe/2021SpringGroup4/wiki)\
 :telephone_receiver: [**Communication Plan**](https://github.com/bounswe/2021SpringGroup4/wiki/Communication-Plan)
+<br>
+
+:bookmark_tabs: **Product Related**<br>
+- [Software Requirements Specification](https://github.com/bounswe/2021SpringGroup4/wiki/Software-Requirements-Specification-(SRS))
 
 :clipboard: **Meeting Notes**<br>
 - [Meeting 1 - 26/03/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---1)<br>
