@@ -1,9 +1,45 @@
+Table of Contents
+=================
+* [Revision History](#revision-history)
+* 1 [Introduction](#1-introduction)
+  * 1.1 [Document Purpose](#11-document-purpose)
+  * 1.2 [Product Scope](#12-product-scope)
+  * 1.3 [Definitions, Acronyms and Abbreviations](#13-definitions-acronyms-and-abbreviations)
+  * 1.4 [References](#15-references)
+  * 1.5 [Document Overview](#14-document-overview)
+* 2 [Product Overview](#2-product-overview)
+  * 2.1 [Product Perspective](#21-product-perspective)
+  * 2.2 [Product Functions](#22-product-functions)
+  * 2.3 [Product Constraints](#23-product-constraints)
+  * 2.4 [User Characteristics](#24-user-characteristics)
+  * 2.5 [Assumptions and Dependencies](#25-assumptions-and-dependencies)
+  * 2.6 [Apportioning of Requirements](#26-apportioning-of-requirements)
+* 3 [Requirements](#3-requirements)
+  * 3.1 [Functional Requirements](#31-functional-requirements)
+    * 3.1.1 [User Requirements](#311-user-requirements)
+    * 3.1.2 [System Requirements](#312-system-requirements)
+  * 3.2 [Nonfunctional Requirements](#32-nonfunctional-requirements)
+    * 3.2.1 [Privacy](#321-privacy)
+    * 3.2.2 [Security](#322-security)
+    * 3.2.3 [Performance](#323-performance)
+    * 3.2.4 [Availability](#324-availability)
+    * 3.2.5 [Reliability](#325-reliability)
+    * 3.2.6 [Standards](#326-standards)
+* 4 [Verification](#4-verification)
+* 5 [Appendixes](#5-appendixes)
+
+## Revision History
+| Name | Date    | Reason For Changes  | Version   |
+| ---- | ------- | ------------------- | --------- |
+| Tolga Kerimoğlu    | 05.04.2021 | Initial structure and draft of first two sections  | 1.0 |
+
+
 ## 1. Introduction
 
-### 1.1 Purpose
+### 1.1 Document Purpose
 The purpose of this document is to build an online system to support people who are interested in participating in amateur sports events. 
 
-### 1.2 Project Scope
+### 1.2 Product Scope
 Our platform aims to assist people in finding and participating nearby amateur sports events easily. The system will allow users to either share an event they are organizing to gather participants or to discover nearby events to potentially participate. Our goal is, above all, to provide a comfortable user experience along with bringing people together.
 
 ### 1.3 Definitions, Acronyms and Abbreviations
@@ -36,4 +72,56 @@ _This section will be updated, ideally with a top level data flow diagram after 
 * The semantic tagging should be supported with [Wikidata.org](https://www.wikidata.org/wiki/Wikidata:Main_Page).
 
 ### 2.4 User Characteristics 
+Users of the system should be able to discover sports events nearby a given location, apply to participate in them, create events if they wish, find equipment for the sports they are interested in and just follow the event flow in general and get information about statistics of previous events and sport types. The systems will sport 2 different user priveleges, participant and event creator. 
+
+Both types of users should be able to do the following functions:
+* Register to the system
+* Discover potential sports events of interest based on time and location
+* Express interest in joining an event
+* Find equipment related to the sports they are interested in
+* See their activities based on analysis performed by the system. Activities about sports such as average age of participants, region and season can be viewed
+* Give badges to the players
+
+Event creators should be able to do the following functions:
+* Create events and make them available for people to apply for
+* Make decisions of who can participat and inform the appliers using the system
+* Select the type of sports event when creating an event
+* Specify the characteristics of an event if there is no matching option in the system
+* Provide information to other users over the system about events and individual competitions
+* Define badges for a given sport
+* Tag any item with semantic tags
+
+### 2.5 Assumptions and Dependencies
+List of requirements stated is subject to change depending on the progression of the course and requests of the course instructors/any changes in the project description.
+
+### 2.6 Apportioning of Requirements
+_Not determined as of now._
+
+## 3. Requirements
+### 3.1 Functional Requirements
+#### **3.1.1 User Requirements**<br>
+_To be updated._
+#### **3.1.2 System Requirements**<br>
+_To be updated._
+
+### 3.2 Nonfunctional Requirements
+#### **3.2.1 Privacy**<br>
+_To be updated._
+#### **3.2.2 Security**<br>
+_To be updated._
+#### **3.2.3 Performance**<br>
+_To be updated._
+#### **3.2.4 Availability**<br>
+_To be updated._
+#### **3.2.5 Reliability**<br>
+_To be updated._
+#### **3.2.6 Standards**<br>
+_To be updated._
+
+## 4. Verification
+_To be updated._
+
+## 5. Appendixes
+_To be updated._
+
 
