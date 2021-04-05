@@ -67,7 +67,7 @@ This product is built by the students of the Fundamentals of Software Engineerin
 _This section will be updated, ideally with a top level data flow diagram after the specifics have been decided upon._
 
 ### 2.3 Product Constraints
-* There shall be android base mobile and web interfaces.
+* There shall be android based mobile and web interfaces.
 * The system must use [W3C Activity Stream Standard 2.0](https://www.wikidata.org/wiki/Wikidata:Main_Page) to implement subscriptions and notifications.
 * The semantic tagging should be supported with [Wikidata.org](https://www.wikidata.org/wiki/Wikidata:Main_Page).
 
