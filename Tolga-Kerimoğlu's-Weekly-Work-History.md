@@ -21,4 +21,5 @@ This will be the main documentation i will be updating throughout the semester a
     | `Study` | Went over the slides of the last lecture and did some digging on requirement engineering | 2 hours |
     | `Organization`| Created a personal page template to be used by the entire group | 30 minutes |
     | `Moderation`<br/> `Meeting` | Attended and moderated the group's weekly meeting| 1 hour |
-    | `Organization` | Created and assigned issues for each task discussed in the weekly meeting with proper labels and descriptions | 30 minutes |
+    | `Organization` | Created and assigned issues for each task discussed in this weeks meetings with proper labels and descriptions | 30 minutes |
+    | `Moderation`<br/> `Meeting` | Attended and moderated the group's second meeting this week about the new assigment | 1 hour |
