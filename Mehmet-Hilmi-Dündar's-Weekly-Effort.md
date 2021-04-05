@@ -1,5 +1,5 @@
 This page is my personal effort page. Every week my personal efforts are recorded in this page.
-# 1th Week (23-29 March):
+# 1th Week (22-28 March):
 * **Meeting**: Group Meeting (1 hour)
 * **Study**: Learning general structures of Git (2 hours)
 * **Resarch**: Searching and finding nice Github repositories (2 hours)
@@ -7,3 +7,11 @@ This page is my personal effort page. Every week my personal efforts are recorde
 * **Documentation**: Creating personal Favorite Repistoies Page(15 minutes)
 * **Documentation**: Creating personal Weekly Effort Page(15 minutes)
 * **Resarch**: Finding new labels (20 minutes)
+***
+# 2th Week (29 March- 5 April):
+* **Meeting**: The First Group Meeting (1 hour)
+* **Study**: Learning about requirement engineering and its applications (1.5 hours)
+* **Resarch**: Searching and selecting project (15 minutes)
+* **Documentation**: Carrying personal Favorite Repositories Page to general Favorite Repositories Page (10 minutes)
+* **Meeting**: The Second Group Meeting (1 hour)
+***
