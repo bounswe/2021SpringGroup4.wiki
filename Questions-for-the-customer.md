@@ -1,1 +1,14 @@
-_This page will contain some of the question we would like to have clarified by the customer._
+_This page contains some of the question we would like to have clarified by the customer. It's a draft, not particularly official._
+
+1. Will there be an age limit on which users are able to register to the system?
+2. Can a user view events all over the world or can only discover events nearby him/her?
+3. What are the type of sports that will exist as default?
+4. Is there a maximum limit on participants per event? Are you allowing large-scale organizations?
+5. Must an event have a single owner? Can users jointly organize events?
+6. Are event creators able to arbitrarily select who can join their event? Are we going to enforce a first come first serve order?
+7. It's said that when there are no matching sport type on the system for an event, the creator can specify it's characteristics. What exactly constitutes these characteristics? Just a paragraph of text or does it have any particular structure?
+8. "Event owners will provide information about events about individual competitions.". What structure does this information have? Is it just a score-board, past outcomes of previous events etc. ?
+9. It's said that analytics will be performed on the user, event and sport level and activity about sports can be shown. Which statistics should be stored and what exact information can the user and the event-creator view about events and sports?
+10. What exactly the badges you want available in the system? Can any user give any other user a badge? Can badges only be given between users who are participating in the same event? To whom are the badges of a user visible?
+11. Will notifications pop-up on some sort of map view or will they be available at all times to the user to check? Exactly what type of notifications should the system support?
+12. How will you verify the validity of an event? Can every user just become an event creator?
