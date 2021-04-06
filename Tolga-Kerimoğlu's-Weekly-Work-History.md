@@ -23,3 +23,4 @@ This will be the main documentation i will be updating throughout the semester a
     | `Moderation`<br/> `Meeting` | Attended and moderated the group's weekly meeting| 1 hour |
     | `Organization` | Created and assigned issues for each task discussed in this weeks meetings with proper labels and descriptions | 30 minutes |
     | `Moderation`<br/> `Meeting` | Attended and moderated the group's second meeting this week about the new assigment | 1 hour |
+    | `Documentation`<br/> `Study` | Studied how SRS documents are generally written, edited the sidebar, created a wiki page for the SRS template we are planning to follow | 1.5 hours |
