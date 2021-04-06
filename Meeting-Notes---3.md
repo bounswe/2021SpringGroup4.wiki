@@ -34,7 +34,7 @@
 
 # 6. Tasks
 
-| Task No | Task                        | Main Responsible  | Due Date      | Issue Link |
+| Task No | Task                        | Main Responsible  | Due Date      | Related issue (if exists) |
 | -----| -------------               | -------------     | ------------- | -------------- |
 | 1 | Post questions to be clarified by the customer on Slack  | Everyone     | 08/04/2021 | https://github.com/bounswe/2021SpringGroup4/issues/25 |
 | 2 | Perform a domain analysis and document it on wiki | Muhammed İrfan Bozkurt, Berkay Gümüş, Yiğit Sarıoğlu | 08/04/2021 | https://github.com/bounswe/2021SpringGroup4/issues/26 |
