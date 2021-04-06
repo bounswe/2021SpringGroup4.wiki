@@ -8,7 +8,7 @@ We are Computer Engineering Students in Boğaziçi University who take CMPE 352 
 
 ## 🔢  Members
 
-* [Please click here for new members !](https://github.com/bounswe/2021SpringGroup4/wiki/A-warm-welcome-to-our-new-teammates-!)
+  [Please click here for new members !](https://github.com/bounswe/2021SpringGroup4/wiki/A-warm-welcome-to-our-new-teammates-!)
 * [Salih Furkan Akkurt](https://github.com/bounswe/2021SpringGroup4/wiki/Salih-Furkan-Akkurt)
 * [Ece Dilara Aslan](https://github.com/bounswe/2021SpringGroup4/wiki/Ece-Dilara-Aslan)
 * [İhsan Mert Atalay](https://github.com/bounswe/2021SpringGroup4/wiki/%C4%B0hsan-Mert-Atalay)
