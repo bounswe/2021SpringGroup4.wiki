@@ -22,15 +22,15 @@
 * Yağmur Selek
 
 # 4. Agenda
-* We will examine our project and try to clarify the questions we have in mind.
-* We will talk about what kind of method we will follow throughout the project.
-* We will talk about the task distribution about assignment 2. 
+*   **4.1.** We will examine our project and try to clarify the questions we have in mind.
+*   **4.2.** We will talk about what kind of method we will follow throughout the project.
+*   **4.3.** We will talk about the task distribution about assignment 2. 
 
 
 # 5. Discussions and Decisions 
-*  Everyone who had questions in their minds asked them and we tried to clarify these points together. Since this is a long process, we decided that there are points that we can understand in more detail throughout the project.
-*  We opened the certain slack channels about the tasks from section 6 below,  where certain people that are responsible about that task will be attended to discuss about the task. 
-* Task distribution was made as below. 
+*   **5.1.** Everyone who had questions in their minds asked them and we tried to clarify these points together. Since this is a long process, we decided that there are points that we can understand in more detail throughout the project.
+*   **5.2.** We opened the certain slack channels about the tasks from section 6 below,  where certain people that are responsible about that task will be attended to discuss about the task. 
+*   **5.3.** Task distribution was made as below. 
 
 # 6. Tasks
 
