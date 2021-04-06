@@ -8,7 +8,6 @@ We are Computer Engineering Students in Boğaziçi University who take CMPE 352 
 
 ## 🔢  Members
 
-* If you are a new member, please create a personal wiki page to introduce yourself to us.
 * [Salih Furkan Akkurt](https://github.com/bounswe/2021SpringGroup4/wiki/Salih-Furkan-Akkurt)
 * [Ece Dilara Aslan](https://github.com/bounswe/2021SpringGroup4/wiki/Ece-Dilara-Aslan)
 * [İhsan Mert Atalay](https://github.com/bounswe/2021SpringGroup4/wiki/%C4%B0hsan-Mert-Atalay)
@@ -18,6 +17,7 @@ We are Computer Engineering Students in Boğaziçi University who take CMPE 352 
 * [Tolga Kerimoğlu](https://github.com/bounswe/2021SpringGroup4/wiki/Tolga-Kerimo%C4%9Flu)
 * [Yiğit Sarıoğlu](https://github.com/bounswe/2021SpringGroup4/wiki/Yi%C4%9Fit-Sar%C4%B1o%C4%9Flu)
 * [Yağmur Selek](https://github.com/bounswe/2021SpringGroup4/wiki/Ya%C4%9Fmur-Selek)
+*If you are a new member : https://github.com/bounswe/2021SpringGroup4/wiki/A-warm-welcome-to-our-new-teammates-! 
 
 ## :telephone_receiver: Communication Plan
 Plans and methods to communicate with each other : [Communication Plan](https://github.com/bounswe/2021SpringGroup4/wiki/Communication-Plan)
