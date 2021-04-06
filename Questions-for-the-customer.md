@@ -1,4 +1,4 @@
-_This page contains some of the question we would like to have clarified by the customer. It's a draft, not particularly official._
+_This page contains some of the questions we would like to have clarified by the customer. It's a draft, not particularly official._
 
 1. Will there be an age limit on which users are able to register to the system?
 2. Can a user view events all over the world or can only discover events nearby him/her?
