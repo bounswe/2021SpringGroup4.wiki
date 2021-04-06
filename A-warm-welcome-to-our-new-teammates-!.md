@@ -2,7 +2,7 @@
 
 **In order to help you adapt to our team faster and to get to know each other better, we will tell you about ourselves and share the channels you can introduce yourself to us.
 
-**About Our Team** 
+# About Our Team
 
 * We are Computer Engineering Students in Bogazici University who is taking the CMPE 352-Fundamentals of Software Engineering course in Spring 2021 semester.
 
@@ -12,7 +12,7 @@
 
 * You can reach our personal pages to know more about our members from https://github.com/bounswe/2021SpringGroup4/wiki . 
 
-**Tell us More About Yourself**
+# Tell us More About Yourself
 
 ***Create a Personal Wiki Page***
   * We would be very happy if you could create a personal page where you present yourself to get to know you better. You can tell us about yourself, your interests, your studies. 
@@ -26,7 +26,7 @@
  – Type of work
   * It is enough for this page to be created in our Github repository- wiki page (https://github.com/bounswe/2021SpringGroup4/wiki/_new)
 
-**Other instructions for you**
+# Other instructions for you
 * You can see our communication plan from here : https://github.com/bounswe/2021SpringGroup4/wiki/Communication-Plan
 * If you have any questions please do not hesitate to ask about it :  https://github.com/bounswe/2021SpringGroup4/discussions
 
