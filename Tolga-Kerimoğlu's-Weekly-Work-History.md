@@ -24,3 +24,9 @@ This will be the main documentation i will be updating throughout the semester a
     | `Organization` | Created and assigned issues for each task discussed in this weeks meetings with proper labels and descriptions | 30 minutes |
     | `Moderation`<br/> `Meeting` | Attended and moderated the group's second meeting this week about the new assigment | 1 hour |
     | `Documentation`<br/> `Study` | Studied how SRS documents are generally written, edited the sidebar, created a wiki page for the SRS template we are planning to follow | 1.5 hours |
+
+* **Week of April 5th-11th**
+    | Type Of Work | Task | Duration
+    | :---: | --- | --- |
+    | `Assignment` | Went over our assigned project and produces many questions that we want clarification on | 1 hour |
+    | `Assignment`<br/> `Documentation` | Created the initial version of our SRS document and written the first two sections, Introduction and Product Overview | 2 hours |
