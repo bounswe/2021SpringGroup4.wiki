@@ -6,6 +6,7 @@
 
 :bookmark_tabs: **Product Related**<br>
 - [Software Requirements Specification](https://github.com/bounswe/2021SpringGroup4/wiki/Software-Requirements-Specification-(SRS))
+- [Questions for the customer](https://github.com/bounswe/2021SpringGroup4/wiki/Questions-for-the-customer)
 
 :clipboard: **Meeting Notes**<br>
 - [Meeting 1 - 26/03/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---1)<br>
