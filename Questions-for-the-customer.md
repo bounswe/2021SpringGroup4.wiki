@@ -12,4 +12,4 @@ _This page contains some of the questions we would like to have clarified by the
 10. What exactly the badges you want available in the system? Can any user give any other user a badge? Can badges only be given between users who are participating in the same event? To whom are the badges of a user visible?
 11. Will notifications pop-up on some sort of map view or will they be available at all times to the user to check? Exactly what type of notifications should the system support?
 12. How will you verify the validity of an event? Can every user just become an event creator?
-13. How can we users communicate with each other? Can they send direct messages to each other?
+13. How can the users communicate with each other? Can they send direct messages to each other?
