@@ -15,7 +15,6 @@
 
 :mag: **Research**<br>
 - [Git Cheatsheet](https://github.com/bounswe/2021SpringGroup4/wiki/Git-Cheatsheet)
-- [How to write an SRS document?](https://www.perforce.com/blog/alm/how-write-software-requirements-specification-srs-document)
 
 :busts_in_silhouette: **Team Members**<br>
 * [Salih Furkan Akkurt](https://github.com/bounswe/2021SpringGroup4/wiki/Salih-Furkan-Akkurt)
