@@ -14,11 +14,11 @@
 
 # Tell us More About Yourself
 
-***Create a Personal Wiki Page - named as "your own name" ***
+***Create a Personal Wiki Page - named as "your own name"***
   * We would be very happy if you could create a personal page where you present yourself to get to know you better. You can tell us about yourself, your interests, your studies. 
   * Please insert your page to our wiki home page so that every team member can see ! (https://github.com/bounswe/2021SpringGroup4/wiki)
 
-***Create a Personal Effort Page - named as "your name weekly effort page" ***
+***Create a Personal Effort Page - named as "your name weekly effort page"***
   * It is very important for us to follow our development and efforts.
   * We would like you to create a personal effort page where for each week, you should write the followings whenever you do work on your project:
  – Task
