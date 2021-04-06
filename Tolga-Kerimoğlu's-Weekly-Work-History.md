@@ -30,3 +30,4 @@ This will be the main documentation i will be updating throughout the semester a
     | :---: | --- | --- |
     | `Assignment` | Went over our assigned project and produces many questions that we want clarification on | 1 hour |
     | `Assignment`<br/> `Documentation` | Created the initial version of our SRS document and written the first two sections, Introduction and Product Overview | 2 hours |
+    | `Assignment | Attended the weekly PS and got clarifications on many questions we had for the customer. Since not everyone from the group has joined i have created a Slack channel called 'ps-notes' and written down what has been discussing in the PS | 2 hours |
