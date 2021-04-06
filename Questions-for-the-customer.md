@@ -1,0 +1,1 @@
+_This page will contain some of the question we would like to have clarified by the customer._
