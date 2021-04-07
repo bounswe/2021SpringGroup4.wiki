@@ -1,23 +1,31 @@
-# First Week 23-29 March
-***
-Learning about github
-(type of work = Exploration)
 
-Attendance of meeting between  9.30-11.30 pm  on 25 march 
-(type of work = social activity)
 
-Prepearing my personal page on wiki 
-(type of work = personal description)
 
-Prepearing my favourite repositories
-(type of work = sharing and describing my favourite repositories)
+## Description
+This will be the main documentation i will be updating throughout the semester as i document my work.
 
-Prepearing my personal effort page 
-(type of work = personal analysis)
+## History
+* **Week of March 22-28th**
 
-Summerazing repository research   
-(type of work = group responsability, understanding and reporting other repositories)
+    | Type Of Work | Task | Duration
+    | :---: | --- | --- |
+    | `Study` | Learning about github" | ~ 1 hours |
+    | `social activity`| Attendance of meeting between  9.30-11.30 pm  on 25 march  | 90 minutes |
+    | `personal description`| Prepearing my personal page on wiki  | 15 minutes |
+    | ` sharing favourite repositories` | Prepearing my favourite repositories | ~15 minutes|
+    | `Organization` | Prepearing my personal effort page | 10 minute |
+    | `Documentation` | Summerazing repository research    | 15 minutes |
+    | `Documentation` | Prepearing this page| 15 minutes |
 
-Researching at github 
-(type of work= personal researchment)
- and also this page
+* **Week of March 29th - April 4th**
+
+    | Type Of Work | Task | Duration
+    | :---: | --- | --- |
+    | `Meeting` | Attended the group's weekly meeting| 1 hour |
+    | `Meeting` | Attended  the group's second meeting this week about the new assigment | 1 hour |
+    | `Documentation` | Prepearing this page| 10 minutes |
+
+
+* **Week of April 5th-11th**
+    | Type Of Work | Task | Duration
+    | :---: | --- | --- |
