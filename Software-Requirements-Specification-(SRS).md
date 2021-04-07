@@ -32,7 +32,7 @@ Table of Contents
 | Tolga Kerimoğlu    | 05.04.2021 | Initial structure and draft of first two sections set  | 1.0 |
 | Irfan Bozkurt    | 07.04.2021 | Non-functional requirements set  | 1.0 |
 | Tolga Kerimoğlu, Ece Dilara Aslan, İhsan Mert Atalay | 07.04.2021 | Initial system requirements  | 1.0 |
-
+| Berkay Gümüş, Mehmet Hilmi Dündar, Salih Furkan Akkurt | 07.04.2021 | Initial user requirements  | 1.0 |
 
 ## 1. Introduction
 
@@ -61,7 +61,7 @@ This product is built by the students of the Fundamentals of Software Engineerin
 
 * **Events:** Includes any information related to events that have been created, such as location, reference to the organizing user, type of sport/sports in contains, number of people who can participate, users who have applied to participate, users who have been selected to participate by the organizer.
 
-* **Sports:** Includes information about each type of sport that is recognized by the system, such as references to equipments related to it, analysis information of previous participants of the sport such as age, analysis information of previous events of the sport such as region and season and it's popularity. 
+* **Sports:** Includes information about each type of sport that is recognized by the system, such as references to equipment related to it, analysis information of previous participants of the sport such as age, analysis information of previous events of the sport such as region and season and it's popularity. 
 
 ### 2.2 Product Functions
 _This section will be updated, ideally with a top level data flow diagram after the specifics have been decided upon._
@@ -72,7 +72,7 @@ _This section will be updated, ideally with a top level data flow diagram after 
 * The semantic tagging should be supported with [Wikidata.org](https://www.wikidata.org/wiki/Wikidata:Main_Page).
 
 ### 2.4 User Characteristics 
-Users of the system should be able to discover sports events nearby a given location, apply to participate in them, create events if they wish, find equipment for the sports they are interested in and just follow the event flow in general and get information about statistics of previous events and sport types. The systems will sport 2 different user priveleges, participant and event creator. 
+Users of the system should be able to discover sports events nearby a given location, apply to participate in them, create events if they wish, find equipment for the sports they are interested in and just follow the event flow in general and get information about statistics of previous events and sport types. The systems will sport 2 different user privileges, participant and event creator. 
 
 Both types of users should be able to do the following functions:
 * Register to the system
@@ -101,33 +101,33 @@ _Not determined as of now._
 ### 3.1 Functional Requirements
 #### **3.1.1 User Requirements**<br>
 ##### 3.1.1.1 Sign in/up
-* User shall include his/her name, username, password, e-mail during sign-up.
-* User shall be able to include his/her social media accounts for sign-in alternatives during sign-up or afterwards.
+* **3.1.1.1.1** User shall include his/her name, username, password, e-mail during sign-up.
+* **3.1.1.1.2** User shall be able to include his/her social media accounts for sign-in alternatives during sign-up or afterwards.
 ##### 3.1.1.2 Profile
-* User shall have interests with skill level, location, age and public badges shown on profile.
-* User shall be able to see the private activity history.
-* User shall be able to follow other users and take notifications when they create events.
+* **3.1.1.2.1** User shall have interests with skill level, location, age and public badges shown on profile.
+* **3.1.1.2.2** User shall be able to see the private activity history.
+* **3.1.1.2.3** User shall be able to follow other users and take notifications when they create events.
 ##### 3.1.1.3 Settings
-* User shall be able to delete his/her account.
-* User shall be able to customize notifications.
+* **3.1.1.3.1** User shall be able to delete his/her account.
+* **3.1.1.3.2** User shall be able to customize notifications.
 ##### 3.1.1.4 Creating events
-* Any user shall be to create events.
-* Event creator shall provide location, date, duration, and type of an event when creating an event.
-* Type of an event shall include its name, rules, number of people needed, required equipment, skill level.
-* If the desired type cannot be found, user shall be able to use characteristics to define an event.
-* Event creator shall be able to check the appliers' badges or related information for whether to accept them or not.
-* Event creator shall select the attendees out of appliers.
-* Event creator shall be able to create and give out badges to attendees.
+* **3.1.1.4.1** Any user shall be to create events.
+* **3.1.1.4.2** Event creator shall provide location, date, duration, and type of an event when creating an event.
+* **3.1.1.4.3** Type of an event shall include its name, rules, number of people needed, required equipment, skill level.
+* **3.1.1.4.4** If the desired type cannot be found, user shall be able to use characteristics to define an event.
+* **3.1.1.4.5** Event creator shall be able to check the appliers' badges or related information for whether to accept them or not.
+* **3.1.1.4.6** Event creator shall select the attendees out of appliers.
+* **3.1.1.4.7** Event creator shall be able to create and give out badges to attendees.
 ##### 3.1.1.5 Searching and attending an event
-* User shall provide at least 3 kinds of sports and skill level for searching.
-* User shall be able to search by location, date, type, people, skill level.
-* User shall be able to apply to participate in or spectate an event.
-* User shall be informed on whether he/she was admitted to the event.
-* After the event, user shall be able to give badges defined by event creators to other people.
-* Event creator shall be able to contact system maintainers for desired badge inclusion.
-* User shall be able to comment on the event page.
+* **3.1.1.5.1** User shall provide at least 3 kinds of sports and skill level for searching.
+* **3.1.1.5.2** User shall be able to search by location, date, type, people, skill level.
+* **3.1.1.5.3** User shall be able to apply to participate in or spectate an event.
+* **3.1.1.5.4** User shall be informed on whether he/she was admitted to the event.
+* **3.1.1.5.5** After the event, user shall be able to give badges defined by event creators to other people.
+* **3.1.1.5.6** Event creator shall be able to contact system maintainers for desired badge inclusion.
+* **3.1.1.5.7** User shall be able to comment on the event page.
 ##### 3.1.1.6 Buying products and other services
-* User shall be able to search for equipment by sports type and location, and check its price and quality.
+* **3.1.1.6.1** User shall be able to search for equipment by sports type and location, and check its price and quality.
 
 #### **3.1.2 System Requirements**<br>
 ##### 3.1.2.1 Sign in/up 
@@ -139,7 +139,7 @@ _Not determined as of now._
 * **3.1.2.2.1** The system shall allow users to search for events, according to event name, location, sport, date.
 * **3.1.2.2.2** The system shall allow users to search for other users and view their location, schedule and interests if they have provided such information.
 * **3.1.2.2.3** The system shall allow users to search for other users by name, view their profile and follow other users.
-* **3.1.2.2.4** The system shall allow users to search for equipments for any sport they are interested in.
+* **3.1.2.2.4** The system shall allow users to search for equipment for any sport they are interested in.
 ##### 3.1.2.3 Events
 * **3.1.2.3.1** The system shall provide information about the events such as event name, location, date, and sport.
 * **3.1.2.3.2** The system shall maintain and provide analysis information about the events. 
@@ -150,7 +150,7 @@ _Not determined as of now._
 ##### 3.1.2.4 Recommendations
 * **3.1.2.4.1** The system shall recommend users events based on their location, schedules and sports they are interested in.
 * **3.1.2.4.2** The system shall recommend event creators other users based on their location, interests and schedules.
-* **3.1.2.4.3** The system shall recommend sport-related content(gadgest, clothing, tools, merchandise) to users for the sports they are interested in.
+* **3.1.2.4.3** The system shall recommend sport-related content(gadgets, clothing, tools, merchandise) to users for the sports they are interested in.
 ##### 3.1.2.5 Notifications
 * **3.1.2.5.1** The system shall send notifications to event creators when a user sends a request to one of their events.
 * **3.1.2.5.2** The system shall send notifications to users who are selected or not selected for a specific event.
@@ -182,5 +182,5 @@ _Not determined as of now._
 #### **3.2.4 Security**<br>
 * **3.2.4.1**  Users shall not be able to track transaction history of other users.
 * **3.2.4.2**  System shall not be accessible through old versions of browsers.
-* **3.2.4.3**  E-mail and password info for users shall be encyripted before storage.
+* **3.2.4.3**  E-mail and password info for users shall be encrypted before storage.
 * **3.2.4.4**  No user shall be granted admin permissions.
