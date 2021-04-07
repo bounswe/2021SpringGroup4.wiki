@@ -114,9 +114,11 @@ _To be updated._
 * The semantic taggings should be supported with Wikidata.
 #### **3.2.3 Privacy**<br>
 * Users shall accept a privacy policy during a sign-up, setting permissions on personal data.
+* Users should be able to block each other, further specifying who can see their data.
 * Users shall not be asked to grant any information besides than a name & an e-mail address.
 * Data should be extracted out of what users share and allow to be visible, to analyze statistically and optimize user experience.
 #### **3.2.4 Security**<br>
 * Users shall not be able to track transaction history of other users.
 * System shall not be accessible through old versions of browsers.
 * E-mail and password info for users shall be encyripted before storage.
+* No user shall be granted admin permissions.
