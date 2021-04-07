@@ -31,5 +31,5 @@ This will be the main documentation i will be updating throughout the semester a
     | `Assignment` | Went over our assigned project and produces many questions that we want clarification on | 1 hour |
     | `Assignment`<br/> `Documentation` | Created the initial version of our SRS document and written the first two sections, Introduction and Product Overview | 2 hours |
     | `Documentation`<br>`Course Work` | Attended the weekly PS and got clarifications on many questions we had for the customer. Since not everyone from the group has joined i have created a Slack channel called 'ps-notes' and written down what has been discussed in the PS | ~2 hours |
-    | `Assignment`| Did some research on how to write System Requirements, checked out previous groups works and posted my suggestions for discussion on Slack | 1.5 hours |
+    | `Assignment`| Did some research on how to write System Requirements, checked out previous groups works and posted my suggestions for discussion on Slack. | 1.5 hours |
     | `Assignment`<br/> `Meeting` | Had a meeting with Ece and Mert as we finalized our draft of System Requirements. Updated the SRS accordingly. | ~2 hours |
