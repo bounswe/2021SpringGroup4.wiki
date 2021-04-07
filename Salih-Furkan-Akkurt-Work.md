@@ -23,5 +23,6 @@ Group meeting related to SRS, logistic, 3 apr, 40m
 **Week 3, 5 apr:** (to be done)  
 Studied user requirements, study, 7 apr, 30m  
 Group meeting with a couple members for user requirements, study, 7 apr, 1h  
+Added user requirements in SRS, 7 apr, 20m
 
 task structure: task_name, work_type, date, duration
