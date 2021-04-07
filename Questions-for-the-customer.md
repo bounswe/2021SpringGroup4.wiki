@@ -13,3 +13,10 @@ _This page contains some of the questions we would like to have clarified by the
 11. Will notifications pop-up on some sort of map view or will they be available at all times to the user to check? Exactly what type of notifications should the system support?
 12. How will you verify the validity of an event? Can every user just become an event creator?
 13. How can the users communicate with each other? Can they send direct messages to each other?
+14. Must the users enable location services before being able to use the app?
+15. Can users search other users by name and view their profile?
+16. Does the system record historic information about the events?
+17. Does the system support recurring events?
+18. Can event creators invite particular users to their events?
+19. How does the system recommend users to other users? On what criteria?
+20. Should the system send reminders to users about upcoming events they have joined?
