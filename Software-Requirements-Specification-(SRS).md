@@ -83,7 +83,7 @@ Both types of users should be able to do the following functions:
 
 Event creators should be able to do the following functions:
 * Create events and make them available for people to apply for
-* Make decisions of who can participat and inform the appliers using the system
+* Make decisions of who can participate and inform the appliers using the system
 * Select the type of sports event when creating an event
 * Specify the characteristics of an event if there is no matching option in the system
 * Provide information to other users over the system about events and individual competitions
@@ -101,30 +101,30 @@ _Not determined as of now._
 #### **3.1.1 User Requirements**<br>
 ##### 3.1.1.1 Sign in/up
 * User shall include his/her name, username, password, e-mail during sign-up.
-* User may include his/her social media accounts for sign-in alternatives during sign-up or afterwards.
+* User shall be able to include his/her social media accounts for sign-in alternatives during sign-up or afterwards.
 ##### 3.1.1.2 Profile
-* User has interests with skill level, location, age and public badges shown on profile.
-* User can see the private activity history.
-* User can follow other users and take notifications when they create events.
+* User shall have interests with skill level, location, age and public badges shown on profile.
+* User shall be able to see the private activity history.
+* User shall be able to follow other users and take notifications when they create events.
 ##### 3.1.1.3 Settings
-* User is able to delete his/her account.
-* User is able to customize notifications.
+* User shall be able to delete his/her account.
+* User shall be able to customize notifications.
 ##### 3.1.1.4 Creating events
-* Event creator can be any user.
-* Event creator provides location, date, duration, and type of an event when creating an event.
-* Type of an event includes its name, rules, number of people needed, required equipment, skill level.
-* If the desired type cannot be found, user can use characteristics to define an event.
-* Event creator should check the appliers' badges or related information for whether to accept them or not.
+* Any user shall be to create events.
+* Event creator shall provide location, date, duration, and type of an event when creating an event.
+* Type of an event shall include its name, rules, number of people needed, required equipment, skill level.
+* If the desired type cannot be found, user shall be able to use characteristics to define an event.
+* Event creator shall be able to check the appliers' badges or related information for whether to accept them or not.
 * Event creator shall select the attendees out of appliers.
-* Event creator is able to create and give out badges to attendees.
+* Event creator shall be able to create and give out badges to attendees.
 ##### 3.1.1.5 Searching and attending an event
 * User shall provide at least 3 kinds of sports and skill level for searching.
-* User is able to search by location, date, type, people, skill level.
-* User is able to apply to participate in or spectate an event.
-* User is informed on whether he/she was admitted to the event.
-* After the event, user can give badges defined by event creators to other people.
+* User shall be able to search by location, date, type, people, skill level.
+* User shall be able to apply to participate in or spectate an event.
+* User shall be informed on whether he/she was admitted to the event.
+* After the event, user shall be able to give badges defined by event creators to other people.
 ##### 3.1.1.6 Buying products and other services
-* User is able to search for equipment by sports type and location, and check its price and quality.
+* User shall be able to search for equipment by sports type and location, and check its price and quality.
 
 #### **3.1.2 System Requirements**<br>
 _To be updated._
