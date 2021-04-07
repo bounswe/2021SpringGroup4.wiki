@@ -1,3 +1,4 @@
+<img src="http://yedek5.lisederslerim.com/mert.jpg" width="400" height="400">
 # ABOUT ME
 ***
 I am a CMPE student at Boğaziçi University.
