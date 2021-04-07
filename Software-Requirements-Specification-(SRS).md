@@ -29,7 +29,8 @@ Table of Contents
 ## Revision History
 | Name | Date    | Reason For Changes  | Version   |
 | ---- | ------- | ------------------- | --------- |
-| Tolga Kerimoğlu    | 05.04.2021 | Initial structure and draft of first two sections  | 1.0 |
+| Tolga Kerimoğlu    | 05.04.2021 | Initial structure and draft of first two sections set  | 1.0 |
+| Irfan Bozkurt    | 75.04.2021 | Non-functional requirements set  | 1.0 |
 
 
 ## 1. Introduction
