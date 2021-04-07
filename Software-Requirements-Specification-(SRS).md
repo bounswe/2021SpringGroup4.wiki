@@ -167,19 +167,20 @@ _Not determined as of now._
 
 ### 3.2 Nonfunctional Requirements
 #### **3.2.1 Availability**<br>
-* The system shall run as a web application, available through modern web browsers & an Android application.
-* Cross-platform languages shall not be used implementing the system.
-* The system language shall be English.
+* **3.2.1.1** The system shall run as a web application, available through modern web browsers & an Android application.
+* **3.2.1.2**  Cross-platform languages shall not be used implementing the system.
+* **3.2.1.3**  The system language shall be English.
 #### **3.2.2 Standards**<br>
-* The system shall follow W3C Activity Stream Standard 2.0 to implement subscriptions & notifications
-* The semantic taggings should be supported with Wikidata.
+* **3.2.2.1** The system shall follow W3C Activity Stream Standard 2.0 to implement subscriptions & notifications
+* **3.2.2.2**  The semantic taggings should be supported with Wikidata.
 #### **3.2.3 Privacy**<br>
-* Users shall accept a privacy policy during a sign-up, setting permissions on personal data.
-* Users should be able to block each other, further specifying who can see their data.
-* Users shall not be asked to grant any information besides than a name & an e-mail address.
-* Data should be extracted out of what users share and allow to be visible, to analyze statistically and optimize user experience.
+* **3.2.3.1**  Users shall accept a privacy policy during a sign-up, setting permissions on personal data.
+* **3.2.3.2**  Users should be able to block each other, further specifying who can see their data.
+* **3.2.3.3**  Users shall not be asked to grant any information besides than a name & an e-mail address.
+* **3.2.3.4** Data should be extracted out of what users share and allow to be visible, to analyze statistically and optimize user experience.
+* **3.2.3.5** User data shall be stored and processed according to General Data Protection Regulation(GDPR) and KVKK.
 #### **3.2.4 Security**<br>
-* Users shall not be able to track transaction history of other users.
-* System shall not be accessible through old versions of browsers.
-* E-mail and password info for users shall be encyripted before storage.
-* No user shall be granted admin permissions.
+* **3.2.4.1**  Users shall not be able to track transaction history of other users.
+* **3.2.4.2**  System shall not be accessible through old versions of browsers.
+* **3.2.4.3**  E-mail and password info for users shall be encyripted before storage.
+* **3.2.4.4**  No user shall be granted admin permissions.
