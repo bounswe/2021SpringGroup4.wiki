@@ -105,23 +105,18 @@ _To be updated._
 _To be updated._
 
 ### 3.2 Nonfunctional Requirements
-#### **3.2.1 Privacy**<br>
-_To be updated._
-#### **3.2.2 Security**<br>
-_To be updated._
-#### **3.2.3 Performance**<br>
-_To be updated._
-#### **3.2.4 Availability**<br>
-_To be updated._
-#### **3.2.5 Reliability**<br>
-_To be updated._
-#### **3.2.6 Standards**<br>
-_To be updated._
-
-## 4. Verification
-_To be updated._
-
-## 5. Appendixes
-_To be updated._
-
-
+#### **3.2.1 Availability**<br>
+* The system shall run as a web application, available through modern web browsers & an Android application.
+* Cross-platform languages shall not be used implementing the system.
+* The system language shall be English.
+#### **3.2.2 Standards**<br>
+* The system shall follow W3C Activity Stream Standard 2.0 to implement subscriptions & notifications
+* The semantic taggings should be supported with Wikidata.
+#### **3.2.3 Privacy**<br>
+* Users shall accept a privacy policy during a sign-up, setting permissions on personal data.
+* Users shall not be asked to grant any information besides than a name & an e-mail address.
+* Data should be extracted out of what users share and allow to be visible, to analyze statistically and optimize user experience.
+#### **3.2.4 Security**<br>
+* Users shall not be able to track transaction history of other users.
+* System shall not be accessible through old versions of browsers.
+* E-mail and password info for users shall be encyripted before storage.
