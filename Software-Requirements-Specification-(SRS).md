@@ -123,6 +123,8 @@ _Not determined as of now._
 * User shall be able to apply to participate in or spectate an event.
 * User shall be informed on whether he/she was admitted to the event.
 * After the event, user shall be able to give badges defined by event creators to other people.
+* Event creator shall be able to contact system maintainers for desired badge inclusion.
+* User shall be able to comment on the event page.
 ##### 3.1.1.6 Buying products and other services
 * User shall be able to search for equipment by sports type and location, and check its price and quality.
 
