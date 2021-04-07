@@ -25,3 +25,4 @@ _This page contains some of the questions we would like to have clarified by the
 22. Can users be able to sign up via their social media accounts? Or they only could sign up with valid e-mail adresses?
 23. Can event creators contact with place owners directly?
 24. Can any user create an event? Or does it only certain users create?
+25. Will be there online shopping and how will the payment be made? Or just will the system list stores nearby? 
