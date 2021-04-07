@@ -20,3 +20,7 @@ _This page contains some of the questions we would like to have clarified by the
 18. Can event creators invite particular users to their events?
 19. How does the system recommend users to other users? On what criteria?
 20. Should the system send reminders to users about upcoming events they have joined?
+21. Can users share their posts/badgets on social media platforms ?
+22. Can users be able to sign up via their social media accounts? Or they only could sign up with valid e-mail adresses?
+23. Can event creators contact with place owners directly?
+24. Can any user create an event? Or does it only certain users create?
