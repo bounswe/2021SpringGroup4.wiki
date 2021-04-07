@@ -31,6 +31,7 @@ Table of Contents
 | ---- | ------- | ------------------- | --------- |
 | Tolga Kerimoğlu    | 05.04.2021 | Initial structure and draft of first two sections set  | 1.0 |
 | Irfan Bozkurt    | 07.04.2021 | Non-functional requirements set  | 1.0 |
+| Tolga Kerimoğlu, Ece Dilara Aslan, İhsan Mert Atalay | 07.04.2021 | Initial system requirements  | 1.0 |
 
 
 ## 1. Introduction
@@ -129,7 +130,40 @@ _Not determined as of now._
 * User shall be able to search for equipment by sports type and location, and check its price and quality.
 
 #### **3.1.2 System Requirements**<br>
-_To be updated._
+##### 3.1.2.1 Sign in/up 
+* **3.1.2.1.1** The system shall provide users with options to create a new account or sign-in to an existing when they first open up the app.
+* **3.1.2.1.2** The system shall allow users to enter information about the kinds of sports they are interested in and their skill level while they are signing up.
+* **3.1.2.1.3** The system should allow users to recover their password by sending a password-recovery e-mail.
+* **3.1.2.1.4** The system shall verify the entered information before creating an account for registering users. Users who provide invalid information should not be allowed to create an account.
+##### 3.1.2.2 Search
+* **3.1.2.2.1** The system shall allow users to search for events, according to event name, location, sport, date.
+* **3.1.2.2.2** The system shall allow users to search for other users and view their location, schedule and interests if they have provided such information.
+* **3.1.2.2.3** The system shall allow users to search for other users by name, view their profile and follow other users.
+* **3.1.2.2.4** The system shall allow users to search for equipments for any sport they are interested in.
+##### 3.1.2.3 Events
+* **3.1.2.3.1** The system shall provide information about the events such as event name, location, date, and sport.
+* **3.1.2.3.2** The system shall maintain and provide analysis information about the events. 
+* **3.1.2.3.3** The system shall allow users to request joining an event.
+* **3.1.2.3.4** The system shall allow users to create events by specifying event name, location, date and sport. 
+* **3.1.2.3.5** If no matching sport type exist, the system shall allow event creators to specify the event characteristics.
+* **3.1.2.3.6** The system shall allow users to cancel events they have created.
+##### 3.1.2.4 Recommendations
+* **3.1.2.4.1** The system shall recommend users events based on their location, schedules and sports they are interested in.
+* **3.1.2.4.2** The system shall recommend event creators other users based on their location, interests and schedules.
+* **3.1.2.4.3** The system shall recommend sport-related content(gadgest, clothing, tools, merchandise) to users for the sports they are interested in.
+##### 3.1.2.5 Notifications
+* **3.1.2.5.1** The system shall send notifications to event creators when a user sends a request to one of their events.
+* **3.1.2.5.2** The system shall send notifications to users who are selected or not selected for a specific event.
+* **3.1.2.5.3** The system shall send notifications to users when one of the users they are following creates an event.
+##### 3.1.2.6 Badges
+* **3.1.2.6.1** The system shall allow users to give badges to others users who they have joined an event together with. 
+* **3.1.2.6.2** The system shall allow event creators to give badges to users who have participated in their events.
+* **3.1.2.6.3** The system shall provide a default selection of customizable badges. 
+* **3.1.2.6.4** The system should allow users to make requests for new badge types they would like to see available.
+##### 3.1.2.7 Interactions
+* **3.1.2.7.1** The system shall allow users to block other users. 
+* **3.1.2.7.2** The system shall not allow users to view other users profiles who have blocked them.
+* **3.1.2.7.3** The system should allow users to leave comments on the events they have participated in.
 
 ### 3.2 Nonfunctional Requirements
 #### **3.2.1 Availability**<br>
