@@ -2,7 +2,7 @@
 
 ***
 ## :muscle: About Me
-***
+
 I am a CMPE student at Boğaziçi University.
 
 I am interested in front-end and back-end web design.
