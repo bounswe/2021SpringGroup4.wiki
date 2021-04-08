@@ -42,8 +42,29 @@ The purpose of this document is to build an online system to support people who 
 ### 1.2 Product Scope
 Our platform aims to assist people in finding and participating nearby amateur sports events easily. The system will allow users to either share an event they are organizing to gather participants or to discover nearby events to potentially participate. Our goal is, above all, to provide a comfortable user experience along with bringing people together.
 
-### 1.3 Definitions, Acronyms and Abbreviations
-_To be updated_
+### 1.3 Glossary
+**Account:** 
+**Activity History:** A record of past events a user has attended/created.
+**Activity Stream Standard:**
+**Applier:**
+**Attendee:** The users who have been selected to join a particular event.
+**Badge:** A visual indicator of commendations or complaints that can be given to users by other users that is visible in a user's profile.
+**Comment:**
+**Event:** Sports organizations conducted by the users. Identified by characteristics such as sports type, venue, number of participants etc.
+**Event Creator:** A user who created an event visible in the application.
+**GDPR:**
+**KVKK:**
+**Notification:** A visual indicator notifying a user.
+**Register:** Creating an account on the application using an email and password.
+**Semantic Tagging:**
+**Spectator:** 
+**Subscription:**
+**System:**
+**System Maintainer:**
+**Transaction History:**
+**User:** Any person using the application.
+**User Profile:**
+**Wikidata:**
 
 ### 1.4 Document Overview
 Rest of this document will cover, in detail, the structure of the project, it's features and different types of requirements following the IEEE SRS documentation standards. 
