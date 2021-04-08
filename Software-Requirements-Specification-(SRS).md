@@ -33,6 +33,7 @@ Table of Contents
 | Irfan Bozkurt    | 07.04.2021 | Non-functional requirements set  | 1.0 |
 | Tolga Kerimoğlu, Ece Dilara Aslan, İhsan Mert Atalay | 07.04.2021 | Initial system requirements  | 1.0 |
 | Berkay Gümüş, Mehmet Hilmi Dündar, Salih Furkan Akkurt | 07.04.2021 | Initial user requirements  | 1.0 |
+| Ece Dilara Aslan, Irfan Bozkurt, Mehmet Hilmi Dündar, Tolga Kerimoğlu, Yağmur Selek | 08.04.2021 | Initial glossary  | 1.0 |
 
 ## 1. Introduction
 
@@ -43,28 +44,23 @@ The purpose of this document is to build an online system to support people who 
 Our platform aims to assist people in finding and participating nearby amateur sports events easily. The system will allow users to either share an event they are organizing to gather participants or to discover nearby events to potentially participate. Our goal is, above all, to provide a comfortable user experience along with bringing people together.
 
 ### 1.3 Glossary
-**Account:** 
+**Account:** An identity created for a person in the system. 
 **Activity History:** A record of past events a user has attended/created.
-**Activity Stream Standard:**
-**Applier:**
+**Applier:** The users who have requested to join a particular event.
 **Attendee:** The users who have been selected to join a particular event.
 **Badge:** A visual indicator of commendations or complaints that can be given to users by other users that is visible in a user's profile.
-**Comment:**
+**Comment:** A user message about an event visible to any other user.
 **Event:** Sports organizations conducted by the users. Identified by characteristics such as sports type, venue, number of participants etc.
 **Event Creator:** A user who created an event visible in the application.
-**GDPR:**
-**KVKK:**
 **Notification:** A visual indicator notifying a user.
 **Register:** Creating an account on the application using an email and password.
-**Semantic Tagging:**
-**Spectator:** 
-**Subscription:**
-**System:**
-**System Maintainer:**
-**Transaction History:**
+**Spectator:** An attendee of an event who is not a player in the game.
+**Subscription:** The mechanism of following other users to get notified when they create an event.
+**System:** The collection of hardware, software and the network containing the application.
+**System Maintainer:** A person managing the system, considering its health and maintainability.
+**Transaction History:** A record of a users past monetary transactions.
 **User:** Any person using the application.
-**User Profile:**
-**Wikidata:**
+**User Profile:** A customizable page containing information about a user.
 
 ### 1.4 Document Overview
 Rest of this document will cover, in detail, the structure of the project, it's features and different types of requirements following the IEEE SRS documentation standards. 
@@ -191,13 +187,13 @@ _Not determined as of now._
 * **3.2.1.3**  The system language shall be English.
 #### **3.2.2 Standards**<br>
 * **3.2.2.1** The system shall follow W3C Activity Stream Standard 2.0 to implement subscriptions & notifications
-* **3.2.2.2**  The semantic taggings should be supported with Wikidata.
+* **3.2.2.2**  The [semantic taggings](https://www.igi-global.com/dictionary/social-semantic-bookmarking-soboleo/35139#:~:text=Semantic%20Tagging%20is%20the%20process,facilitate%20better%20retrieval%20later%20on.) should be supported with [Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page).
 #### **3.2.3 Privacy**<br>
 * **3.2.3.1**  Users shall accept a privacy policy during a sign-up, setting permissions on personal data.
 * **3.2.3.2**  Users should be able to block each other, further specifying who can see their data.
 * **3.2.3.3**  Users shall not be asked to grant any information besides than a name & an e-mail address.
 * **3.2.3.4** Data should be extracted out of what users share and allow to be visible, to analyze statistically and optimize user experience.
-* **3.2.3.5** User data shall be stored and processed according to General Data Protection Regulation(GDPR) and KVKK.
+* **3.2.3.5** User data shall be stored and processed according to [General Data Protection Regulation(GDPR)](https://gdpr-info.eu/) and [KVKK](https://www.kisiselverilerinkorunmasi.org/kanunu-6698-sayili/).
 #### **3.2.4 Security**<br>
 * **3.2.4.1**  Users shall not be able to track transaction history of other users.
 * **3.2.4.2**  System shall not be accessible through old versions of browsers.
