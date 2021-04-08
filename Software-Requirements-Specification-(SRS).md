@@ -44,23 +44,23 @@ The purpose of this document is to build an online system to support people who 
 Our platform aims to assist people in finding and participating nearby amateur sports events easily. The system will allow users to either share an event they are organizing to gather participants or to discover nearby events to potentially participate. Our goal is, above all, to provide a comfortable user experience along with bringing people together.
 
 ### 1.3 Glossary
-**Account:** An identity created for a person in the system. <br>
-**Activity History:** A record of past events a user has attended/created.<br>
-**Applier:** The users who have requested to join a particular event.<br>
-**Attendee:** The users who have been selected to join a particular event.<br>
-**Badge:** A visual indicator of commendations or complaints that can be given to users by other users that is visible in a user's profile.<br>
-**Comment:** A user message about an event visible to any other user.<br>
-**Event:** Sports organizations conducted by the users. Identified by characteristics such as sports type, venue, number of participants etc.<br>
-**Event Creator:** A user who created an event visible in the application.<br>
-**Notification:** A visual indicator notifying a user.<br>
-**Register:** Creating an account on the application using an email and password.<br>
-**Spectator:** An attendee of an event who is not a player in the game.<br>
-**Subscription:** The mechanism of following other users to get notified when they create an event.<br>
-**System:** The collection of hardware, software and the network containing the application.<br>
-**System Maintainer:** A person managing the system, considering its health and maintainability.<br>
-**Transaction History:** A record of a users past monetary transactions.<br>
-**User:** Any person using the application.<br>
-**User Profile:** A customizable page containing information about a user.<br>
+**Account:** _An identity created for a person in the system_. <br>
+**Activity History:**_ A record of past events a user has attended/created._<br>
+**Applier:** _The users who have requested to join a particular event._<br>
+**Attendee:** _The users who have been selected to join a particular event._<br>
+**Badge:**_ A visual indicator of commendations or complaints that can be given to users by other users that is visible in a user's profile._<br>
+**Comment:** _A user message about an event visible to any other user._<br>
+**Event:** _Sports organizations conducted by the users. Identified by characteristics such as sports type, venue, number of participants etc._<br>
+**Event Creator:**_ A user who created an event visible in the application.<br>_
+**Notification:** _A visual indicator notifying a user._<br>
+**Register:** _Creating an account on the application using an email and password.<br>_
+**Spectator:** _An attendee of an event who is not a player in the game._<br>
+**Subscription:** _The mechanism of following other users to get notified when they create an event._<br>
+**System:** _The collection of hardware, software and the network containing the application._<br>
+**System Maintainer:** _A person managing the system, considering its health and maintainability._<br>
+**Transaction History:** _A record of a users past monetary transactions._<br>
+**User:** _Any person using the application._<br>
+**User Profile:** _A customizable page containing information about a user._<br>
 
 ### 1.4 Document Overview
 Rest of this document will cover, in detail, the structure of the project, it's features and different types of requirements following the IEEE SRS documentation standards. 
