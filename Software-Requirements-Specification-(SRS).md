@@ -45,13 +45,13 @@ Our platform aims to assist people in finding and participating nearby amateur s
 
 ### 1.3 Glossary
 **Account:** _An identity created for a person in the system_. <br>
-**Activity History:**_ A record of past events a user has attended/created._<br>
+**Activity History:**_A record of past events a user has attended/created._<br>
 **Applier:** _The users who have requested to join a particular event._<br>
 **Attendee:** _The users who have been selected to join a particular event._<br>
-**Badge:**_ A visual indicator of commendations or complaints that can be given to users by other users that is visible in a user's profile._<br>
+**Badge:** _A visual indicator of commendations or complaints that can be given to users by other users that is visible in a user's profile._<br>
 **Comment:** _A user message about an event visible to any other user._<br>
 **Event:** _Sports organizations conducted by the users. Identified by characteristics such as sports type, venue, number of participants etc._<br>
-**Event Creator:**_ A user who created an event visible in the application.<br>_
+**Event Creator:**_A user who created an event visible in the application.<br>_
 **Notification:** _A visual indicator notifying a user._<br>
 **Register:** _Creating an account on the application using an email and password.<br>_
 **Spectator:** _An attendee of an event who is not a player in the game._<br>
