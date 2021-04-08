@@ -72,17 +72,15 @@ _This section will be updated, ideally with a top level data flow diagram after 
 * The semantic tagging should be supported with [Wikidata.org](https://www.wikidata.org/wiki/Wikidata:Main_Page).
 
 ### 2.4 User Characteristics 
-Users of the system should be able to discover sports events nearby a given location, apply to participate in them, create events if they wish, find equipment for the sports they are interested in and just follow the event flow in general and get information about statistics of previous events and sports types. The systems will support 2 different user privileges, participant and event creator. 
+Users of the system should be able to discover sports events nearby a given location, apply to participate in them, create events if they wish, find equipment for the sports they are interested in and just follow the event flow in general and get information about statistics of previous events and sports types. 
 
-Both types of users should be able to do the following functions:
+Users should be able to do the following functions:
 * Register to the system
 * Discover potential sports events of interest based on time and location
 * Express interest in joining an event
 * Find equipment related to the sports they are interested in
 * See their activities based on analysis performed by the system. Activities about sports such as average age of participants, region and season can be viewed
 * Give badges to the players
-
-Event creators should be able to do the following functions:
 * Create events and make them available for people to apply for
 * Make decisions of who can participate and inform the appliers using the system
 * Select the type of sports event when creating an event
