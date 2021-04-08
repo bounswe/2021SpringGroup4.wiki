@@ -61,7 +61,7 @@ This product is built by the students of the Fundamentals of Software Engineerin
 
 * **Events:** Includes any information related to events that have been created, such as location, reference to the organizing user, type of sport/sports in contains, number of people who can participate, users who have applied to participate, users who have been selected to participate by the organizer.
 
-* **Sports:** Includes information about each type of sport that is recognized by the system, such as references to equipment related to it, analysis information of previous participants of the sport such as age, analysis information of previous events of the sport such as region and season and it's popularity. 
+* **Sports:** Includes information about each type of sports that is recognized by the system, such as references to equipment related to it, analysis information of previous participants of the sport such as age, analysis information of previous events of the sport such as region and season and its popularity. 
 
 ### 2.2 Product Functions
 _This section will be updated, ideally with a top level data flow diagram after the specifics have been decided upon._
@@ -72,7 +72,7 @@ _This section will be updated, ideally with a top level data flow diagram after 
 * The semantic tagging should be supported with [Wikidata.org](https://www.wikidata.org/wiki/Wikidata:Main_Page).
 
 ### 2.4 User Characteristics 
-Users of the system should be able to discover sports events nearby a given location, apply to participate in them, create events if they wish, find equipment for the sports they are interested in and just follow the event flow in general and get information about statistics of previous events and sport types. The systems will sport 2 different user privileges, participant and event creator. 
+Users of the system should be able to discover sports events nearby a given location, apply to participate in them, create events if they wish, find equipment for the sports they are interested in and just follow the event flow in general and get information about statistics of previous events and sports types. The systems will support 2 different user privileges, participant and event creator. 
 
 Both types of users should be able to do the following functions:
 * Register to the system
@@ -111,7 +111,7 @@ _Not determined as of now._
 * **3.1.1.3.1** User shall be able to delete his/her account.
 * **3.1.1.3.2** User shall be able to customize notifications.
 ##### 3.1.1.4 Creating events
-* **3.1.1.4.1** Any user shall be to create events.
+* **3.1.1.4.1** Any user shall be able to create events.
 * **3.1.1.4.2** Event creator shall provide location, date, duration, and type of an event when creating an event.
 * **3.1.1.4.3** Type of an event shall include its name, rules, number of people needed, required equipment, skill level.
 * **3.1.1.4.4** If the desired type cannot be found, user shall be able to use characteristics to define an event.
@@ -127,7 +127,7 @@ _Not determined as of now._
 * **3.1.1.5.6** Event creator shall be able to contact system maintainers for desired badge inclusion.
 * **3.1.1.5.7** User shall be able to comment on the event page.
 ##### 3.1.1.6 Buying products and other services
-* **3.1.1.6.1** User shall be able to search for equipment by sports type and location, and check its price and quality.
+* **3.1.1.6.1** User shall be able to search for equipment by sport and location, and check its price and quality.
 
 #### **3.1.2 System Requirements**<br>
 ##### 3.1.2.1 Sign in/up 
@@ -145,7 +145,7 @@ _Not determined as of now._
 * **3.1.2.3.2** The system shall maintain and provide analysis information about the events. 
 * **3.1.2.3.3** The system shall allow users to request joining an event.
 * **3.1.2.3.4** The system shall allow users to create events by specifying event name, location, date and sport. 
-* **3.1.2.3.5** If no matching sport type exist, the system shall allow event creators to specify the event characteristics.
+* **3.1.2.3.5** If no matching sports type exist, the system shall allow event creators to specify the event characteristics.
 * **3.1.2.3.6** The system shall allow users to cancel events they have created.
 ##### 3.1.2.4 Recommendations
 * **3.1.2.4.1** The system shall recommend users events based on their location, schedules and sports they are interested in.
