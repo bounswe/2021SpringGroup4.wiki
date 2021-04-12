@@ -25,7 +25,7 @@ This is the wiki page that I document my effort week by week.
 
     | Type Of Work | Task | Duration
     | :---: | --- | --- |
-    | `Research`<br>`Study` | Looked over system requirements of previous projects,<br>reviewed our project and thought about its system requirements | 1.5 hours |
+    | `Research`<br>`Study` | Looked over system requirements of previous projects,<br>reviewed our project, thought about its system requirements and questions to be asked to the customer | 1.5 hours |
     | `Documentation`| Created a draft of system requirements | 1.5 hours |
     | `Meeting`<br>`Documentation` | Attended a subgroup meeting,<br>documented system requirements with Tolga and Mert | 2 hours |
     | `Meeting`<br>`Documentation` | Attended a subgroup meeting,<br>documented glossary of our SRS together | 1 hour |
