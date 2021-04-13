@@ -16,7 +16,7 @@ This page is my personal effort page. Every week my personal efforts are recorde
 * **Meeting**: The Second Group Meeting (1 hour)
 ***
 # 3th Week (5-11 April):
-* **Meeting**: Attending the first sub group meeting to determine user requierments (1.5 hour)
+* **Meeting**: Attending the first sub group meeting to determine user requirements (1.5 hour)
 * **Study**: Learning about user requirements from project examples (1 hour)
-* **Meeting**: Attending the second sub group meeting to determine flossory part (1.5 hour)
+* **Meeting**: Attending the second sub group meeting to determine glossary part (1.5 hour)
 ***
