@@ -2,17 +2,29 @@
 This page shows my personal efforts and works throughout the semester. And it will be updated every week.
 
 # History
-**1.st Week [22-30 March 2021]**
 
-| Task          | Duration |  Type of Work | 
-| ------------- | ------------- | ------------- |
-| Attended to group first meeting on zoom  | 1 hour     |  Organization  | 
-| Created Personal wiki page              | 20 minutes  |  Documentation  | 
-| Created Effort documentation wiki page  | 20 minutes  |  Documentation  | 
-| Edited wiki home page                   | 30 minutes  |  Documentation  | 
-| Edited wiki sidebar                     | 30 minutes  |  Documentation  |
-| Research new label ideas for issues     | 1 hours     |     Research  | 
-| Github Repo Research                    | 2 hours     |     Research | 
-| Study git as a version management system    | 1 hours  |  Study | 
-| Learn git and git commands and installation | 2 hours  |  Study  | 
+* **1st Week [March 22-30th 2021]**
 
+| Type of Work | Task | Duration | 
+|:------------:|------|:--------:|
+| `Meeting`               | Attended to group first meeting on Zoom      |  1 hour | 
+| `Documentation`         | Created Personal wiki page                   | 20 minutes  |    
+| `Documentation`         | Created Effort documentation wiki page       | 20 minutes  | 
+| `Documentation`         | Edited wiki home page                        |  30 minutes | 
+| `Documentation`         | Edited wiki sidebar                          |  30 minutes  |
+| `Research`<br>`Study`   | Research new label ideas for issues          | 1 hour  | 
+| `Research`<br>`Study`   | Github Repo Research                         |  2 hours | 
+| `Research`<br>`Study`   | Study git as a version management system     |  1 hours | 
+| `Research`<br>`Study`   | Learn git and git commands and installation  |  2 hours | 
+
+
+* **2nd Week [March 29th - April 4th 2021]**
+
+| Type of Work | Task | Duration |
+|:------------:|------|:--------:|
+| `Meeting` | Attended weekly group meeting on Zoom (2nd meeting)                          | 40 minutes |
+| `Research`<br>`Study` | Went over the lecture slides                                      | 1 hour |
+| `Research`<br>`Study` | Researched how to write a software requirements specification(SRS) | 1 hour |
+| `Meeting` | Attended group meeting on Zoom about our newly assigned project                | 1 hour |
+| `Documentation` | Collected personal github repos page under the same page               | 15 minutes |
+| `Documentation` | Updated my personal wiki page according to the template               | 10 minutes |
