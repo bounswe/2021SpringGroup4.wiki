@@ -20,9 +20,12 @@ Group meeting, logistic, 30 mar 9:30pm, 1h
 Read 'Requirements Elicitation.pdf', project 1 description from 'Cmpe352 Project Descriptions.pdf', 'Project Lifecycles and Requirements.pdf', and [link](https://www.perforce.com/blog/alm/how-write-software-requirements-specification-srs-document), study, 3 apr, 1h  
 Group meeting related to SRS, logistic, 3 apr, 40m  
 
-**Week 3, 5 apr:** (to be done)  
+**Week 3, 5 apr:**  
 Studied user requirements, study, 7 apr, 30m  
 Group meeting with a couple members for user requirements, study, 7 apr, 1h  
-Added user requirements in SRS, 7 apr, 20m
+Added user requirements in SRS, 7 apr, 20m  
+
+**Week 4, 12 apr:** (to be done)  
+
 
 task structure: task_name, work_type, date, duration
