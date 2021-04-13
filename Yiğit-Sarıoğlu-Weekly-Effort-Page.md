@@ -28,3 +28,14 @@ This page shows my personal efforts and works throughout the semester. And it wi
 | `Meeting` | Attended group meeting on Zoom about our newly assigned project                | 1 hour |
 | `Documentation` | Collected personal github repos page under the same page               | 15 minutes |
 | `Documentation` | Updated my personal wiki page according to the template               | 10 minutes |
+
+* **3rd Week [April 5-11th 2021]**
+
+| Type of Work | Task | Duration |
+|:------------:|------|:--------:|
+| `Research`<br>`Study` |   Searching similar domains on the market and analyze             | 1 hour |
+| `Research`<br>`Study` | Research on the non-functional requirements.                      | 30 minutes |
+| `Documentation` | Post questions to be clarified by the customer (added wiki page)        | 15 minutes |
+| `Meeting` | Attended group meetings on slack and whatsapp                                 | 30 minutes |
+
+
