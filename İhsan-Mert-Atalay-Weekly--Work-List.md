@@ -29,3 +29,5 @@ This will be the main documentation i will be updating throughout the semester a
 * **Week of April 5th-11th**
     | Type Of Work | Task | Duration
     | :---: | --- | --- |
+    | `ResearchStudy` | Workink on system requirentments| 30 minutes |
+    | `Meeting` | Attended  the group's meeting with tolga and ece to prepare system requrirentmenst | 2 hour |
