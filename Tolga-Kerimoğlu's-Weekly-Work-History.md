@@ -33,3 +33,9 @@ This will be the main documentation i will be updating throughout the semester a
     | `Documentation`<br>`Course Work` | Attended the weekly PS and got clarifications on many questions we had for the customer. Since not everyone from the group has joined i have created a Slack channel called 'ps-notes' and written down what has been discussed in the PS | ~2 hours |
     | `Assignment`| Did some research on how to write System Requirements, checked out previous groups works and posted my suggestions for discussion on Slack. | 1.5 hours |
     | `Assignment`<br/> `Meeting` | Had a meeting with Ece and Mert as we finalized our draft of System Requirements. Updated the SRS accordingly. | ~2 hours |
+    | `Assignment`<br/> `Meeting` | Had a meeting with Ece, Yağmur, İrfan and we created the Glossary together. Updatd the SRS accordingly. | 1 hour |
+
+* **Week of April 12th-18th**
+    | Type Of Work | Task | Duration
+    | :---: | --- | --- |
+    | `Lecture` <br> `Communicator` | Attended the lecture and presented our groups work on requirements to the instructor | 2 hours |
