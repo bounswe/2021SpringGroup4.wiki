@@ -1,31 +1,19 @@
-Welcome to my personal wiki page 
+## :muscle: About Me
+Hi.. It's me Yiğit, I am currently a Computer Engineering student (3rd year) at Bogazici University. I'm interested in basketball,swimming and programming.
 
-## About me
+## :mage_man: Skills 
+* **Programming Languages:**  Java, Python, C, C++
+* **Tools/Frameworks:** Java Spring, Django
+* **Familiar:** Html, CSS, MySQL, Wordpress, Opencart, Arduino, Raspberry pi
 
-It's me Yiğit, I am currently a Computer Engineering student (3rd year) at Bogazici University.
 
-## Skills
+## :timer_clock: Time Track
+Weekly work i have done can be found [here](https://github.com/bounswe/2021SpringGroup4/wiki/Yi%C4%9Fit-Sar%C4%B1o%C4%9Flu-Weekly-Effort-Page).
 
-* Java
-* C
-* C++
-* Python
-* Html & Css
+## :ok_hand: Favorite Repositories
+Check out some of my favorite repositories [here](https://github.com/bounswe/2021SpringGroup4/wiki/Favorite-Repositories).
 
-## Interests
-
-* Iot (Internet of Things)
-* Raspberry Pi
-* Arduino
-* Offensive security (Kali Linux)
-
-## Hobbies
-
-* Basketball
-* Swimming
-* Reading books
-
-## Contact me
+## Contact Me
 
 **E-mail :** yigit.sarioglu@boun.edu.tr 
 
@@ -33,6 +21,7 @@ It's me Yiğit, I am currently a Computer Engineering student (3rd year) at Boga
 
 **Github** : [yigitsarioglu](https://github.com/yigitsarioglu)
 
-See you soon ! 👍 
+
+See you soon again ! 👍 
  
 ![](https://media.giphy.com/media/JpBJrf5Z5XWO3o7Tf0/giphy.gif)
