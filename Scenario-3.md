@@ -4,6 +4,13 @@
 * Lives in Levent, Istanbul
 * Currently a senior computer engineering student at Boğaziçi University
 * Likes to ski and participate in community events
+
+## Story
+Ferit enjoys skiing and he joined the university's ski club in the first year of college.
+He goes to ski resorts with his friends on holidays.
+He wants to ski in Uludağ with his friends in the next semester. But he needs to buy a new snowboard because his old one is broken.
+While wandering around campus, he saw our ads on the wall and it seems interesting to him. Then he visited our site by reading the QR code in the ad and registered our website.
+
 ## Precondition 
 * Ferit is a registered user of our website and logged in.
 * He has already given his location information.
