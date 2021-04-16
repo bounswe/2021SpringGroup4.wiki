@@ -159,7 +159,7 @@ _Not determined as of now._
 * **3.1.2.3.1** The system shall provide information about the events such as event name, location, date, sport and the number of players.
 * **3.1.2.3.2** The system shall maintain and provide analysis information about the events. 
 * **3.1.2.3.3** The system shall allow users to request joining an event.
-* **3.1.2.3.4** The system shall allow users to create events by specifying event name, location, date and sport. 
+* **3.1.2.3.4** The system shall allow users to create events by specifying event name, location, date, sport and the number of players. 
 * **3.1.2.3.5** The system shall provide default sport types for the event creators to select from.
 * **3.1.2.3.6** If no matching sports type exist, the system shall allow event creators to specify the event characteristics.
 * **3.1.2.3.7** The system shall allow users to cancel events they have created.
