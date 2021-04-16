@@ -163,6 +163,7 @@ _Not determined as of now._
 * **3.1.2.3.5** The system shall provide default sport types for the event creators to select from.
 * **3.1.2.3.6** If no matching sports type exist, the system shall allow event creators to specify the event characteristics.
 * **3.1.2.3.7** The system shall allow users to cancel events they have created.
+* **3.1.2.3.8** The system shall not allow users to apply to full events.
 ##### 3.1.2.4 Recommendations
 * **3.1.2.4.1** The system shall recommend users events based on their location, schedules and sports they are interested in.
 * **3.1.2.4.2** The system shall recommend event creators other users based on their location, interests and schedules.
