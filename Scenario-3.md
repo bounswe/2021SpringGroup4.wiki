@@ -1,4 +1,3 @@
-#  Scenario 3
 ## User and Their Persona
 * Ferit Şahin
 * 22 years old
