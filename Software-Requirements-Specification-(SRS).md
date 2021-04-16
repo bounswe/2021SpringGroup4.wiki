@@ -156,7 +156,7 @@ _Not determined as of now._
 * **3.1.2.2.3** The system shall allow users to search for other users by name, view their profile and follow other users.
 * **3.1.2.2.4** The system shall allow users to search for equipment for any sport they are interested in.
 ##### 3.1.2.3 Events
-* **3.1.2.3.1** The system shall provide information about the events such as event name, location, date, and sport.
+* **3.1.2.3.1** The system shall provide information about the events such as event name, location, date, sport and the number of players.
 * **3.1.2.3.2** The system shall maintain and provide analysis information about the events. 
 * **3.1.2.3.3** The system shall allow users to request joining an event.
 * **3.1.2.3.4** The system shall allow users to create events by specifying event name, location, date and sport. 
