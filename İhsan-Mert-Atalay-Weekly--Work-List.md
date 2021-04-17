@@ -31,3 +31,8 @@ This will be the main documentation i will be updating throughout the semester a
     | :---: | --- | --- |
     | `ResearchStudy` | Workink on system requirentments| 30 minutes |
     | `Meeting` | Attended  the group's meeting with tolga and ece to prepare system requrirentmenst | 2 hour |
+
+* **Week of April 12th-18th**
+    | Type Of Work | Task | Duration
+    | :---: | --- | --- |
+    | `Lecture` | Attended the lecture | 2 hours |
