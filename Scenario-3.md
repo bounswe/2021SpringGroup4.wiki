@@ -27,7 +27,7 @@ While wandering around campus, he saw our ads on the wall and it seems interesti
 7. He sees several snowboards and clicks on one based on its price and appearance.
 8. He gets redirected to the shopping website.
 ## Acceptance Criteria
-* User shall be able to search for equipment by sport and location, and check its price and quality.(3.1.1.6.1)
-* The system shall recommend sport-related content(gadgets, clothing, tools, merchandise) to users for the sports they are interested in.(3.1.2.4.3)
+* **3.1.1.6.1** User shall be able to search for equipment by sport and location, and check its price and quality.
+* **3.1.2.4.3** The system shall recommend sport-related content (gadgets, clothing, tools, merchandise) to users for the sports they are interested in.
 
 
