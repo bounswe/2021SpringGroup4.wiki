@@ -146,7 +146,7 @@ _Not determined as of now._
 
 #### **3.1.2 System Requirements**<br>
 ##### 3.1.2.1 Sign in/up 
-* **3.1.2.1.1** The system shall provide users with options to create a new account or sign-in to an existing when they first open up the app.
+* **3.1.2.1.1** The system shall provide users with options to create a new account or sign-in to an existing.
 * **3.1.2.1.2** The system shall allow users to enter information about the kinds of sports they are interested in and their skill level while they are signing up.
 * **3.1.2.1.3** The system should allow users to recover their password by sending a password-recovery e-mail.
 * **3.1.2.1.4** The system shall verify the entered information before creating an account for registering users. Users who provide invalid information should not be allowed to create an account.
@@ -166,7 +166,7 @@ _Not determined as of now._
 * **3.1.2.3.8** The system shall allow users to cancel events they have created.
 * **3.1.2.3.9** The system shall not allow users to apply to full events.
 ##### 3.1.2.4 Recommendations
-* **3.1.2.4.1** The system shall recommend users events based on their location, schedules and sports they are interested in.
+* **3.1.2.4.1** The system shall recommend users events based on their location and sports they are interested in.
 * **3.1.2.4.2** The system shall recommend event creators other users based on their location, interests and schedules.
 * **3.1.2.4.3** The system shall recommend sport-related content(gadgets, clothing, tools, merchandise) to users for the sports they are interested in.
 ##### 3.1.2.5 Notifications
@@ -182,6 +182,11 @@ _Not determined as of now._
 * **3.1.2.7.1** The system shall allow users to block other users. 
 * **3.1.2.7.2** The system shall not allow users to view other users profiles who have blocked them.
 * **3.1.2.7.3** The system should allow users to leave comments on the events they have participated in.
+##### 3.1.2.8 Guest Users
+* **3.1.2.8.1** The system shall allow guest users to search for events based on location and areas of interest. 
+* **3.1.2.8.2** The system shall allow guest users to display events with location and time based on their search. 
+* **3.1.2.8.3** The system shall not allow guest users to apply for events. 
+* **3.1.2.8.4** The system should display a registration warning to the guest users while they're in the app.
 
 ### 3.2 Nonfunctional Requirements
 #### **3.2.1 Availability**<br>
