@@ -39,5 +39,5 @@ My week by week work can be tracked through this wiki page.
     | :---: | --- | --- |
     | `Meeting` | Attended the groups first weekly meeting where we have discussed how we were going to tackle this weeks assignment and divided ourself into 3 subgroups where each subgroup would handle a single scenario | 1 hour |
     | `Assignment` <br> `Meeting`| Had a Zoom meeting with Yağmur and Berkay where we have written out the scenario for event creation (persona, story, action, goals, acceptance criteria) | 2 hours |
-    | `Meeting` <br> `Moderation` | Attended the groups second weekly meeting where we have discussed the scenarios created by the each subgroup, discussed inconsistencies and determined a plan for mock-ups  | 1.5 hours |
+    | `Meeting` | Attended the groups second weekly meeting where we have discussed the scenarios created by the each subgroup, discussed inconsistencies and determined a plan for mock-ups  | 1.5 hours |
     | `Assignment` | Had a Zoom meeting with Yağmur and Berkay we have created the mockup for our scenario using Pencil Project software. We drew the mockups and shared screen. | 2 hours |
