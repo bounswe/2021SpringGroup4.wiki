@@ -62,7 +62,7 @@ Hasan is a software engineer, waiting for his next promotion. He's a fairly soci
 ### 
 6. He receives a pop-up which states that event creation is successful, he leaves the website.
 
-<img src="https://i.resmim.net/yIoU6.png" width="900" height="600">
+<img src="https://i.resmim.net/1CWzr.png" width="900" height="600">
 
 ### 
 7. He visits the website from time to time and checks his notifications to see who have applied to join the game.
