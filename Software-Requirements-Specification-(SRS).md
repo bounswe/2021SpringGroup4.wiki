@@ -187,7 +187,6 @@ _Not determined as of now._
 * **3.1.2.8.1** The system shall allow guest users to search for events based on location and areas of interest. 
 * **3.1.2.8.2** The system shall allow guest users to display events with location and time based on their search. 
 * **3.1.2.8.3** The system shall not allow guest users to apply for events. 
-* **3.1.2.8.4** The system should display a registration warning to the guest users while they're in the app.
 
 ### 3.2 Nonfunctional Requirements
 #### **3.2.1 Availability**<br>
