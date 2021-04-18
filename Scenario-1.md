@@ -1,3 +1,5 @@
+<img src="https://img-s2.onedio.com/id-5bc46a5234911f671c302e35/rev-2/w-635/listing/o-50x45/f-jpg-webp/s-a345a0916e9058192426ea658a66f10d4e78b968.webp" width="600" height="400">
+
 ## User and Their Persona
 
 * Ayşen Gruda
