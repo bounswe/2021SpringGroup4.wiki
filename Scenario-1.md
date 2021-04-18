@@ -31,7 +31,8 @@ Ayşen serves as an accountant for big firms to direct their investments. She wa
 ## Actions
 
 1. Ayşen scrolls down on Instagram and runs across an ad of ours. Gets in for further examination.
-3. She hits the events section for a quick search and selects the sport type "tennis" from the options provided.
+2. She encounters the main screen & chooses to run a search before registration.
+3. She selects the sport type "tennis" from the options provided.
 4. She enters the location, and specifies a range of date and time in the form displayed. Clicks "find".
 5. She receives a list of tennis players organising a match, with their corresponding dates and locations.
 6. She notices the warning below the screen saying guests need to create a profile to apply for the events.
