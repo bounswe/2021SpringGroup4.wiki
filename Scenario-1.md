@@ -17,7 +17,7 @@ Ayşen serves as an accountant for big firms to direct their investments. She wa
 
 ## Preconditions
 
-* Ayşen visits the application as a guest user, not registered. _(not sure, we may allow users to see content thru website but require a signup for app usage.)_
+* Ayşen visits the application as a guest user, not registered.
 * Ayşen already possesses equipment for tennis.
 * Ayşen owns an Android system on which she can use the application.
 
