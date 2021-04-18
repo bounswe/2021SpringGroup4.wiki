@@ -34,8 +34,8 @@ Ayşen serves as an accountant for big firms to direct their investments. She wa
 2. She encounters the login screen & chooses to run a search before registration.
 3. She selects the sport type "tennis" from the options provided.
 4. She enters the location, and specifies a range of date and time in the form displayed. Clicks "find".
-5. She receives a list of tennis players organising a match, with their corresponding dates and locations.
-6. She notices the warning below the screen saying guests need to create a profile to apply for the events.
+5. She receives a list of tennis players organising a match, corresponding dates and locations. Picks one event.
+6. In the event page, she notices the warning saying guests need to create a profile to apply for the events.
 7. She finds the registration section from the user interface & creates an account.
 8. She visits the main page and sees a list of suggested games in her interests w.r.t. date & location.
 9. She picks a tennis match she likes and visits the event page. Likes the event and clicks "apply".
@@ -58,3 +58,47 @@ Ayşen serves as an accountant for big firms to direct their investments. She wa
 * **3.1.2.5.2** The system shall send notifications to users who are selected or not selected for a specific event.
 * **3.1.1.5.5** After the event, user shall be able to give badges defined by event creators to other people.
 * **3.1.2.6.1** The system shall allow users to give badges to others users who they have joined an event together with. 
+
+
+## Mockup
+
+1. Ayşen scrolls down on Instagram and runs across an ad of ours. Gets in for further examination.
+2. She encounters the login screen & chooses to run a search before registration.
+<img src="https://i.resmim.net/yotZJ.png">
+
+### 
+
+3. She selects the sport type "tennis" from the options provided.
+4. She enters the location, and specifies a range of date and time in the form displayed. Clicks "find".
+5. She receives a list of tennis players organising a match, with corresponding dates and locations. Picks one event.
+<img src="https://i.resmim.net/yt6a8.png">
+
+### 
+
+6. In the event page, she notices the warning saying guests need to create a profile to apply for the events.
+<img src="https://i.resmim.net/yozgW.png">
+
+### 
+
+7. She finds the registration section from the user interface & creates an account.
+   
+<img src="https://i.resmim.net/yoFLR.png">  <img src="https://i.resmim.net/yt22L.png"> 
+
+### 
+8. She visits the main page and sees a list of suggested games in her interests w.r.t. date & location.
+<img src="https://i.resmim.net/ytI5s.png">
+
+### 
+9. She picks a tennis match she likes and visits the event page. Likes the event and clicks "apply".
+<img src="https://i.resmim.net/ytUXB.png">
+
+### 
+10. After some time, she receives a notification informing their opponent accepted their application.
+11. As event time comes closer, she receives reminders in form of notifications.
+<img src="https://i.resmim.net/ytjFy.png">
+
+### 
+12. Match occurs and Ayşen figures out she can grant badges to their opponent & goes with "fair play".
+<img src="https://i.resmim.net/ytxCM.png">
+
+
