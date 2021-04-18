@@ -34,7 +34,7 @@ Table of Contents
 | Tolga Kerimoğlu, Ece Dilara Aslan, İhsan Mert Atalay | 07.04.2021 | Initial system requirements  | 1.0 |
 | Berkay Gümüş, Mehmet Hilmi Dündar, Salih Furkan Akkurt | 07.04.2021 | Initial user requirements  | 1.0 |
 | Ece Dilara Aslan, Irfan Bozkurt, Mehmet Hilmi Dündar, Tolga Kerimoğlu, Yağmur Selek | 08.04.2021 | Initial glossary | 1.0 |
-| Irfan Bozkurt    | 18.04.2021 | System requirements for guest users set | 1.1 |
+| Irfan Bozkurt | 18.04.2021 | System requirements for guest users | 1.1 |
 
 ## 1. Introduction
 
