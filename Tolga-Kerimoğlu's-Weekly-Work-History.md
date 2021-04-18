@@ -39,3 +39,5 @@ This will be the main documentation i will be updating throughout the semester a
     | Type Of Work | Task | Duration
     | :---: | --- | --- |
     | `Lecture` <br> `Communicator` | Attended the lecture and presented our groups work on requirements to the instructor | 2 hours |
+    | `Assignment` | Had a Zoom meeting with Ece and Mert where we have written out the scenario for event creation (persona, story, action, goals, acceptance criteria) | 2 hours |
+    | `Assignment` | Had a Zoom meeting with Ece and Mert we have created the mockup for our scenario using Pencil Project software. I drew the mockups and shared screen. | 1.5 hours |
