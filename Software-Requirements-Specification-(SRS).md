@@ -29,11 +29,12 @@ Table of Contents
 ## Revision History
 | Name | Date    | Reason For Changes  | Version   |
 | ---- | ------- | ------------------- | --------- |
-| Tolga Kerimoğlu    | 05.04.2021 | Initial structure and draft of first two sections set  | 1.0 |
-| Irfan Bozkurt    | 07.04.2021 | Non-functional requirements set  | 1.0 |
+| Tolga Kerimoğlu    | 05.04.2021 | Initial structure and draft of first two sections | 1.0 |
+| Irfan Bozkurt    | 07.04.2021 | Non-functional requirements | 1.0 |
 | Tolga Kerimoğlu, Ece Dilara Aslan, İhsan Mert Atalay | 07.04.2021 | Initial system requirements  | 1.0 |
 | Berkay Gümüş, Mehmet Hilmi Dündar, Salih Furkan Akkurt | 07.04.2021 | Initial user requirements  | 1.0 |
-| Ece Dilara Aslan, Irfan Bozkurt, Mehmet Hilmi Dündar, Tolga Kerimoğlu, Yağmur Selek | 08.04.2021 | Initial glossary  | 1.0 |
+| Ece Dilara Aslan, Irfan Bozkurt, Mehmet Hilmi Dündar, Tolga Kerimoğlu, Yağmur Selek | 08.04.2021 | Initial glossary | 1.0 |
+| Irfan Bozkurt    | 18.04.2021 | System requirements for guest users set | 1.1 |
 
 ## 1. Introduction
 
