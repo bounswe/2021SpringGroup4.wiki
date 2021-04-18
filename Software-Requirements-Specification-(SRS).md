@@ -138,7 +138,7 @@ _Not determined as of now._
 * **3.1.1.5.1** User shall provide at least 3 kinds of sports and skill level for searching.
 * **3.1.1.5.2** User shall be able to search by location, date, type, people, skill level.
 * **3.1.1.5.3** User shall be able to apply to participate in or spectate an event.
-* **3.1.1.5.4** User shall be informed on whether he/she was admitted to the event.
+* **3.1.1.5.4** User shall be informed on whether he/she was accepted to the event.
 * **3.1.1.5.5** After the event, user shall be able to give badges defined by event creators to other people.
 * **3.1.1.5.6** Event creator shall be able to contact system maintainers for desired badge inclusion.
 * **3.1.1.5.7** User shall be able to comment on the event page.
