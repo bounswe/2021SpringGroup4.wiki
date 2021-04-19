@@ -1,7 +1,7 @@
 # 1. Meeting Details
-* ** Location : Zoom
-* ** Date : 13/04/2021
-* ** Time : 21.30
+* **Location :** Zoom
+* **Date :** 13/04/2021
+* **Time :** 21.30
 
 
 # 2. Pre Meeting
