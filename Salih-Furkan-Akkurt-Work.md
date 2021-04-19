@@ -25,9 +25,13 @@ Studied user requirements, study, 7 apr, 30m
 Group meeting with a couple members for user requirements, study, 7 apr, 1h  
 Added user requirements in SRS, documentation, 7 apr, 20m  
 
-**Week 4, 12 apr:** (to be done)  
+**Week 4, 12 apr:**  
 Group meeting, study, 13 apr, 40m  
 Meeting with a couple members for user scenario 3, study, 16 apr, 1h  
 Group meeting, study, 16 apr, 40m  
+Meeting with a couple members for user mockup 3, study, 18 apr, 1.5h  
+Reordered actions on user scenario after the mockup meeting and changed a user requirement in SRS after decisions during 2nd group meeting this week, documentation, 18 apr, 20m  
+
+**Week 5, 19 apr:** (to be done)  
 
 task structure: task_name, work_type, date, duration
