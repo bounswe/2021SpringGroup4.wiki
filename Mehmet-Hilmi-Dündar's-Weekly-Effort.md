@@ -22,7 +22,8 @@ This page is my personal effort page. Every week my personal efforts are recorde
 ***
 # 4th Week (12-18 April):
 * **Meeting**: The first group meeting to determine scenerios and how we preapere the scenarios. (1 hour)
+* **Resarch**: Getting familiar with scenerios and mock-ups through examples. (30 minutes)
 * **Assignment**: We had a meeting to determine equipment finding scenario with Furkan and Yiğit. (1 hour)
-* **Documentation** Creating and the first editing the scenerio-3 page. (15 minutes)
+* **Documentation** Creating and editing the scenerio-3 page firstly. (15 minutes)
 * **Meeting**: The second gruop meeting to discuss about subgroups scenerios and make them consistent. Also we determined the  mock-ups platform and their genereal structure. (1 hour)
 * **Assignment**: We had a meeting to determine equipment finding scenario mock-ups with Furkan and Yiğit. (1.5 hours)
