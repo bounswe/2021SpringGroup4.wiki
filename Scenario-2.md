@@ -49,7 +49,7 @@ Hasan is a software engineer, waiting for his next promotion. He's a fairly soci
 
 1. Hasan is in the application homepage and clicks the button for event creation.
 
-<img src="https://i.resmim.net/yU6eb.png" width="900" height="600">
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/pg1.PNG?raw=true" width="900" height="600">
 
 ### 
 2. In the event creation page he types in the event name.
@@ -57,20 +57,20 @@ Hasan is a software engineer, waiting for his next promotion. He's a fairly soci
 4. He enters the number of players, location, date and time in the form displayed.
 5. He clicks the "complete" button.
 
-<img src="https://i.resmim.net/yItEX.png" width="900" height="600">
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/pg2.PNG?raw=true" width="900" height="600">
 
 ### 
 6. He receives a pop-up which states that event creation is successful, he leaves the website.
 
-<img src="https://i.resmim.net/1CWzr.png" width="900" height="600">
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/pg3.PNG?raw=true" width="900" height="600">
 
 ### 
 7. He visits the website from time to time and checks his notifications to see who have applied to join the game.
 
-<img src="https://i.resmim.net/yIFdE.png" width="900" height="600">
-<img src="https://i.resmim.net/yU8Nn.png" width="900" height="600">
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/pg4.PNG?raw=true" width="900" height="600">
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/pg5.PNG?raw=true" width="900" height="600">
 
 ### 
 8. He views the profile of the user and either accepts or rejects the user to his game by clicking on the corresponding buttons.
 
-<img src="https://i.resmim.net/yUjPT.png" width="900" height="600">
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/pg6.PNG?raw=true" width="900" height="600">
