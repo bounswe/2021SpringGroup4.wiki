@@ -23,9 +23,19 @@ This is the wiki page that I document my effort week by week.
 
 * **Week of April 5th - 11th**
 
-    | Type Of Work | Task | Duration
+    | Type Of Work | Task | Duration |
     | :---: | --- | --- |
     | `Research`<br>`Study` | Looked over system requirements of previous projects,<br>reviewed our project, thought about its system requirements and questions to be asked to the customer | 1.5 hours |
     | `Documentation`| Created a draft of system requirements | 1.5 hours |
     | `Meeting`<br>`Documentation` | Attended a subgroup meeting,<br>documented system requirements with Tolga and Mert | 2 hours |
     | `Meeting`<br>`Documentation` | Attended a subgroup meeting,<br>documented glossary of our SRS together | 1 hour |
+
+* **Week of April 12th - 18th**
+
+    | Type Of Work | Task | Duration |
+    | :---: | --- | --- |
+    | `Meeting` | Attended weekly group meeting on Zoom, discussed about the assignment and shared tasks into 3 subgroups | 40 minutes |
+    | `Meeting`<br>`Documentation` | Attended a subgroup meeting with Tolga and Mert, created [scenario 2](https://github.com/bounswe/2021SpringGroup4/wiki/Scenario-2) | 1 hour |
+    | `Meeting` | Attended a group meeting, reviewed all scenarios and made a plan for mockups | 1 hour |
+    | `Meeting`<br>`Documentation` | Attended a subgroup meeting with Tolga and Mert, created mockup for scenario 2 | 1.5 hours |
+    | `Documentation` | Added mockup to wiki page of scenario 2, made a few adjustments in that page and in SRS | 1 hour |
