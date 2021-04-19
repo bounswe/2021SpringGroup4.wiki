@@ -39,5 +39,5 @@ This will be the main documentation i will be updating throughout the semester a
   | `Meeting`  | Attended the groups first weekly meeting where we have discussed how we were going to tackle this weeks assignment and divided ourself into 3 subgroups where each subgroup would handle a single scenario  | 1 hour |
     | `Assignment` | Had a Zoom meeting with Tolga and Ece where we have written out the scenario for event creation (persona, story, action, goals, acceptance criteria) | 2 hours |
     | `Meeting` | Attended and moderated the groups second weekly meeting where we have discussed the scenarios created by the each subgroup, discussed inconsistencies and determined a plan for mock-ups  | 1.5 hours |
-    | ` Volunteer Work` | Prepare web site to make sample for mockups. https://proje.lisederslerim.com/ | 1.5 hours |   
+    | ` Volunteer Work` | Prepare web site to make sample for mockups. https://proje.lisederslerim.com/ | 2 hours |   
    | `Assignment` | Had a Zoom meeting with Tolga and Ece we have created the mockup for our scenario using Pencil Project software. | 1.5 hours |
