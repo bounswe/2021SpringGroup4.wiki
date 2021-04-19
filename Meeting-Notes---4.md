@@ -42,6 +42,7 @@
              that the scenarios we created for our application should be approved for everyone. 
 *           - First action for 5.4. : Each subgroup will finish the scenarios by Friday 21.30.
             - Second action for 5.4. : We will gather a second general meeting on Friday 21.30 for mockups and scenario reviews.
+
 *   **5.5.**  We couldn't decide whether we should write the scenarios for our application or for our website since it is not specified in 
     assignment. Just for now we will write first scenario for app and other scenarios for website.
 *   **5.6.**  As in 5.5, we decided to send the questions that came to our mind collectively to TA later.
