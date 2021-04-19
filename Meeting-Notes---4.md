@@ -37,7 +37,7 @@
             - Creating and organizing an event
             - Finding equipment for a sport.
 *   **5.3.** We have decided to assign 3 people for each scenario.
-*   **5.4.** Since subgroup will write 1 scenario and mockups for our application, we agreed to hold a second meeting after we finished 
+*   **5.4.** Since each subgroup will write 1 scenario and mockups for our application, we agreed to hold a second meeting after we finished 
              writing the scenarios. So that, we can give feedback to each other's scenario and use the same concept for mockup and we thought 
              that the scenarios we created for our application should be approved for everyone. 
 *           - First action for 5.4. : Each subgroup will finish the scenarios by Friday 21.30.
