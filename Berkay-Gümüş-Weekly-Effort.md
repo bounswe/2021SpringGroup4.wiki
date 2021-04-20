@@ -17,4 +17,24 @@ This page is the documentation of my personal efforts, weekly.
     | Type Of Work | Task  | Duration
     | :---: | --- | --- |
     | `Study` | Checked lecture slides about SRS| 30 minutes|
+    | `Study` | Searched how to write SRS and real life projects| 1 hour|
     | `Meeting` | Attended the [group meeting](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---2)  | 1 hour |
+
+* **Week of April 5th-11th**
+
+    | Type Of Work | Task  | Duration
+    | :---: | --- | --- |
+    | `Meeting` | Attended the [group meeting](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---3)  | 1 hour |
+    | `Assignment` | Prepared the user requirements draft | 1 hour|
+    | `Meeting` | Attended the subgroup meeting and discussed the [user requirements](https://github.com/bounswe/2021SpringGroup4/wiki/Software-Requirements-Specification-(SRS)#311-user-requirements) | 1 hour |
+    | `Assignment` | Added new questions and document [all questions](https://github.com/bounswe/2021SpringGroup4/wiki/Questions-for-the-customer) to ask to the customer | 1 hour|
+
+* **Week of April 12th-18th**
+
+    | Type Of Work | Task  | Duration
+    | :---: | --- | --- |
+    | `Meeting` | Attended the [group meeting](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---4) and discussed the scenario ideas | 1 hour |
+    | `Meeting` | Attended the subgroup meeting with İrfan and Yağmur, and created a user scenario with persona, story, action, acceptance criteria  | 2 hour |
+| `Meeting` | Attended the [group meeting](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---5) where reviewed other scenarios and discuss mockup templates | 1.5 hour |
+    | `Meeting` | Attended the subgroup meeting with İrfan and Yağmur, and created the mockup for the scenario using Pencil Project software | 2 hour |
+    | `Documentation` | reviewed the user and system requirements, added new questions  | 1 hour |
