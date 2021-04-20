@@ -34,7 +34,7 @@ This will be the main documentation i will be updating throughout the semester a
     |`Study Assignment`| I research about the non-functional requirements | ~ 30 mins |
     | `Meeting` | Attending our weekly group meeting and take notes during the discussions | ~ 1 hour |
     | `Documentation&Organization` | I created a wiki page for new members, and updated our wiki home accordingly | ~ 30 mins |
-    | `Documentation`| I uploaded the [meeting notes](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---3) | ~ 30 mins |
+    | `Documentation`| I uploaded the [meeting notes](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---3) | ~ 20 mins |
     | `Meeting for Assignment`| We had a meeting and we updated the SRS and created the Glossary together.  | ~ 1 hour |
 
 * **Week4-  April 12th-18th**
