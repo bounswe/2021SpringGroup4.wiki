@@ -16,7 +16,7 @@ This page is the documentation of my personal efforts, weekly.
 
     | Type Of Work | Task  | Duration
     | :---: | --- | --- |
-| `Assignment` | Read the project descriptions and voted for the project 1 [issue17](https://github.com/bounswe/2021SpringGroup4/issues/17)  | 1 hour|
+     | `Assignment` | Read the project descriptions and voted for the project 1 [issue17](https://github.com/bounswe/2021SpringGroup4/issues/17)  | 1 hour|
     | `Study` | Checked lecture slides about SRS| 30 minutes|
     | `Study` | Searched how to write SRS and real life projects| 1 hour|
     | `Meeting` | Attended the [group meeting](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---2)  | 1 hour |
