@@ -37,6 +37,6 @@ Read 'Observations-Issues  Wiki isue.pdf', study, this week, 10m
 
 **Week 5, 19 apr:** (to be done)  
 Read 'Design Patterns.pdf', 'Project Planning Part I.pdf', study, 20 apr, 30m  
-Group meeting, study, 20 apr 9:30pm, duration  
+Group meeting, study, 20 apr 9:30pm, 30m  
 
 task structure: task_name, work_type, date, duration
