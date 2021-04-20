@@ -30,7 +30,7 @@ Ayşen serves as an accountant for big firms to direct their investments. She wa
 
 ## Actions
 
-1. Ayşen scrolls down on Instagram and runs across an ad of ours. Gets in for further examination.
+1. Ayşen scrolls down on Instagram and runs across an ad of ours. Downloads the app & gets in for further examination.
 2. She encounters the login screen & chooses to run a search before registration.
 3. She selects the sport type "tennis" from the options provided.
 4. She enters the location, and specifies a range of date and time in the form displayed. Clicks "find".
@@ -62,7 +62,7 @@ Ayşen serves as an accountant for big firms to direct their investments. She wa
 
 ## Mockup
 
-1. Ayşen scrolls down on Instagram and runs across an ad of ours. Gets in for further examination.
+1. Ayşen scrolls down on Instagram and runs across an ad of ours. Downloads the app & gets in for further examination.
 2. She encounters the login screen & chooses to run a search before registration.
 <img src="https://i.resmim.net/yotZJ.png">
 
