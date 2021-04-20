@@ -49,7 +49,7 @@ This will be the main documentation i will be updating throughout the semester a
     | `Documentation`| I uploaded the [meeting notes](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---4) 4 and [meeting notes](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---5) 5 | ~ 1 hour |
 
 * **Week5-  April 19th-25th**
-
+    | `Issue` | I commented on our [issue](https://github.com/bounswe/2021SpringGroup4/issues/34#issuecomment-823035660) for our scenario1&mockup so that every member can follow our sub group's processes | 2 mins |
     
 
 
