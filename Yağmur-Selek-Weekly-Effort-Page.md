@@ -24,7 +24,7 @@ This will be the main documentation i will be updating throughout the semester a
     | `Study` | Studied about SRS document before the meeting, I mostly looked up previous years' groups SRS documentations | ~ 40 mins |
     | `Meeting` | Attending our weekly group meeting and take notes during the discussions | ~ 1 hour |
     | `Documentation&Organization` | I created a wiki page for new members, and updated our wiki home accordingly | ~ 30 mins |
-    | `Documentation`| I uploaded the second meeting notes | ~ 30 mins |
+    | `Documentation`| I uploaded the second [meeting notes](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---2) | ~ 30 mins |
 
 * **Week3- April 5th-11th**
 
@@ -34,7 +34,7 @@ This will be the main documentation i will be updating throughout the semester a
     |`Study Assignment`| I research about the non-functional requirements | ~ 30 mins |
     | `Meeting` | Attending our weekly group meeting and take notes during the discussions | ~ 1 hour |
     | `Documentation&Organization` | I created a wiki page for new members, and updated our wiki home accordingly | ~ 30 mins |
-    | `Documentation`| I uploaded the meeting notes | ~ 30 mins |
+    | `Documentation`| I uploaded the [meeting notes](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---3) | ~ 30 mins |
     | `Meeting for Assignment`| We had a meeting and we updated the SRS and created the Glossary together.  | ~ 1 hour |
 
 * **Week4-  April 12th-18th**
@@ -46,7 +46,7 @@ This will be the main documentation i will be updating throughout the semester a
     | `Assignment Meeting` | We had a Zoom meeting with İrfan and Berkay to write the scenario for event creation, persona, action, goals, acceptance criteria) | ~ 2 hours |
     | `Meeting` | We did a second group meeting to plan mockups and examine each scenarios | ~ 1.5 hours |
     |`Assignment Meeting` | We had a Zoom meeting with İrfan and Berkay to create mockup for Scenario 1 |  ~ 2 hours |
-    | `Documentation`| I uploaded the meeting notes | ~ 1 hour |
+    | `Documentation`| I uploaded the [meeting notes](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---4) 4 and [meeting notes](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---1) 5 | ~ 1 hour |
     
 
 
