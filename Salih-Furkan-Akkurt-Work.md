@@ -4,6 +4,7 @@ Git system study, study, 28 mar, 1h
 Started personal and work log wiki pages, logistic, 28 mar, 10m  
 Prepared 'infrastructure setup' homework document, study, 28 mar, 20m  
 Looked at some GitHub repos, study, 28 mar, 20m  
+Read 'Introduction to course and software engineering.pdf', study, this week most probably, 20m  
 
 issues I got assigned with:  
 [Set up the Slack server](https://github.com/bounswe/2021SpringGroup4/issues/9), [Discover GitHub repositories](https://github.com/bounswe/2021SpringGroup4/issues/7), [Learn about git](https://github.com/bounswe/2021SpringGroup4/issues/6), [Create effort documentation wiki pages](https://github.com/bounswe/2021SpringGroup4/issues/4), [Create personal wiki pages](https://github.com/bounswe/2021SpringGroup4/issues/2)  
@@ -31,7 +32,11 @@ Meeting with a couple members for user scenario 3, study, 16 apr, 1h
 Group meeting, study, 16 apr, 40m  
 Meeting with a couple members for user mockup 3, study, 18 apr, 1.5h  
 Reordered actions on user scenario after the mockup meeting and changed a user requirement in SRS after decisions during 2nd group meeting this week, documentation, 18 apr, 20m  
+Prepared 'user scenario/mockup work.txt' document, study, 18 apr, 20m  
+Read 'Observations-Issues  Wiki isue.pdf', study, this week, 10m  
 
 **Week 5, 19 apr:** (to be done)  
+Read 'Design Patterns.pdf', 'Project Planning Part I.pdf', study, 20 apr, 30m  
+Group meeting, study, 20 apr 9:30pm, duration  
 
 task structure: task_name, work_type, date, duration
