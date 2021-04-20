@@ -38,4 +38,14 @@ This page shows my personal efforts and works throughout the semester. And it wi
 | `Documentation` | Post questions to be clarified by the customer (added wiki page)        | 15 minutes |
 | `Meeting` | Attended group meetings on slack and whatsapp                                 | 30 minutes |
 
+* **4th Week [April 12-18th 2021]**
+
+| Type of Work | Task | Duration |
+|:------------:|------|:--------:|
+| `Meeting` |   Attended Group Meeting 5 (13/04/2021) on Zoom and we planned things to do, planned deadline for scenarios   | 1 hour |
+| `Meeting` | Attended Group Meeting 6 (16/04/2021) on Zoom and we checked the work done, and planned deadline for mockups   | 1 hour |
+| `Documentation` | Scenario 3 (Finding sport equipment) was written  and documented on wiki page                          | 2 hours |
+| `Documentation` | Mockup for finding sport equipment prepared with Pencil Project and documented on wiki page            | 2 hours |
+| `Meeting` | We have done submeetings on slack and google-meet with  my friends to make our assignments                   | 2 hours |
+
 
