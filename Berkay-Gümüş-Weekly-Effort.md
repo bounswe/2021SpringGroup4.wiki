@@ -18,7 +18,7 @@ This page is the documentation of my personal efforts, weekly.
     | :---: | --- | --- |
      | `Assignment` | Read the project descriptions and voted for the project 1 [issue17](https://github.com/bounswe/2021SpringGroup4/issues/17)  | 1 hour|
     | `Study` | Checked lecture slides about SRS| 30 minutes|
-    | `Study` | Searched how to write SRS and real life projects| 1 hour|
+    | `Study` | Searched how to write SRS and real life projects [issue20](https://github.com/bounswe/2021SpringGroup4/issues/20)| 1 hour|
     | `Meeting` | Attended the [group meeting](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---2)  | 1 hour |
 
 * **Week of April 5th-11th**
@@ -27,7 +27,7 @@ This page is the documentation of my personal efforts, weekly.
     | :---: | --- | --- |
     | `Meeting` | Attended the [group meeting](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---3)  | 1 hour |
     | `Assignment` | Prepared the user requirements draft | 1 hour|
-    | `Meeting` | Attended the subgroup meeting and discussed the [user requirements](https://github.com/bounswe/2021SpringGroup4/wiki/Software-Requirements-Specification-(SRS)#311-user-requirements) | 1 hour |
+    | `Meeting` | Attended the subgroup meeting and discussed the [user requirements](https://github.com/bounswe/2021SpringGroup4/wiki/Software-Requirements-Specification-(SRS)#311-user-requirements) [issue27](https://github.com/bounswe/2021SpringGroup4/issues/27)| 1 hour |
     | `Assignment` | Added new questions and document [all questions](https://github.com/bounswe/2021SpringGroup4/wiki/Questions-for-the-customer) to ask to the customer | 1 hour|
 
 * **Week of April 12th-18th**
