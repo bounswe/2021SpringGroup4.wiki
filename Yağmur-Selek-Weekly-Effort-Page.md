@@ -51,8 +51,7 @@ This will be the main documentation i will be updating throughout the semester a
 * **Week5-  April 19th-25th**
 | Type Of Work | Task | Duration
     | :---: | --- | --- |
-    | `Issue` | I commented on our [issue](https://github.com/bounswe/2021SpringGroup4/issues/34#issuecomment-823035660) for our scenario1&mockup so that every member can follow our sub group's processes.
-  And I closed [issue for our scenario](https://github.com/bounswe/2021SpringGroup4/issues/31) and [issue for creating welcome page](https://github.com/bounswe/2021SpringGroup4/issues/19) with comment  | 5 mins |
+    | `Issue` | I commented on our [issue](https://github.com/bounswe/2021SpringGroup4/issues/34#issuecomment-823035660) for our scenario1&mockup so that every member can follow our sub group's processes. And I closed [issue for our scenario](https://github.com/bounswe/2021SpringGroup4/issues/31) and [issue for creating welcome page](https://github.com/bounswe/2021SpringGroup4/issues/19) with comment  | 5 mins |
     
 
 
