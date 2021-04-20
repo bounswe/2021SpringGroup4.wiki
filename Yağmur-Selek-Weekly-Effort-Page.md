@@ -12,7 +12,7 @@ This will be the main documentation i will be updating throughout the semester a
     | `Documentation & Organization` | I have arranged side bar for our wiki page and added template section there and created a [meeting template page](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes-Template) there.| ~ 10 mins |
     | `Documentation`| Before our meeting I uploaded the pre meeting part of second meeting notes so that everything can be clear and we don't miss anything that we decided to discuss | ~ 10 minutes |
     | `Study` | Before the group meeting I worked for "Git For Ages 4 and Up" | ~1 hours |
-    | `Documentation`| I created my personal wiki page | ~ 10 minutes |
+    | `Documentation`| I created [my personal wiki page](https://github.com/bounswe/2021SpringGroup4/wiki/Ya%C4%9Fmur-Selek) | ~ 10 minutes |
     | `Meeting`|  | I attended our first group meeting | ~ 1 hour |
     | `Documentation`| I uploaded the [meeting notes](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---1) | ~ 1 hour |
 
