@@ -36,5 +36,5 @@ This page is the documentation of my personal efforts, weekly.
     | `Meeting` | Attended the [group meeting](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---4) and discussed the scenario ideas | 1 hour |
     | `Meeting` | Attended the subgroup meeting with İrfan and Yağmur, and created a [user scenario](https://github.com/bounswe/2021SpringGroup4/wiki/Scenario-1) with persona, story, action, acceptance criteria  | 2 hour |
     | `Meeting` | Attended the [group meeting](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---5) where reviewed other scenarios and discuss mockup templates | 1.5 hour |
-    | `Meeting` | Attended the subgroup meeting with İrfan and Yağmur, and created [the mockup](https://github.com/bounswe/2021SpringGroup4/wiki/Scenario-1) for the scenario using Pencil Project software | 2 hour |
+    | `Meeting` | Attended the subgroup meeting with İrfan and Yağmur, and created [the mockup](https://github.com/bounswe/2021SpringGroup4/wiki/Scenario-1#mockup) for the scenario using Pencil Project software | 2 hour |
     | `Documentation` | reviewed the user and system requirements, added new questions  | 1 hour |
