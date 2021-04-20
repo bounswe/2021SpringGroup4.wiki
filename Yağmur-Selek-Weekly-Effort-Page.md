@@ -46,7 +46,7 @@ This will be the main documentation i will be updating throughout the semester a
     | `Assignment Meeting` | We had a Zoom meeting with İrfan and Berkay to write the scenario for event creation, persona, action, goals, acceptance criteria) | ~ 2 hours |
     | `Meeting` | We did a second group meeting to plan mockups and examine each scenarios | ~ 1.5 hours |
     |`Assignment Meeting` | We had a Zoom meeting with İrfan and Berkay to create mockup for Scenario 1 |  ~ 2 hours |
-    | `Documentation`| I uploaded the [meeting notes](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---4) 4 and [meeting notes](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---1) 5 | ~ 1 hour |
+    | `Documentation`| I uploaded the [meeting notes](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---4) 4 and [meeting notes](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---5) 5 | ~ 1 hour |
     
 
 
