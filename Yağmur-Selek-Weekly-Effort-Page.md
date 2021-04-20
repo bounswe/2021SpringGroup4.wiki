@@ -14,7 +14,7 @@ This will be the main documentation i will be updating throughout the semester a
     | `Study` | Before the group meeting I worked for "Git For Ages 4 and Up" | ~1 hours |
     | `Documentation`| I created my personal wiki page | ~ 10 minutes |
     | `Meeting`|  | I attended our first group meeting | ~ 1 hour |
-    | `Documentation`| I uploaded the meeting notes | ~ 1 hour |
+    | `Documentation`| I uploaded the [meeting notes](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---1) | ~ 1 hour |
 
 
 * **Week2- March 29th - April 4th**
