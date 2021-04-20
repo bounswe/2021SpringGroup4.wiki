@@ -5,10 +5,53 @@ Welcome to my Weekly Effort Page. I will be documeting my efforts
 This will be the main documentation i will be updating throughout the semester as i document my work.
 
 ## History
-* **Week of March 22-28th**
+* **Week 1- March 22-28th**
 
     | Type Of Work | Task | Duration
     | :---: | --- | --- |
     | `Documentation & Organization` | I have arranged side bar for our wiki page and added template section there and created a meeting template page there.| ~ 10 mins |
-    | `Documentation`| Before our meeting I uploaded the pre meeting part of second meeting notes so that everything can be clear and we don't miss anything that we decided to discussr | 10 minutes |
+    | `Documentation`| Before our meeting I uploaded the pre meeting part of second meeting notes so that everything can be clear and we don't miss anything that we decided to discuss | ~ 10 minutes |
+    | `Study` | Before the group meeting I worked for "Git For Ages 4 and Up" | ~1 hours |
+    | `Documentation`| I created my personal wiki page | ~ 10 minutes |
+    | `Meeting`|  | I attended our first group meeting | ~ 1 hour |
+    | `Documentation`| I uploaded the meeting notes | ~ 1 hour |
+
+
+* **Week2- March 29th - April 4th**
+
+    | Type Of Work | Task | Duration
+    | :---: | --- | --- |
+    | `Study` | Studied about SRS document before the meeting, I mostly looked up previous years' groups SRS documentations | ~ 40 mins |
+    | `Meeting` | Attending our weekly group meeting and take notes during the discussions | ~ 1 hour |
+    | `Documentation&Organization` | I created a wiki page for new members, and updated our wiki home accordingly | ~ 30 mins |
+    | `Documentation`| I uploaded the second meeting notes | ~ 30 mins |
+
+* **Week3- April 5th-11th**
+
+    | Type Of Work | Task | Duration
+    | :---: | --- | --- |
+    | `Study Assignment` | I examine our assignment project in more detail before our meeting| ~ 20 mins |
+    |`Study Assignment`| I research about the non-functional requirements | ~ 30 mins |
+    | `Meeting` | Attending our weekly group meeting and take notes during the discussions | ~ 1 hour |
+    | `Documentation&Organization` | I created a wiki page for new members, and updated our wiki home accordingly | ~ 30 mins |
+    | `Documentation`| I uploaded the meeting notes | ~ 30 mins |
+    | `Meeting for Assignment`| We had a meeting and we updated the SRS and created the Glossary together.  | ~ 1 hour |
+
+* **Week4-  April 12th-18th**
+
+    | Type Of Work | Task | Duration
+    | :---: | --- | --- |
+    | `Study Assignment` | I look for previous years' scenarios before our group meeting | ~ 20 mins |
+    | `Meeting` | Attending our weekly group meeting and take notes during the discussions | ~ 1 hour |
+    | `Assignment Meeting` | We had a Zoom meeting with İrfan and Berkay to write the scenario for event creation, persona, action, goals, acceptance criteria) | ~ 2 hours |
+    | `Meeting` | We did a second group meeting to plan mockups and examine each scenarios | ~ 1.5 hours |
+    |`Assignment Meeting` | We had a Zoom meeting with İrfan and Berkay to create mockup for Scenario 1 |  ~ 2 hours |
+    | `Documentation`| I uploaded the meeting notes | ~ 1 hour |
+    
+
+
+
+
+
+
    
