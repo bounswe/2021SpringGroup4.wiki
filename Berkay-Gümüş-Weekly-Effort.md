@@ -11,3 +11,10 @@ This page is the documentation of my personal efforts, weekly.
     | `Meeting` | Attended the [first group meeting](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---1)  | 1 hour |
     | `Study` | Checked previous projects and github repositories  [issue 7](https://github.com/bounswe/2021SpringGroup4/issues/7)| 2 hour |
     | `Communication` | Created new channels for Slack  [issue 9](https://github.com/bounswe/2021SpringGroup4/issues/9)| 10 minutes|
+
+* **Week of March 29th April 4th**
+
+    | Type Of Work | Task  | Duration
+    | :---: | --- | --- |
+    | `Study` | Checked lecture slides about SRS| 30 minutes|
+    | `Meeting` | Attended the [group meeting](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---2)  | 1 hour |
