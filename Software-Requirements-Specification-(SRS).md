@@ -144,7 +144,8 @@ _Not determined as of now._
 * **3.1.1.5.6** Event creator shall be able to contact system maintainers for desired badge inclusion.
 * **3.1.1.5.7** User shall be able to comment on the event page.
 ##### 3.1.1.6 Buying products and other services
-* **3.1.1.6.1** User shall be able to search for equipment stores by sport and location, and check their information.
+* **3.1.1.6.1** User shall be able to search for equipment sales by sport and location.
+* **3.1.1.6.2** User shall be able to check information of equipment sellers and read descriptions written by them.
 
 #### **3.1.2 System Requirements**<br>
 ##### 3.1.2.1 Sign in/up 
