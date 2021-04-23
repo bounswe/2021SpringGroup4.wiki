@@ -21,6 +21,7 @@
 
 :mag: **Research**<br>
 - [Git Cheatsheet](https://github.com/bounswe/2021SpringGroup4/wiki/Git-Cheatsheet)
+- [Favorite Repositories](https://github.com/bounswe/2021SpringGroup4/wiki/Favorite-Repositories)
 
 :busts_in_silhouette: **Team Members**<br>
 * [Salih Furkan Akkurt](https://github.com/bounswe/2021SpringGroup4/wiki/Salih-Furkan-Akkurt)
