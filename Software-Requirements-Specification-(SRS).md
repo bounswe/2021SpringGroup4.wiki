@@ -174,7 +174,7 @@ _Not determined as of now._
 * **3.1.2.4.3** The system shall recommend sport-related content(gadgets, clothing, tools, merchandise) to users for the sports they are interested in.
 ##### 3.1.2.5 Notifications
 * **3.1.2.5.1** The system shall send notifications to event creators when a user sends a request to one of their events.
-* **3.1.2.5.2** The system shall send notifications to users who are selected or not selected for a specific event.
+* **3.1.2.5.2** The system shall send notifications to users who are accepted or rejected for that event.
 * **3.1.2.5.3** The system shall send notifications to users when one of the users they are following creates an event.
 ##### 3.1.2.6 Badges
 * **3.1.2.6.1** The system shall allow users to give badges to others users who they have joined an event together with. 
