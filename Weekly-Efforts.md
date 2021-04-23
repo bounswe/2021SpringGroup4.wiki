@@ -1,0 +1,10 @@
+## Our Weekly Efforts
+* [Salih Furkan Akkurt](https://github.com/bounswe/2021SpringGroup4/wiki/Salih-Furkan-Akkurt-Work)
+* [Ece Dilara Aslan](https://github.com/bounswe/2021SpringGroup4/wiki/Ece-Dilara-Aslan-Weekly-Effort)
+* [İhsan Mert Atalay](https://github.com/bounswe/2021SpringGroup4/wiki/%C4%B0hsan-Mert-Atalay-Weekly--Work-List)
+* [Muhammed İrfan Bozkurt](https://github.com/bounswe/2021SpringGroup4/wiki/Muhammed-Irfan-Bozkurt-Weekly-Effortshttps://github.com/bounswe/2021SpringGroup4/wiki/Muhammed-Irfan-Bozkurt-Weekly-Efforts)
+* [Mehmet Hilmi Dündar](https://github.com/bounswe/2021SpringGroup4/wiki/Mehmet-Hilmi-D%C3%BCndar's-Weekly-Effort)
+* [Berkay Gümüş](https://github.com/bounswe/2021SpringGroup4/wiki/Berkay-G%C3%BCm%C3%BC%C5%9F-Weekly-Effort)
+* [Tolga Kerimoğlu](https://github.com/bounswe/2021SpringGroup4/wiki/Tolga-Kerimo%C4%9Flu's-Weekly-Work-History)
+* [Yiğit Sarıoğlu](https://github.com/bounswe/2021SpringGroup4/wiki/Yi%C4%9Fit-Sar%C4%B1o%C4%9Flu-Weekly-Effort-Page)
+* [Yağmur Selek](https://github.com/bounswe/2021SpringGroup4/wiki/Ya%C4%9Fmur-Selek-Weekly-Effort-Page)
