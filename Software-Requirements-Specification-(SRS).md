@@ -123,7 +123,7 @@ _Not determined as of now._
 * **3.1.1.2.1** User shall have interests with skill level, location, age and public badges shown on profile.
 * **3.1.1.2.2** User shall be able to see the private activity history.
 * **3.1.1.2.3** User shall be able to follow other users.
-* **3.1.1.2.3** User shall be able to get notifications of the events that the users they follow create.
+* **3.1.1.2.4** User shall be able to get notifications of the events that the users they follow create.
 ##### 3.1.1.3 Settings
 * **3.1.1.3.1** User shall be able to delete his/her account.
 * **3.1.1.3.2** User shall be able to customize notifications.
