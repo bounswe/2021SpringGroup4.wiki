@@ -30,8 +30,8 @@ Hasan is a software engineer, waiting for his next promotion. He's a fairly soci
 3. He selects the sport type as soccer from the default options provided.
 4. He enters the location, number of players, date and time in the form displayed.
 5. He clicks the "complete" button.
-6. He receives a pop-up which states that event creation is successful, he leaves the website.
-7. He visits the website from time to time and checks his notifications to see who have applied to join the game.
+6. He receives a pop-up which states that event creation is successful, he leaves the website/application.
+7. He checks his notifications from time to time to see who have applied to join the game.
 8. He views the profile of the user and either accepts or rejects the user to his game by clicking on the corresponding buttons. 
 9. He does 7-8 until there are enough players for the game.
 
@@ -43,9 +43,8 @@ Hasan is a software engineer, waiting for his next promotion. He's a fairly soci
 * **3.1.2.3.7** The system shall send a pop-up message after a user creates an event.
 * **3.1.2.5.1** The system shall send notifications to event creators when a user sends a request to one of their events.
 * **3.1.1.4.5** Event creator shall be able to check the appliers' badges or related information for whether to accept them or not.
-* **3.1.2.3.9** The system shall not allow users to apply to full events.
 
-## Mockup
+## Web Mockup
 
 1. Hasan is in the application homepage and clicks the button for event creation.
 
@@ -60,12 +59,12 @@ Hasan is a software engineer, waiting for his next promotion. He's a fairly soci
 <img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/pg2.PNG?raw=true" width="900" height="600">
 
 ### 
-6. He receives a pop-up which states that event creation is successful, he leaves the website.
+6. He receives a pop-up which states that event creation is successful, he leaves the website/application.
 
 <img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/pg3.PNG?raw=true" width="900" height="600">
 
 ### 
-7. He visits the website from time to time and checks his notifications to see who have applied to join the game.
+7. He checks his notifications from time to time to see who have applied to join the game.
 
 <img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/pg4.PNG?raw=true" width="900" height="600">
 <img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/pg5.PNG?raw=true" width="900" height="600">
@@ -74,3 +73,35 @@ Hasan is a software engineer, waiting for his next promotion. He's a fairly soci
 8. He views the profile of the user and either accepts or rejects the user to his game by clicking on the corresponding buttons.
 
 <img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/pg6.PNG?raw=true" width="900" height="600">
+
+
+***
+
+## Android Mockup
+
+1. Hasan is in the application homepage and clicks the button for event creation.
+
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/android_pg1.png?raw=true" width="900" height="600">
+
+### 
+2. In the event creation page he types in the event name.
+3. He selects the sport type as soccer from the default options provided.
+4. He enters the number of players, location, date and time in the form displayed.
+5. He clicks the "complete" button.
+
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/android_pg2.png?raw=true" width="900" height="600">
+
+### 
+6. He receives a pop-up which states that event creation is successful, he leaves the website/application.
+
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/android_pg3.png?raw=true" width="900" height="600">
+
+### 
+7. He checks his notifications from time to time to see who have applied to join the game.
+
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/android_pg4.png?raw=true" width="900" height="600">
+
+### 
+8. He views the profile of the user and either accepts or rejects the user to his game by clicking on the corresponding buttons.
+
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/android_pg5.png?raw=true" width="900" height="600">
