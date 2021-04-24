@@ -167,7 +167,6 @@ _Not determined as of now._
 * **3.1.2.3.6** If no matching sports type exist, the system shall allow event creators to specify the event characteristics.
 * **3.1.2.3.7** The system shall send a pop-up message after a user creates an event.
 * **3.1.2.3.8** The system shall allow users to cancel events they have created.
-* **3.1.2.3.9** The system shall allow users to apply to events even if they are full.
 ##### 3.1.2.4 Recommendations
 * **3.1.2.4.1** The system shall recommend users events based on their location and sports they are interested in.
 * **3.1.2.4.2** The system shall recommend event creators other users based on their location, interests and schedules.
