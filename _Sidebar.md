@@ -3,7 +3,7 @@
 :house:  [**Home**](https://github.com/bounswe/2021SpringGroup4/wiki)\
 :telephone_receiver: [**Communication Plan**](https://github.com/bounswe/2021SpringGroup4/wiki/Communication-Plan)
 <br>
-📃   **[Weekly Efforts](https://github.com/bounswe/2021SpringGroup4/wiki/Weekly-Efforts)**
+📃   **[  Weekly Efforts](https://github.com/bounswe/2021SpringGroup4/wiki/Weekly-Efforts)**
 
 :bookmark_tabs: **Product Related**<br>
 - [Software Requirements Specification Document](https://github.com/bounswe/2021SpringGroup4/wiki/Software-Requirements-Specification-(SRS))
