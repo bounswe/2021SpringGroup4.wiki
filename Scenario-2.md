@@ -72,7 +72,7 @@ Hasan is a software engineer, waiting for his next promotion. He's a fairly soci
 ### 
 8. He views the profile of the user and either accepts or rejects the user to his game by clicking on the corresponding buttons.
 
-<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/pg6_updated.png?raw=true" width="900" height="600">
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/pg6_updated2.png?raw=true" width="900" height="600">
 
 
 ***
