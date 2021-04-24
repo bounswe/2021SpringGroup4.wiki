@@ -44,8 +44,6 @@ My week by week work can be tracked through this wiki page.
     | `Documentation` | Minor adjustments and additions over the requirements | 10 minutes |
 
 
-
-## Efforts
 * **Week of April 19-25th**
 
     | Type Of Work | Task | Duration
