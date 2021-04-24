@@ -11,7 +11,7 @@
 
 ## Story
 
-Hasan is a software engineer, waiting for his next promotion. He's a fairly social person, likes to have fun and exercise to get rid of the stress of his worklife. He has discovered our website a few months back when one of his friends recommended. He has joined a couple soccer games in his neighborhood, and now he wants to organize his own game.
+Hasan is a software engineer, waiting for his next promotion. He's a fairly social person, likes to have fun and exercise to get rid of the stress of his worklife. He has discovered our website/application a few months back when one of his friends recommended. He has joined a couple soccer games in his neighborhood, and now he wants to organize his own game.
 
 ## Preconditions
 
