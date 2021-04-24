@@ -56,7 +56,7 @@ Hasan is a software engineer, waiting for his next promotion. He's a fairly soci
 4. He enters the number of players, location, date and time in the form displayed.
 5. He clicks the "complete" button.
 
-<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/pg2.PNG?raw=true" width="900" height="600">
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/pg2_updated.png?raw=true" width="900" height="600">
 
 ### 
 6. He receives a pop-up which states that event creation is successful, he leaves the website/application.
@@ -72,7 +72,7 @@ Hasan is a software engineer, waiting for his next promotion. He's a fairly soci
 ### 
 8. He views the profile of the user and either accepts or rejects the user to his game by clicking on the corresponding buttons.
 
-<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/pg6.PNG?raw=true" width="900" height="600">
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/pg6_updated.png?raw=true" width="900" height="600">
 
 
 ***
