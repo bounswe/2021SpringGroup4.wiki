@@ -40,5 +40,7 @@ Read 'Design Patterns.pdf', 'Project Planning Part I.pdf', study, 20 apr, 30m
 Group meeting, study, 20 apr 9:30pm, 30m  
 Read 'Software Design with Unified Modeling Langauge.pdf', study for design documents hw, 20 apr, 40m  
 Studied use case, class and sequence diagrams, study, 22 apr, 40m  
+Customer meeting, logistic, 23 apr, 2h  
+Group meeting regarding diagrams, logistic, 24 apr, duration  
 
 task structure: task_name, work_type, date, duration
