@@ -42,3 +42,17 @@ My week by week work can be tracked through this wiki page.
     | `Meeting` | Attended the groups second weekly meeting where we have discussed the scenarios created by the each subgroup, discussed inconsistencies and determined a plan for mock-ups  | 1.5 hours |
     | `Assignment` | Had a Zoom meeting with Yağmur and Berkay we have created the mockup for our scenario using Pencil Project software. We drew the mockups and shared screen. | 2 hours |
     | `Documentation` | Minor adjustments and additions over the requirements | 10 minutes |
+
+
+
+## Efforts
+* **Week of April 19-25th**
+
+    | Type Of Work | Task | Duration
+    | :---: | --- | --- |
+    | `Meeting` | Attended the meeting with the assistant in which we received feedback on mockups, requirements, and a little lecture about diagrams. | 2.5 hours |
+    | `Meeting` | Attended the group meeting where I was assigned with creating the class diagram with Yagmur & Berkay | 30 minutes |
+    | `Study` | Studied class diagrams and observed examples | 3 hours |
+    | `Design` | Created a class diagram considering requirements | 4 hours |
+    | `Documentation` | Created the [Class Diagram](https://github.com/bounswe/2021SpringGroup4/wiki/Class-Diagram) page and put it on the sidebar | ~ 15 mins|
+    
