@@ -1,1 +1,1 @@
-<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/classdiagram.png" >
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/ClassDiagram.png" >
