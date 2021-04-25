@@ -31,28 +31,63 @@ While wandering around campus, he saw our ads on the wall and it seems interesti
 * **3.1.2.4.3** The system shall recommend sport-related content (gadgets, clothing, tools, merchandise) to users for the sports they are interested in.
 
 ## Mockup
+
+> Web Mockup
 1. Ferit visits our application homepage 'bounswe_2021springgroup4.com'.
-2. He clicks on 'Equipment' on the home page.
-![](https://github.com/bounswe/2021SpringGroup4/blob/4c77f18183b46b5ad7c48a13777fe130766aaded/images/mockups/scenario3_page1.png)
+2. He clicks on 'Equipment' on the homepage.
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/3-Finding%20Sport%20Equipment/web/1page.png" width="800" height="400">
 
-3. He clicks on 'Skiing' on 'Equipment' page.
-![](https://github.com/bounswe/2021SpringGroup4/blob/4c77f18183b46b5ad7c48a13777fe130766aaded/images/mockups/scenario3_page2.png)
+3. He clicks on 'Find Equipment' on 'Equipment' page.
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/3-Finding%20Sport%20Equipment/web/2page.png" width="800" height="450">
 
-4. He sees several types of skiing equipment like snowboards, helmets, gloves, etc.
-5. He clicks on 'Snowboards' from the types.
-![](https://github.com/bounswe/2021SpringGroup4/blob/4c77f18183b46b5ad7c48a13777fe130766aaded/images/mockups/scenario3_page3.png)
+4. He clicks on 'Skiing' on 'Sport Category' page
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/3-Finding%20Sport%20Equipment/web/3page.png" width="800" height="450">
 
-6. He sees various shopping stores (and their logos, addresses, information, etc.) on this page. Then he chooses 'My Location' to filter the results.
-![](https://github.com/bounswe/2021SpringGroup4/blob/4c77f18183b46b5ad7c48a13777fe130766aaded/images/mockups/scenario3_page4.png)
+5. He sees several types of skiing equipment like snowboards, helmets, gloves, etc.
 
-7. Only nearby stores are visible on this page. He chooses one of them and clicks on their link.
-![](https://github.com/bounswe/2021SpringGroup4/blob/4c77f18183b46b5ad7c48a13777fe130766aaded/images/mockups/scenario3_page5.png)
+6. He clicks on 'Snowboard' from the types.
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/3-Finding%20Sport%20Equipment/web/4page.png" width="800" height="450">
 
-8. He gets redirected to the shopping website. 
+6. He sees various Snowboard equipment post pages ( their photo, title, etc.) on this page. Then he chooses 'Google Map' option to filter the results.
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/3-Finding%20Sport%20Equipment/web/5page.png" width="800" height="450">
+
+7. Snowboard equipment posts that only selected area on the map are visible on this page. He chooses one of them and clicks on their link.
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/3-Finding%20Sport%20Equipment/web/6page.png" width="800" height="450">
+
+8. He now sees the equipment page. In this page, he could see equipment photos, equipment description, comment and give a badge to the seller.
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/3-Finding%20Sport%20Equipment/web/7page.png" width="800" height="450">
 
 
+> Android Mockup
 
+1. Ferit downloaded our application, and registered user of our app. He opens the application from his phone. He sees the homepage.
+2. He clicks on 'Equipment' on the homepage.
 
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/e062549a9add05c1ab9d2dd51a091e59a3cf42ea/images/mockups/3-Finding%20Sport%20Equipment/android/1pages.png" width="900" height="700">
 
+3. He clicks on 'Find Equipment' on 'Equipment' page.
 
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/e062549a9add05c1ab9d2dd51a091e59a3cf42ea/images/mockups/3-Finding%20Sport%20Equipment/android/2pages.png" width="900" height="700">
 
+4. He clicks on 'Skiing' on 'Sport Category' page
+
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/e062549a9add05c1ab9d2dd51a091e59a3cf42ea/images/mockups/3-Finding%20Sport%20Equipment/android/4pages.png" width="900" height="700">
+
+5. He sees several types of skiing equipment like snowboards, helmets, gloves, etc.
+
+6. He clicks on 'Snowboard' from the category.
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/e062549a9add05c1ab9d2dd51a091e59a3cf42ea/images/mockups/3-Finding%20Sport%20Equipment/android/5pages.png" width="900" height="700">
+
+6. He sees various Snowboard equipment post pages ( their photo, title, etc.) on this page. Then he chooses 'Google Map' option to filter the results.
+
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/e062549a9add05c1ab9d2dd51a091e59a3cf42ea/images/mockups/3-Finding%20Sport%20Equipment/android/6pages.png" width="900" height="700">
+
+7. He selects an area on the map.
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/e062549a9add05c1ab9d2dd51a091e59a3cf42ea/images/mockups/3-Finding%20Sport%20Equipment/android/7pages.png" width="900" height="700">
+
+8. Snowboard equipment posts that only selected area on the map are visible on this page. He chooses one of them and clicks on their link.
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/e062549a9add05c1ab9d2dd51a091e59a3cf42ea/images/mockups/3-Finding%20Sport%20Equipment/android/8page.png" width="900" height="700">
+
+9. He now sees the equipment page. In this page, he could see equipment photos, equipment description, comment and give a badge to the seller.
+
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/e062549a9add05c1ab9d2dd51a091e59a3cf42ea/images/mockups/3-Finding%20Sport%20Equipment/android/9page.png" width="900" height="700">
