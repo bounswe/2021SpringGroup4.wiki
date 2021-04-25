@@ -41,10 +41,10 @@ Group meeting, study, 20 apr 9:30pm, 30m
 Read 'Software Design with Unified Modeling Langauge.pdf', study for design documents hw, 20 apr, 40m  
 Studied use case, class and sequence diagrams, study, 22 apr, 40m  
 Customer meeting, logistic, 23 apr, 1.5h  
-TA meeting regarding diagrams, study, 23 apr, 30m
+TA meeting regarding diagrams, study, 23 apr, 30m  
 Group meeting regarding diagrams, logistic, 24 apr, 40m  
 Meeting with a couple members for the use case diagram, study, 25 apr, 2.5h  
-Upload use case diagram, documentation, 25 apr, 2m
+Upload use case diagram, documentation, 25 apr, 2m  
 Commented on issue #40 and closed, documentation, 25 apr, 5m  
 Prepared 'design documents work log', documentation, 25 apr, 10m  
 
