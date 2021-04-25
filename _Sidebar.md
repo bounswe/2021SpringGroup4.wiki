@@ -10,6 +10,7 @@
 - [Similar Domains in the Market](https://github.com/bounswe/2021SpringGroup4/wiki/Similar-Domains-in-the-Market)
 - [Mockups & Scenarios](https://github.com/bounswe/2021SpringGroup4/wiki/Mockups-&-Scenarios)
 - [Class Diagram](https://github.com/bounswe/2021SpringGroup4/wiki/Class-Diagram)
+- [Sequence Diagram](https://github.com/bounswe/2021SpringGroup4/wiki/Sequence-Diagrams)
 
 :clipboard: **Meeting Notes**<br>
 - [Meeting 1 - 26/03/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---1)<br>
