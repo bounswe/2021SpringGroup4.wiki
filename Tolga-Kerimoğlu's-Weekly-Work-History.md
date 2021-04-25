@@ -43,3 +43,10 @@ This will be the main documentation i will be updating throughout the semester a
     | `Assignment` | Had a Zoom meeting with Ece and Mert where we have written out the scenario for event creation (persona, story, action, goals, acceptance criteria) | 2 hours |
     | `Meeting` <br> `Moderation` | Attended and moderated the groups second weekly meeting where we have discussed the scenarios created by the each subgroup, discussed inconsistencies and determined a plan for mock-ups  | 1.5 hours |
     | `Assignment` | Had a Zoom meeting with Ece and Mert we have created the mockup for our scenario using Pencil Project software. I drew the mockups and shared screen. | 1.5 hours |
+* **Week of April 19th-26th**
+    | Type Of Work | Task | Duration
+    | :---: | --- | --- |
+    | `Meeting` <br> `Moderation` | Attended and moderated the groups first meeting this week, we had decided to study up on UML on our own and meet again friday after the customer meeting | 45 minutes|
+    | `Study` | Researched the Unified Modeling Language, went over the lecture slides and checked out some examples on Use Case, Class and Sequence Diagrams  | 2 hours |
+    | `Meeting` | Attended and moderated the weekly customer meeting with the TA where we have asked the questions we have compiled for the customer and also received feedback and directions on this weeks assignment  | 2.5 hours |
+    | `Assignment` | Met with Ece and Mert and created detailed Sequence Diagrams for 8 main use cases we have decided upon. | 4.5 hours
