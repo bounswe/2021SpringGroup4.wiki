@@ -118,7 +118,6 @@ _Not determined as of now._
 #### **3.1.1 User Requirements**<br>
 ##### 3.1.1.1 Sign in/up
 * **3.1.1.1.1** User shall include his/her name, username, password, e-mail during sign-up.
-* **3.1.1.1.2** User shall be able to include his/her social media accounts for sign-in alternatives during sign-up or afterwards.
 ##### 3.1.1.2 Profile
 * **3.1.1.2.1** User shall have interests with skill level, location, age and public badges shown on profile.
 * **3.1.1.2.2** User shall be able to see the private activity history.
