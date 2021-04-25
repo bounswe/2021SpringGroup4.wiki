@@ -35,12 +35,19 @@ Reordered actions on user scenario after the mockup meeting and changed a user r
 Prepared 'user scenario/mockup work.txt' document, study, 18 apr, 20m  
 Read 'Observations-Issues  Wiki isue.pdf', study, this week, 10m  
 
-**Week 5, 19 apr:** (to be done)  
+**Week 5, 19 apr:**  
 Read 'Design Patterns.pdf', 'Project Planning Part I.pdf', study, 20 apr, 30m  
 Group meeting, study, 20 apr 9:30pm, 30m  
 Read 'Software Design with Unified Modeling Langauge.pdf', study for design documents hw, 20 apr, 40m  
 Studied use case, class and sequence diagrams, study, 22 apr, 40m  
-Customer meeting, logistic, 23 apr, 2h  
-Group meeting regarding diagrams, logistic, 24 apr, duration  
+Customer meeting, logistic, 23 apr, 1.5h  
+TA meeting regarding diagrams, study, 23 apr, 30m
+Group meeting regarding diagrams, logistic, 24 apr, 40m  
+Meeting with a couple members for the use case diagram, study, 25 apr, 2.5h  
+Upload use case diagram, documentation, 25 apr, 2m
+Commented on issue #40 and closed, documentation, 25 apr, 5m  
+Prepared 'design documents work log', documentation, 25 apr, 10m  
+
+**Week 6, 26 apr:** (to be done)  
 
 task structure: task_name, work_type, date, duration
