@@ -41,3 +41,14 @@ This will be the main documentation i will be updating throughout the semester a
     | `Meeting` | Attended and moderated the groups second weekly meeting where we have discussed the scenarios created by the each subgroup, discussed inconsistencies and determined a plan for mock-ups  | 1.5 hours |
     | ` Volunteer Work` | Prepare web site to make sample for mockups. https://proje.lisederslerim.com/ | 2 hours |   
    | `Assignment` | Had a Zoom meeting with Tolga and Ece we have created the mockup for our scenario using Pencil Project software. | 1.5 hours |
+
+
+
+* **Week of April 19th-26th**
+    | Type Of Work | Task | Duration
+    | :---: | --- | --- |
+    | `Meeting` | Attended  the groups meeting this week, we had decided to study up on UML on our own and meet again friday after the customer meeting | 45 minutes|
+    | `Study` | Researched about UML | 1 hours |
+    | `Meeting` | Attended  the weekly customer meeting with the TA where we have asked the questions we have compiled for the customer and also received feedback about mockups and requirentments  | 2.5 hours |
+    | `Documentation` `Meeting` | Did some changes with Ece and Tolga about mockups and SRS according to customer meeting| 1 minutes
+    | `Assignment` | Met with Ece and Tolga and created 8 Sequence Diagrams . | 4 hours
