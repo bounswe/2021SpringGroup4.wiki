@@ -64,41 +64,41 @@ Ayşen serves as an accountant for big firms to direct their investments. She wa
 
 1. Ayşen scrolls down on Instagram and runs across an ad of ours. Downloads the app & gets in for further examination.
 2. She encounters the login screen & chooses to run a search before registration.
-<img src="https://i.resmim.net/yotZJ.png">
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/1%20-%20finding%20and%20joining%20an%20event/1.png">
 
 ### 
 
 3. She selects the sport type "tennis" from the options provided.
 4. She enters the location, and specifies a range of date and time in the form displayed. Clicks "find".
 5. She receives a list of tennis players organising a match, with corresponding dates and locations. Picks one event.
-<img src="https://i.resmim.net/yt6a8.png">
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/1%20-%20finding%20and%20joining%20an%20event/2.png">
 
 ### 
 
 6. In the event page, she notices the warning saying guests need to create a profile to apply for the events.
-<img src="https://i.resmim.net/yozgW.png">
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/1%20-%20finding%20and%20joining%20an%20event/3.png">
 
 ### 
 
 7. She finds the registration section from the user interface & creates an account.
    
-<img src="https://i.resmim.net/yoFLR.png">  <img src="https://i.resmim.net/yt22L.png"> 
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/1%20-%20finding%20and%20joining%20an%20event/4.png">  <img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/1%20-%20finding%20and%20joining%20an%20event/5.png"> 
 
 ### 
 8. She visits the main page and sees a list of suggested games in her interests w.r.t. date & location.
-<img src="https://i.resmim.net/ytI5s.png">
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/1%20-%20finding%20and%20joining%20an%20event/6.png">
 
 ### 
 9. She picks a tennis match she likes and visits the event page. Likes the event and clicks "apply".
-<img src="https://i.resmim.net/ytUXB.png">
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/1%20-%20finding%20and%20joining%20an%20event/7.png">
 
 ### 
 10. After some time, she receives a notification informing their opponent accepted their application.
 11. As event time comes closer, she receives reminders in form of notifications.
-<img src="https://i.resmim.net/ytjFy.png">
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/1%20-%20finding%20and%20joining%20an%20event/8.png">
 
 ### 
 12. Match occurs and Ayşen figures out she can grant badges to their opponent & goes with "fair play".
-<img src="https://i.resmim.net/ytxCM.png">
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/1%20-%20finding%20and%20joining%20an%20event/9.png">
 
 
