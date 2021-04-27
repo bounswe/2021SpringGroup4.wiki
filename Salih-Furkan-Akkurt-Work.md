@@ -51,5 +51,6 @@ Prepared 'design documents work log', documentation, 25 apr, 10m
 **Week 6, 26 apr:** (to be done)  
 TA meeting regarding diagrams, logistic, 27 apr, 30m  
 Group meeting, logistic, 27 apr, 20m  
+GitHub repo formatting, logistic, 27 apr, 20m  
 
 task structure: task_name, work_type, date, duration
