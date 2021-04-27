@@ -48,7 +48,7 @@ Hasan is a software engineer, waiting for his next promotion. He's a fairly soci
 
 1. Hasan is in the application homepage and clicks the button for event creation.
 
-<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/pg1.PNG?raw=true" width="900" height="600">
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/2 - creating an event/1.png" width="900" height="600">
 
 ### 
 2. In the event creation page he types in the event name.
@@ -56,23 +56,23 @@ Hasan is a software engineer, waiting for his next promotion. He's a fairly soci
 4. He enters the number of players, location, date and time in the form displayed.
 5. He clicks the "complete" button.
 
-<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/pg2_updated.png?raw=true" width="900" height="600">
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/2 - creating an event/2_updated.png" width="900" height="600">
 
 ### 
 6. He receives a pop-up which states that event creation is successful, he leaves the website/application.
 
-<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/pg3.PNG?raw=true" width="900" height="600">
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/2 - creating an event/3.png" width="900" height="600">
 
 ### 
 7. He checks his notifications from time to time to see who have applied to join the game.
 
-<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/pg4.PNG?raw=true" width="900" height="600">
-<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/pg5.PNG?raw=true" width="900" height="600">
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/2 - creating an event/4.png" width="900" height="600">
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/2 - creating an event/5.png" width="900" height="600">
 
 ### 
 8. He views the profile of the user and either accepts or rejects the user to his game by clicking on the corresponding buttons.
 
-<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/pg6_updated2.png?raw=true" width="900" height="600">
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/2 - creating an event/6_updated.png" width="900" height="600">
 
 
 ***
@@ -81,7 +81,7 @@ Hasan is a software engineer, waiting for his next promotion. He's a fairly soci
 
 1. Hasan is in the application homepage and clicks the button for event creation.
 
-<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/android_pg1.png?raw=true" width="900" height="600">
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/2 - creating an event/android_1.png" width="900" height="600">
 
 ### 
 2. In the event creation page he types in the event name.
@@ -89,19 +89,19 @@ Hasan is a software engineer, waiting for his next promotion. He's a fairly soci
 4. He enters the number of players, location, date and time in the form displayed.
 5. He clicks the "complete" button.
 
-<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/android_pg2.png?raw=true" width="900" height="600">
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/2 - creating an event/android_2.png" width="900" height="600">
 
 ### 
 6. He receives a pop-up which states that event creation is successful, he leaves the website/application.
 
-<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/android_pg3.png?raw=true" width="900" height="600">
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/2 - creating an event/android_3.png" width="900" height="600">
 
 ### 
 7. He checks his notifications from time to time to see who have applied to join the game.
 
-<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/android_pg4.png?raw=true" width="900" height="600">
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/2 - creating an event/android_4.png" width="900" height="600">
 
 ### 
 8. He views the profile of the user and either accepts or rejects the user to his game by clicking on the corresponding buttons.
 
-<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/android_pg5.png?raw=true" width="900" height="600">
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/2 - creating an event/android_5.png" width="900" height="600">
