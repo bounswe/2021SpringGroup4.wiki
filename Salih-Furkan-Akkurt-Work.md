@@ -49,5 +49,6 @@ Commented on issue #40 and closed, documentation, 25 apr, 5m
 Prepared 'design documents work log', documentation, 25 apr, 10m  
 
 **Week 6, 26 apr:** (to be done)  
+TA meeting regarding diagrams, logistic, 27 apr, 30m  
 
 task structure: task_name, work_type, date, duration
