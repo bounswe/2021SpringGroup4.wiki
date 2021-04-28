@@ -54,7 +54,7 @@ This page shows my personal efforts and works throughout the semester. And it wi
 | Type of Work | Task | Duration |
 |:------------:|------|:--------:|
 | `Meeting` |   Attended Group first Meeting on this week (20/04/2021) on Zoom and we planned things to do. First, we had decided to study up on UML on our own and meet again friday after the customer meeting   | 1 hour |
-| `Meeting` | Attended the weekly customer meeting with the TA (23/02/2021 15.00 PM ) where we have asked the questions we have compiled for the customer and also received feedback and directions | 1 hour |
+| `Meeting` | Attended the weekly customer meeting with the TA (23/04/2021 15.00 PM ) where we have asked the questions we have compiled for the customer and also received feedback and directions | 3 hour |
 | `Assignment`  | I met with Salih and Mehmet and we have created Use Case Diagrams (our weekly assignment) on LucidChart       | 3 hours |
 | `Documentation` | I uploaded the image to the github repo and I created a wiki page for Use Case Diagrams                | 1 hour |
 | `Documentation` | After the customer meeting with TA, I arranged our scenario & mockups( for finding sport equipment) on wiki page  | 2 hours |
