@@ -27,3 +27,13 @@ This page is my personal effort page. Every week my personal efforts are recorde
 * **Documentation** Creating and editing the scenerio-3 page firstly. (15 minutes)
 * **Meeting**: The second gruop meeting to discuss about subgroups scenerios and make them consistent. Also we determined the  mock-ups platform and their genereal structure. (1 hour)
 * **Assignment**: We had a meeting to determine equipment finding scenario mock-ups with Furkan and Yiğit. (1.5 hours)
+***
+# 5th Week (19-25 April):
+* **Meeting**: The first group meeting to divide the task and assign them to sub groups. (30 minutes)
+* **Resarch**: Getting familiar with use case diagrams through examples. (30 minutes)
+* **Assignment**: We had a meeting to create use case diagram with Furkan and Yiğit. (2.5 hours)
+* **Meeting** We had a custemer meeting with TA and overviewed all parts of the project. (2 hour)
+* **Documentation**: Writing the all steps in the Github use case diagram issue . (10 minutes)
+***
+# 5th Week (19-25 April):
+
