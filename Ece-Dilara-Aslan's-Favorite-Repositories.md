@@ -1,3 +1,6 @@
+
+I have searched for a few repositories and my favorites are listed below.
+
 ## [Coding Interview University](https://github.com/jwasham/coding-interview-university)
 
 This repository has a lot of information to prepare someone to a technical interview as a software engineer. Actually, some of these informations are quiet simple. However, I like to have all of them in the same page with explaining videos, notes and related books. Also, there are advices that helps someone about not just programming but also how to create a resume, what to ask to interviewer, etc. Moreover, I believe cheat sheets are quite useful.
