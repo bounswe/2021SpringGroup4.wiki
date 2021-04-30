@@ -39,3 +39,14 @@ This page is the documentation of my personal efforts, weekly.
     | `Meeting` | Attended the [group meeting](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---5) where reviewed other scenarios and discuss mockup templates | 1.5 hour |
     | `Meeting` | Attended the subgroup meeting with İrfan and Yağmur, and created [the mockup](https://github.com/bounswe/2021SpringGroup4/wiki/Scenario-1#mockup) for the scenario using Pencil Project software [issue34](https://github.com/bounswe/2021SpringGroup4/issues/34)| 2 hour |
     | `Documentation` | reviewed the user and system requirements, added new questions  | 1 hour |
+
+* **Week of April 19th-25th**
+
+    | Type Of Work | Task  | Duration
+    | :---: | --- | --- |
+    | `Meeting` | Attended the [group meeting](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---6) and discussed the class diagram, use cases, sequence diagrams and I was assigned to the class diagram.  | 1 hour |
+    | `Meeting` | Attended the PS and discussed the homework | 2 hour |
+    | `Meeting` | Attended the meeting with the assistant, got feedback for our repo and issues, discussed the homework | 2 hour |
+    | `Study` | Studied class diagrams and checks examples | 2 hour |
+    | `Meeting` | Attended the subgroup meeting with Yağmur and İrfan, created class diagram | 4 hour |
+    | `Documentation` | reviewed the questions and classified them  | 30 minutes |
