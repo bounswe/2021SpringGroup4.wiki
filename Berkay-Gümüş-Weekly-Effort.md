@@ -46,7 +46,8 @@ This page is the documentation of my personal efforts, weekly.
     | :---: | --- | --- |
     | `Meeting` | Attended the [group meeting](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---6) and discussed the class diagram, use cases, sequence diagrams and I was assigned to the class diagram.  | 1 hour |
     | `Meeting` | Attended the PS and discussed the homework | 2 hour |
-    | `Meeting` | Attended the meeting with the assistant, got feedback for our repo and issues, discussed the homework | 2 hour |
+    | `Documentation` | reviewed the questions and classified them to ask to the customer(assistant) | 30 minutes |
+    | `Meeting` | Attended the meeting with the assistant, asked our questions, got feedback for our repo and issues, discussed the homework | 2 hour |
     | `Study` | Studied class diagrams and checks examples | 2 hour |
     | `Meeting` | Attended the subgroup meeting with Yağmur and İrfan, created class diagram | 4 hour |
-    | `Documentation` | reviewed the questions and classified them  | 30 minutes |
+    
