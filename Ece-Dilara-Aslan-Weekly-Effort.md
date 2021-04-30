@@ -8,7 +8,7 @@ This is the wiki page that I document my effort week by week.
     |:------------:|------|:--------:|
     | `Meeting` | Attended first group meeting on Zoom | 1 hour |
     | `Documentation` | Edited and completed [communication plan wiki page](https://github.com/bounswe/2021SpringGroup4/wiki/Communication-Plan) | 30 minutes |
-    | `Study` | Studied git by watching suggested video | 2 hours |
+    | `Study` | Studied git by watching [suggested video](https://www.youtube.com/watch?v=1ffBJ4sVUb4&feature=youtu.be) | 2 hours |
     | `Research`<br>`Documentation` | Searched for favorite repositories and created a [wiki page](https://github.com/bounswe/2021SpringGroup4/wiki/Ece-Dilara-Aslan's-Favorite-Repositories)| 1.5 hours |
     | `Documentation` | Created [personal](https://github.com/bounswe/2021SpringGroup4/wiki/Ece-Dilara-Aslan) and effort wiki pages | 30 minutes |
 
@@ -18,24 +18,35 @@ This is the wiki page that I document my effort week by week.
     |:------------:|------|:--------:|
     | `Meeting` | Attended weekly group meeting on Zoom | 40 minutes |
     | `Research`<br>`Study` | Researched how to write a software requirements specification,<br>studied related lecture slides | 1 hour |
-    | `Meeting` | Attended group meeting on Zoom about our newly assigned project | 40 minutes |
-    | `Documentation` | Updated my personal wiki page according to template | 15 minutes |
+    | `Meeting` | Attended a group meeting on Zoom about our newly assigned project | 40 minutes |
+    | `Documentation` | Updated my personal wiki page according to the template | 15 minutes |
 
 * **Week of April 5th - 11th**
 
     | Type Of Work | Task | Duration |
     | :---: | --- | --- |
-    | `Research`<br>`Study` | Looked over system requirements of previous projects,<br>reviewed our project, thought about its system requirements and questions to be asked to the customer | 1.5 hours |
+    | `Research`<br>`Study` | Looked over system requirements of previous projects, reviewed our project, thought about its system requirements and questions to be asked to the customer | 1.5 hours |
     | `Documentation`| Created a draft of system requirements | 1.5 hours |
-    | `Meeting`<br>`Documentation` | Attended a subgroup meeting,<br>documented system requirements with Tolga and Mert | 2 hours |
-    | `Meeting`<br>`Documentation` | Attended a subgroup meeting,<br>documented glossary of our SRS together | 1 hour |
+    | `Assignment`<br>`Documentation` | Attended a subgroup meeting with Tolga and Mert, documented [system requirements](https://github.com/bounswe/2021SpringGroup4/wiki/Software-Requirements-Specification-(SRS)) of our project | 2 hours |
+    | `Assignment`<br>`Documentation` | Attended a subgroup meeting with Tolga, Yağmur, İrfan and Mehmet, documented [glossary](https://github.com/bounswe/2021SpringGroup4/wiki/Software-Requirements-Specification-(SRS)) of the SRS together | 1 hour |
 
 * **Week of April 12th - 18th**
 
     | Type Of Work | Task | Duration |
     | :---: | --- | --- |
-    | `Meeting` | Attended weekly group meeting on Zoom, discussed about the assignment and shared tasks into 3 subgroups | 40 minutes |
-    | `Meeting`<br>`Documentation` | Attended a subgroup meeting with Tolga and Mert, created [scenario 2](https://github.com/bounswe/2021SpringGroup4/wiki/Scenario-2) | 1 hour |
-    | `Meeting` | Attended a group meeting, reviewed all scenarios and made a plan for mockups | 1 hour |
-    | `Meeting`<br>`Documentation` | Attended a subgroup meeting with Tolga and Mert, created mockup for scenario 2 | 1.5 hours |
-    | `Documentation` | Added mockup to wiki page of scenario 2, made a few adjustments in that page and in SRS | 1 hour |
+    | `Meeting` | Attended weekly group meeting on Zoom, discussed about the assignment "Scenarios & Mockups" and shared tasks into 3 subgroups, got into the subgroup that deals with scenario on creating an event | 40 minutes |
+    | `Assignment`<br>`Documentation` | Attended a subgroup meeting with Tolga and Mert, created scenario on creating an event, [scenario 2](https://github.com/bounswe/2021SpringGroup4/wiki/Scenario-2) | 1 hour |
+    | `Meeting`<br>`Review` | Attended a group meeting, reviewed all scenarios and made a plan for mockups | 1 hour |
+    | `Assignment`<br>`Documentation` | Attended a subgroup meeting with Tolga and Mert, created [mockup](https://github.com/bounswe/2021SpringGroup4/wiki/Scenario-2) for scenario of our subgroup | 1.5 hours |
+    | `Documentation` | Added mockup to wiki page of our scenario, made a few adjustments in that page and in SRS | 1 hour |
+
+* **Week of April 19th - 25th**
+
+    | Type Of Work | Task | Duration |
+    | :---: | --- | --- |
+    | `Meeting` | Attended weekly group meeting on Zoom, discussed about the assignment "Design documents" and what was explained in PS | 40 minutes |
+    | `Meeting`<br>`Documentation` | Attended customer meeting with TA, asked him our on hand customer questions, received feedback about our SRS, scenarios&mockups and issues, received explanations about this week's assignment and took notes of what TA has told during the meeting | 2 hours |
+    | `Meeting` | Attended a group meeting, shared tasks into 3 subgroups, got into the subgroup that deals with sequence diagrams | 45 minutes |
+    | `Revision`<br>`Documentation` | Attended a subgroup meeting with Tolga and Mert, updated event creation and profil page of [Web mockup](https://github.com/bounswe/2021SpringGroup4/wiki/Scenario-2) and created [Android mockup](https://github.com/bounswe/2021SpringGroup4/wiki/Scenario-2) of scenario 2 according to the feedback from TA | 1.5 hours |
+    | `Research` | Did research on [how to create a sequence diagram](https://creately.com/blog/diagrams/sequence-diagram-tutorial/) and reviewed sequence diagrams of previous CMPE352 teams | 1 hour |
+    | `Assignment`<br>`Documentation` | Attended a subgroup meeting with Tolga and Mert, created [sequence diagrams](https://github.com/bounswe/2021SpringGroup4/wiki/Sequence-Diagrams) using Lucidchart and documented them on wiki | 4.5 hours |
