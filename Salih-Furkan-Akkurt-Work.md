@@ -53,5 +53,6 @@ TA meeting regarding diagrams, logistic, 27 apr, 30m
 Group meeting, logistic, 27 apr, 20m  
 GitHub repo formatting, logistic, 27 apr, 20m  
 Group meeting, logistic, 30 apr, 30m  
+Meeting with a couple members regarding the report, study, 2 may, 1.5h  
 
 task structure: task_name, work_type, date, duration
