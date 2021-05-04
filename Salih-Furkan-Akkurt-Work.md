@@ -48,11 +48,14 @@ Upload use case diagram, documentation, 25 apr, 2m
 Commented on issue #40 and closed, documentation, 25 apr, 5m  
 Prepared 'design documents work log', documentation, 25 apr, 10m  
 
-**Week 6, 26 apr:** (to be done)  
+**Week 6, 26 apr:**  
 TA meeting regarding diagrams, logistic, 27 apr, 30m  
 Group meeting, logistic, 27 apr, 20m  
 GitHub repo formatting, logistic, 27 apr, 20m  
 Group meeting, logistic, 30 apr, 30m  
 Meeting with a couple members regarding the report, study, 2 may, 1.5h  
+
+**Week 7, 3 may:** (to be done)  
+Use case diagram adjusting, study, 4 may, 15m  
 
 task structure: task_name, work_type, date, duration
