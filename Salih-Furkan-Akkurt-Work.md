@@ -56,6 +56,6 @@ Group meeting, logistic, 30 apr, 30m
 Meeting with a couple members regarding the report, study, 2 may, 1.5h  
 
 **Week 7, 3 may:** (to be done)  
-Use case diagram adjusting, study, 4 may, 15m  
+Use case diagram adjusting, study, 4 may, 30m  
 
 task structure: task_name, work_type, date, duration
