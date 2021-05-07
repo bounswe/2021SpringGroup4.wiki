@@ -57,5 +57,7 @@ Meeting with a couple members regarding the report, study, 2 may, 1.5h
 
 **Week 7, 3 may:** (to be done)  
 Use case diagram adjusting, study, 4 may, 30m  
+Use case diagram update meeting with a couple members, study, 6 may, 1.5h  
+Github repo update, logistic, 6 may, 20m  
 
 task structure: task_name, work_type, date, duration
