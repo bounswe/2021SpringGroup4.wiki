@@ -62,5 +62,6 @@ Github repo update, logistic, 6 may, 20m
 Customer meeting, logistic, 7 may, 45m  
 Read 'Project Planning Part II - Estimation.pdf', study, this week, 20m  
 Read 'Implemtantation Issues  Configuration.pdf', study, this week, 20m  
+Group meeting, logistic, 8 may, 15m  
 
 task structure: task_name, work_type, date, duration
