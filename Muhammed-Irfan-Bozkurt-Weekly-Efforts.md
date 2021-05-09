@@ -44,13 +44,25 @@ My week by week work can be tracked through this wiki page.
     | `Documentation` | Minor adjustments and additions over the requirements | 10 minutes |
 
 
-* **Week of April 19-25th**
+* **Week of April 19-26th**
 
     | Type Of Work | Task | Duration
     | :---: | --- | --- |
     | `Meeting` | Attended the meeting with the assistant in which we received feedback on mockups, requirements, and a little lecture about diagrams. | 2.5 hours |
-    | `Meeting` | Attended the group meeting where I was assigned with creating the class diagram with Yagmur & Berkay | 30 minutes |
+    | `Meeting` | Attended the group meeting with Yagmur & Berkay where I was assigned with creating the class diagram | 30 minutes |
     | `Study` | Studied class diagrams and observed examples | 3 hours |
     | `Design` | Created a class diagram considering requirements | 4 hours |
     | `Documentation` | Created the [Class Diagram](https://github.com/bounswe/2021SpringGroup4/wiki/Class-Diagram) page and put it on the sidebar | ~ 15 mins|
-    
+
+
+* **Between April 27th-March 9th**
+
+    | Type Of Work | Task | Duration
+    | :---: | --- | --- |
+    | `Meeting` | Attended the meeting with the assistant in which we received feedback and a little Q&A about the project plan and RAM | 40 mins |
+    | `Meeting` | Attended a group meeting where Berkay, Yağmur and I were assigned with creating the project plan & the RAM | 30 minutes |
+    | `Documentation` | Shortened the first scenario over assistant's feedback. Created an extra web mockup | 1.5 hours |
+    | `Design` | Made changes on [class diagram](https://github.com/bounswe/2021SpringGroup4/wiki/Class-Diagram) over assistant's feedback. | 1.5 hours |
+    | `Study` | Spent time checking work done by other team members | 30 mins |    
+
+This time period was not intense at once, but required periodic work and staying updated. The first milestone report was created in this week.
