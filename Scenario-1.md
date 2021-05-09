@@ -48,27 +48,27 @@ Ayşen serves as an accountant for big firms to direct their investments. She's 
 ## Web Mockup
 
 1. She opens the app and clicks 'Search' on the homepage.
-<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/1%20-%20finding%20and%20joining%20an%20event/homepage.png">
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/1%20-%20finding%20and%20joining%20an%20event/webhomepage.png">
 
 ### 
 
 2. She selects the sport type "tennis" from the options provided.
 3. She enters the location, and specifies a range of date and time in the form displayed. Clicks "find".
-<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/1%20-%20finding%20and%20joining%20an%20event/search.png">
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/1%20-%20finding%20and%20joining%20an%20event/websearch.png">
 
 ###
 
 4. She receives a list of tennis players organising a match, corresponding dates and locations.
-<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/1%20-%20finding%20and%20joining%20an%20event/event_select.png">
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/1%20-%20finding%20and%20joining%20an%20event/webselect.png">
 
 ### 
 
 5. She picks a tennis match she likes and visits the event page. Likes the event and clicks "apply"
-<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/1%20-%20finding%20and%20joining%20an%20event/event_page_apply.png">
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/1%20-%20finding%20and%20joining%20an%20event/webevent_page.png">
 
 ### 
 6. After some time, she receives notifications informing their opponent accepted their application or the event time coming close.
-<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/1%20-%20finding%20and%20joining%20an%20event/notifications.png">
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/1%20-%20finding%20and%20joining%20an%20event/webnotifications.png">
 
 ## Android Mockup
 
