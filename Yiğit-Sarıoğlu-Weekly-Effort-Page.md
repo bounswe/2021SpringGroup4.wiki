@@ -49,7 +49,7 @@ This page shows my personal efforts and works throughout the semester. And it wi
 | `Meeting` | We have done submeetings on slack and google-meet with  my friends to make our assignments                   | 2 hours |
 
 
-* **5th Week [April 19-26th 2021]**
+* **5th Week [April 19-25th 2021]**
 
 | Type of Work | Task | Duration |
 |:------------:|------|:--------:|
@@ -59,4 +59,29 @@ This page shows my personal efforts and works throughout the semester. And it wi
 | `Documentation` | I uploaded the image to the github repo and I created a wiki page for Use Case Diagrams                | 1 hour |
 | `Documentation` | After the customer meeting with TA, I arranged our scenario & mockups( for finding sport equipment) on wiki page  | 2 hours |
 | `Documentation` | I have done the android mockups for Scenario 3 (finding sport equipment) and uploaded to repo and created a wiki page  | 2 hours |
+
+* **6th Week [April 26th - May 2th 2021]**
+
+| Type of Work | Task | Duration |
+|:------------:|------|:--------:|
+| `Meeting` |   Attended Group first Meeting on this week (27/04/2021) on Google Meet.We talked about the work done last week and we read/study about this week's assignment ( milestone report) | 1 hour |
+| `Meeting` |   Attended Group Meeting on this week (30/04/2021) on Google Meet and we planned things to do. We divided the jobs, and we created sub-teams    | 1 hour |
+| `Research`<br>`Study` |  I have researched other milestone reports, and this week's lecture notes             | 1 hour |
+| `Meeting`  | I met with Salih Furkan and Tolga on Google Meet (02 May 2021) and we set up the overall structure, layout and design of the report       | 2 hours |
+| `Moderation` | I have opened new issues and assign them to specific person. Also I actively monitored the status of the issues      | 1 hour |
+| `Documentation` | I have done small changes (updates) on Communication plan wiki page, then I have added communication plan to our milestone report  |  30 minutes |
+
+
+
+* **7th Week [May 3th - 9th 2021]**
+
+| Type of Work | Task | Duration |
+|:------------:|------|:--------:|
+| `Documentation` | I wrote the evaluation of tools and processes on the milestone report. The changes are on the shared document we have on Google Docs.  | 1 hour |
+| `Documentation` |  Write out the list and status of deliverables for the Milestone Report 1  | 1 hours |
+| `Moderation` |    I have opened new issues and actively monitored them                          | 1 hour |
+| `Research`<br>`Study` |  I have researched/studied this week's lecture notes, Project Libre ,Project plan&Ram           | 1 hour |
+| `Meeting`  | I met with Salih Furkan and Mehmet Hilmi on Google Meet (06 May 2021). We had a meeting to update our use case diagram according to feedbacks of our teaching assistant   | 2 hours |
+| `Documentation` | We have created new Use Case Diagram using Lucidchart, then it added to our github repo and wiki page     | 1 hour |
+
 
