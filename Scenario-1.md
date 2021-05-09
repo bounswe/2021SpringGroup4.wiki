@@ -6,20 +6,18 @@
 * 28 years old
 * Lives in Etiler, Istanbul
 * Currently an economist working for an investment company.
-* She is exhausted of pandemic's remote work and wants to envolve in sports activities nearby.
-* She likes to play tennis.
+* Has been playing tennis for a while.
 
 
 ## Story
 
-Ayşen serves as an accountant for big firms to direct their investments. She wants to feel alive spending time with people through sports activities. She's been playing tennis for some time now, but all her friends are busy like her and they can share no common time to enjoy group activities. She comes across an advertisement of our application during a scroll-down on Instagram, and gets the idea she can find various partners to play tennis together. Clicks the advertisment & downloads the Android application. 
+Ayşen serves as an accountant for big firms to direct their investments. She's been playing tennis for some time, but all her friends are busy like her and they can share no common time to enjoy group activities. That's why she downloaded our application a while ago, and now she intends to find an opponent to play a 1v1 tennis match.
 
 
 ## Preconditions
 
-* Ayşen visits the application as a guest user, not registered.
-* Ayşen already possesses equipment for tennis.
-* Ayşen owns an Android system on which she can use the application.
+* Ayşen is a registered user in the system.
+* Ayşen is already logged in.
 
 
 ## Goals
@@ -30,75 +28,53 @@ Ayşen serves as an accountant for big firms to direct their investments. She wa
 
 ## Actions
 
-1. Ayşen scrolls down on Instagram and runs across an ad of ours. Downloads the app & gets in for further examination.
-2. She encounters the login screen & chooses to run a search before registration.
-3. She selects the sport type "tennis" from the options provided.
-4. She enters the location, and specifies a range of date and time in the form displayed. Clicks "find".
-5. She receives a list of tennis players organising a match, corresponding dates and locations. Picks one event.
-6. In the event page, she notices the warning saying guests need to create a profile to apply for the events.
-7. She finds the registration section from the user interface & creates an account.
-8. She visits the main page and sees a list of suggested games in her interests w.r.t. date & location.
-9. She picks a tennis match she likes and visits the event page. Likes the event and clicks "apply".
-10. After some time, she receives a notification informing their opponent accepted their application.
-11. As event time comes closer, she receives reminders in form of notifications.
-12. Match occurs and Ayşen figures out she can grant badges to their opponent & goes with "fair play".
+1. She opens the app and clicks 'Search' on the homepage.
+2. She selects the sport type "tennis" from the options provided.
+3. She enters the location, and specifies a range of date and time in the form displayed. Clicks "find".
+4. She receives a list of tennis players organising a match, corresponding dates and locations.
+5. She picks a tennis match she likes and visits the event page. Likes the event and clicks "apply".
+6. After some time, she receives notifications informing their opponent accepted their application or the event time coming close.
 
 
 ## Acceptance Criteria
 
-* **3.1.2.8.1** The system shall allow guest users to search for events based on location and areas of interest. 
-* **3.1.2.8.2** The system shall allow guest users to display events with location and time based on their search. 
-* **3.1.2.8.3** The system shall not allow guest users to apply for events. 
-* **3.1.1.1.1** User shall include his/her name, username, password, e-mail during sign-up.
-* **3.1.2.4.1** The system shall recommend users events based on their location and sports they are interested in.
 * **3.1.2.3.1** The system shall provide information about the events such as event name, location, date, sport and the number of players.
 * **3.1.1.5.3** User shall be able to apply to participate in or spectate an event.
 * **3.1.2.3.3** The system shall allow users to request joining an event.
 * **3.1.1.5.4** User shall be informed on whether he/she was accepted to the event.
 * **3.1.2.5.2** The system shall send notifications to users who are selected or not selected for a specific event.
-* **3.1.1.5.5** After the event, user shall be able to give badges defined by event creators to other people.
-* **3.1.2.6.1** The system shall allow users to give badges to others users who they have joined an event together with. 
 
 
-## Mockup
+## Android Mockup
 
-1. Ayşen scrolls down on Instagram and runs across an ad of ours. Downloads the app & gets in for further examination.
-2. She encounters the login screen & chooses to run a search before registration.
+1. She opens the app and clicks 'Search' on the homepage.
+
+### 
+
+2. She selects the sport type "tennis" from the options provided.
+3. She enters the location, and specifies a range of date and time in the form displayed. Clicks "find".
+
+###
+
+4. She receives a list of tennis players organising a match, corresponding dates and locations.
+
+
+### 
+
+5. She picks a tennis match she likes and visits the event page. Likes the event and clicks "apply"
+
+### 
+6. After some time, she receives notifications informing their opponent accepted their application or the event time coming close.
+
+
+
 <img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/1%20-%20finding%20and%20joining%20an%20event/1.png">
-
-### 
-
-3. She selects the sport type "tennis" from the options provided.
-4. She enters the location, and specifies a range of date and time in the form displayed. Clicks "find".
-5. She receives a list of tennis players organising a match, with corresponding dates and locations. Picks one event.
 <img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/1%20-%20finding%20and%20joining%20an%20event/2.png">
-
-### 
-
-6. In the event page, she notices the warning saying guests need to create a profile to apply for the events.
-<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/1%20-%20finding%20and%20joining%20an%20event/3.png">
-
-### 
-
-7. She finds the registration section from the user interface & creates an account.
-   
-<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/1%20-%20finding%20and%20joining%20an%20event/4.png">  <img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/1%20-%20finding%20and%20joining%20an%20event/5.png"> 
-
-### 
-8. She visits the main page and sees a list of suggested games in her interests w.r.t. date & location.
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/1%20-%20finding%20and%20joining%20an%20event/3.png">   
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/1%20-%20finding%20and%20joining%20an%20event/4.png">  
+<img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/1%20-%20finding%20and%20joining%20an%20event/5.png"> 
 <img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/1%20-%20finding%20and%20joining%20an%20event/6.png">
-
-### 
-9. She picks a tennis match she likes and visits the event page. Likes the event and clicks "apply".
 <img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/1%20-%20finding%20and%20joining%20an%20event/7.png">
-
-### 
-10. After some time, she receives a notification informing their opponent accepted their application.
-11. As event time comes closer, she receives reminders in form of notifications.
 <img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/1%20-%20finding%20and%20joining%20an%20event/8.png">
-
-### 
-12. Match occurs and Ayşen figures out she can grant badges to their opponent & goes with "fair play".
 <img src="https://github.com/bounswe/2021SpringGroup4/blob/master/images/mockups/1%20-%20finding%20and%20joining%20an%20event/9.png">
-
 
