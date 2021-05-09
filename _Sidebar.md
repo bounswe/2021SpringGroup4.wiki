@@ -12,6 +12,7 @@
 - [Class Diagram](https://github.com/bounswe/2021SpringGroup4/wiki/Class-Diagram)
 - [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup4/wiki/Sequence-Diagrams)
 - [Use Case Diagram](https://github.com/bounswe/2021SpringGroup4/wiki/Use-Case-Diagram)
+- [Project Plan](https://github.com/bounswe/2021SpringGroup4/wiki/Project-Plan)
 
 :clipboard: **Meeting Notes**<br>
 - [Meeting 1 - 26/03/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---1)<br>
