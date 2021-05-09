@@ -14,6 +14,7 @@
 - [Use Case Diagram](https://github.com/bounswe/2021SpringGroup4/wiki/Use-Case-Diagram)
 - [Project Plan](https://github.com/bounswe/2021SpringGroup4/wiki/Project-Plan)
 - [RAM](https://github.com/bounswe/2021SpringGroup4/wiki/Responsibility-Assignment-Matrix-(RAM))
+- [Milestone Report #1](https://github.com/bounswe/2021SpringGroup4/blob/master/deliverables/M1-Group4.pdf)
 
 :clipboard: **Meeting Notes**<br>
 - [Meeting 1 - 26/03/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---1)<br>
