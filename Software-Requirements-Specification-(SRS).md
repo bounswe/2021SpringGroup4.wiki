@@ -34,7 +34,6 @@ Table of Contents
 | Tolga Kerimoğlu, Ece Dilara Aslan, İhsan Mert Atalay | 07.04.2021 | Initial system requirements  | 1.0 |
 | Berkay Gümüş, Mehmet Hilmi Dündar, Salih Furkan Akkurt | 07.04.2021 | Initial user requirements  | 1.0 |
 | Ece Dilara Aslan, Irfan Bozkurt, Mehmet Hilmi Dündar, Tolga Kerimoğlu, Yağmur Selek | 08.04.2021 | Initial glossary | 1.0 |
-| Irfan Bozkurt | 18.04.2021 | Requirements for guest users | 1.1 |
 
 ## 1. Introduction
 
@@ -184,10 +183,6 @@ _Not determined as of now._
 * **3.1.2.7.1** The system shall allow users to block other users. 
 * **3.1.2.7.2** The system shall not allow users to view other users profiles who have blocked them.
 * **3.1.2.7.3** The system should allow users to leave comments on the events they have participated in.
-##### 3.1.2.8 Guest Users
-* **3.1.2.8.1** The system shall allow guest users to search for events based on location and areas of interest. 
-* **3.1.2.8.2** The system shall allow guest users to display events with location and time based on their search. 
-* **3.1.2.8.3** The system shall not allow guest users to apply for events. 
 
 ### 3.2 Nonfunctional Requirements
 #### **3.2.1 Availability**<br>
