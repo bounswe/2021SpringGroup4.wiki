@@ -35,5 +35,18 @@ This page is my personal effort page. Every week my personal efforts are recorde
 * **Meeting** We had a custemer meeting with TA and overviewed all parts of the project. (2 hour)
 * **Documentation**: Writing the all steps in the Github use case diagram issue . (10 minutes)
 ***
-
-
+# 6th Week (26 April-2 May):
+* **Meeting**: : In the ps hour, I share the screen and we overviewed our use case diagram with teaching assitant.
+I take note about necessary change in use case diagram.Also, the other parts are overviewed. (1 hour)
+* **Meeting** We had the first group meeting with all team and divide the task. (30 minutes)
+* **Study**: I got some necessary information about milestone report by previous projects. (20 minutes)
+* **Meeting** We had the second group meeting with all team and divide the task again after some news about project. (30 minutes)
+***
+# 7th Week (2-9 May):
+* **Assignment**: We had a meeting in google meet to change the use case diagram according to feedback of TA. (1.5 hour)
+* **Meeting**:  We had a customer meeting in google meet with TA to overwiev the new parts of project and show the final version of use
+case diagram. (45 minutes)
+* **Meeting** We had a goup meeting to evaluate ram and report. (30 minutes)
+* **Study**: I got some necessary information about ram. (20 minutes)
+* **Assignment**: We filled the spaces in the ram and report. (30 minutes)
+***
