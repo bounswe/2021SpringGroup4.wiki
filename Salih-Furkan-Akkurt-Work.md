@@ -54,14 +54,20 @@ Group meeting, logistic, 27 apr, 20m
 GitHub repo formatting, logistic, 27 apr, 20m  
 Group meeting, logistic, 30 apr, 30m  
 Meeting with a couple members regarding the report, study, 2 may, 1.5h  
+Laid out the mockups with their scenarios, the requirements with the glossary, the 'summary of work done individually' table and the table of contents in the meeting, logistic, 2 may, 1.5h  
 
-**Week 7, 3 may:** (to be done)  
+**Week 7, 3 may:**  
 Use case diagram adjusting, study, 4 may, 30m  
 Use case diagram update meeting with a couple members, study, 6 may, 1.5h  
 Github repo update, logistic, 6 may, 20m  
 Customer meeting, logistic, 7 may, 45m  
+Added my work summary to the report, 7 may, 5m  
 Read 'Project Planning Part II - Estimation.pdf', study, this week, 20m  
 Read 'Implemtantation Issues  Configuration.pdf', study, this week, 20m  
 Group meeting, logistic, 8 may, 15m  
+Filled RAM regarding my duties, logistic, 9 may, 10m  
+
+**Week 8, 10 may:** (to be done)  
+
 
 task structure: task_name, work_type, date, duration
