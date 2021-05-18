@@ -67,7 +67,10 @@ Read 'Implemtantation Issues  Configuration.pdf', study, this week, 20m
 Group meeting, logistic, 8 may, 15m  
 Filled RAM regarding my duties, logistic, 9 may, 10m  
 
-**Week 8, 10 may:** (to be done)  
-
+**Week 8, 10 may:**  
+Spring break  
+  
+**Week 9, 17 may:** (to be done)  
+Read 'Implementation Assignment for M2.pdf', study, 18 may, 5m  
 
 task structure: task_name, work_type, date, duration
