@@ -84,4 +84,13 @@ This page shows my personal efforts and works throughout the semester. And it wi
 | `Meeting`  | I met with Salih Furkan and Mehmet Hilmi on Google Meet (06 May 2021). We had a meeting to update our use case diagram according to feedbacks of our teaching assistant   | 2 hours |
 | `Documentation` | We have created new Use Case Diagram using Lucidchart, then it added to our github repo and wiki page     | 1 hour |
 
+* **8th Week [May 10th - 16th 2021]**
+
+| Type of Work | Task | Duration |
+|:------------:|------|:--------:|
+| `Spring Break` | This week we have a holiday and  I looked at what has been done in the past   | 1 hour |
+
+
+
+
 
