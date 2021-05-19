@@ -72,5 +72,6 @@ Spring break
   
 **Week 9, 17 may:** (to be done)  
 Read 'Implementation Assignment for M2.pdf', study, 18 may, 5m  
+Read 'Web Application Development with API.pdf', study, 19 may, 20m  
 
 task structure: task_name, work_type, date, duration
