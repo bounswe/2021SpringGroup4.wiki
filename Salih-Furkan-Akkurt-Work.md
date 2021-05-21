@@ -74,6 +74,6 @@ Spring break
 Read 'Implementation Assignment for M2.pdf', study, 18 may, 5m  
 Read 'Web Application Development with API.pdf', study, 19 may, 20m  
 Git PS, study, 21 may, 2h  
-Read 'Quality Assurance- Verification  Validation.ppt.pdf', study, 21 may, 30m  
+Read 'Quality Assurance- Verification  Validation.ppt.pdf' and 'Container based deployment (Dockerization).pdf', study, 21 may, 40m  
 
 task structure: task_name, work_type, date, duration
