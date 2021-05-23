@@ -70,11 +70,14 @@ Filled RAM regarding my duties, logistic, 9 may, 10m
 **Week 8, 10 may:**  
 Spring break  
   
-**Week 9, 17 may:** (to be done)  
+**Week 9, 17 may:**  
 Read 'Implementation Assignment for M2.pdf', study, 18 may, 5m  
 Read 'Web Application Development with API.pdf', study, 19 may, 20m  
 Git PS, study, 21 may, 2h  
 Read 'Quality Assurance- Verification  Validation.ppt.pdf', 'Container based deployment (Dockerization).pdf' and 'Automated Software Development - WorkflowsPipelines.pdf', study, 21 may, 50m  
 Group meeting for homework, logistic, 21 may, 20m  
+Read 'git-scm.pdf', study, 23 may, 30m  
+
+**Week 10, 24 may:** (to be done)  
 
 task structure: task_name, work_type, date, duration
