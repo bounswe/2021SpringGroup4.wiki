@@ -80,5 +80,6 @@ Read 'git-scm.pdf', study, 23 may, 30m
 
 **Week 10, 24 may:** (to be done)  
 PS, logistic, 25 may, 30m  
+Group meeting regarding the api's, logistic, 25 may, 20m  
 
 task structure: task_name, work_type, date, duration
