@@ -79,5 +79,6 @@ Group meeting for homework, logistic, 21 may, 20m
 Read 'git-scm.pdf', study, 23 may, 30m  
 
 **Week 10, 24 may:** (to be done)  
+Git PS, logistic, 25 may, 30m  
 
 task structure: task_name, work_type, date, duration
