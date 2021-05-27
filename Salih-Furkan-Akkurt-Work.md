@@ -82,5 +82,7 @@ Read 'git-scm.pdf', study, 23 may, 30m
 PS, logistic, 25 may, 30m  
 Group meeting regarding the api's, logistic, 25 may, 20m  
 Wrote an API for a random sports arena article from Wikipedia, homework, 26 may, 1h  
+Wrote a second API for posting equipment, homework, 27 may, 1h  
+Wrote documentation for the APIS, homework, 27 may, 5m  
 
 task structure: task_name, work_type, date, duration
