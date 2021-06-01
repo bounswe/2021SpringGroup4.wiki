@@ -86,6 +86,6 @@ Wrote a second API for posting equipment, homework, 27 may, 1h
 Wrote documentation for the APIS, homework, 27 may, 5m  
 
 **Week 11, 31 may:** (to be done)  
-Read 'Automating the Software Development Workflow.pdf', study, 1 jun, 20m  
+Read 'Automating the Software Development Workflow.pdf' and 'Mock Data for Testing.pdf', study, 1 jun, 30m  
 
 task structure: task_name, work_type, date, duration
