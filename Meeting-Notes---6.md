@@ -1,6 +1,6 @@
 # 1. Meeting Details
 * **Location :** Zoom
-* **Date :** 20/04/2021
+* **Date :** 24/04/2021
 * **Time :** 21.30 (Lasted 40 mins)
 
 
