@@ -90,7 +90,21 @@ This page shows my personal efforts and works throughout the semester. And it wi
 |:------------:|------|:--------:|
 | `Spring Break` | This week we have a holiday and  I looked at what has been done in the past   | 1 hour |
 
+* **9th Week [May 17th - 23th 2021]**
 
+| Type of Work | Task | Duration |
+|:------------:|------|:--------:|
+| `Research`<br>`Study` | I have studied about web frameworks, specially Django web framework and REST    | 2 hour |
+| `Research`<br>`Study` | I have also studied lecture notes and attended PS sections    | 2 hour |
+| `Implementation`<br>`Assignment` | We have worked with Tolga and we create the initial Django app and the structure for the APIs   | 3 hour |
+| `Implementation`<br>`Assignment` | We have worked with Tolga. We created new branch and push the initial Django app to the github  | 1 hour |
 
+* **10th Week [May 24th - 30th 2021]**
+
+| Type of Work | Task | Duration |
+|:------------:|------|:--------:|
+| `Research`<br>`Study` | I have studied Django web framework and REST API    | 2 hour |
+| `Implementation`<br>`Assignment` | I have created an API for Covid Case Reports, and users could search according to country | 3 hour |
+| `Implementation`<br>`Assignment` | I clone the our latest git repo to the my local, i have initialized the git local repo,committed my changes then i have pushed all my work  | 2 hour |
 
 
