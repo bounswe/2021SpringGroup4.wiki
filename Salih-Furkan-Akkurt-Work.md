@@ -89,5 +89,6 @@ Wrote documentation for the APIS, homework, 27 may, 5m
 Read 'Automating the Software Development Workflow.pdf' and 'Mock Data for Testing.pdf', study, 1 jun, 30m  
 Created a branch 'salih' and pushed the tests of 'random_article' api there, git, 4 jun, 30m  
 Created a pull request for other members to review the code pushed so far to the 'dev' and 'salih' branches by me, git, 4 jun, 10m  
+Read 'What Really is Docker.pdf', hw study, 5 jun, 20m  
 
 task structure: task_name, work_type, date, duration
