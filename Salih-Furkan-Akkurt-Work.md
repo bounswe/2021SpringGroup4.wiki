@@ -85,10 +85,13 @@ Wrote an API for a random sports arena article from Wikipedia, homework, 26 may,
 Wrote a second API for posting equipment, homework, 27 may, 1h  
 Wrote documentation for the APIS, homework, 27 may, 5m  
 
-**Week 11, 31 may:** (to be done)  
+**Week 11, 31 may:**  
 Read 'Automating the Software Development Workflow.pdf' and 'Mock Data for Testing.pdf', study, 1 jun, 30m  
 Created a branch 'salih' and pushed the tests of 'random_article' api there, git, 4 jun, 30m  
 Created a pull request for other members to review the code pushed so far to the 'dev' and 'salih' branches by me, git, 4 jun, 10m  
 Read 'What Really is Docker.pdf' and 'How to CI_CD.pdf', hw study, 5 jun, 30m  
+Group meeting regarding the homework, study, 6 jun, 20m  
+
+**Week 12, 7 jun:** (to be done)  
 
 task structure: task_name, work_type, date, duration
