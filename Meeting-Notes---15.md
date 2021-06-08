@@ -25,7 +25,7 @@
 
 
 # 5. Discussions and Decisions 
-*   **5.1.** We talked about the APIs there is only 1 api left. Tolga completed merges for the completed APIs
+*   **5.1.** We talked about the APIs there is only 1 api left. Tolga, Yiğit and İrfan completed merges for the completed APIs
 *   **5.2.** We talked about the Frontend implementation. İhsan Mert was experienced about that so he wrote that part and explained us during meeting and suggested the parts that where we can contribute. 
 *   **5.3.** We decided to create a subgroup for the report part because we haven't started it yet. 
 *   **5.4.** We decided that deployment part should be completed tomorrow. 
