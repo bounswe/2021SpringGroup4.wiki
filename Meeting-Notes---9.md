@@ -28,6 +28,10 @@
 *   **5.1.** We decided to use Slack more active for this assignment because there are many parts and we decided that it will be better to communicate under the related channels. 
 *   **5.2.** Everyone needs to write their own work summary. For this, we opened a channel on Slack named #summary-work-done. 
 *   **5.3.** We have discussed and decided that we will split into 3 groups again and everyone wanted to stay in their same subgroups. 
+*   **5.4.**
+*   **5.5.**
+*   **5.6.**
+*   **5.7.**
 
  
 
