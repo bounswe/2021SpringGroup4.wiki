@@ -93,5 +93,7 @@ Read 'What Really is Docker.pdf' and 'How to CI_CD.pdf', hw study, 5 jun, 30m
 Group meeting regarding the homework, study, 6 jun, 20m  
 
 **Week 12, 7 jun:** (to be done)  
+Group meeting, homework, 9 jun, 20m  
+Added two APIs' documentation on our repo's api documentation md file, homework, 9 jun, 10m  
 
 task structure: task_name, work_type, date, duration
