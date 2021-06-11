@@ -9,13 +9,17 @@
 - [Questions for the Customer](https://github.com/bounswe/2021SpringGroup4/wiki/Questions-for-the-customer)
 - [Similar Domains in the Market](https://github.com/bounswe/2021SpringGroup4/wiki/Similar-Domains-in-the-Market)
 - [Mockups & Scenarios](https://github.com/bounswe/2021SpringGroup4/wiki/Mockups-&-Scenarios)
-- [Class Diagram](https://github.com/bounswe/2021SpringGroup4/wiki/Class-Diagram)
-- [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup4/wiki/Sequence-Diagrams)
-- [Use Case Diagram](https://github.com/bounswe/2021SpringGroup4/wiki/Use-Case-Diagram)
-- [Project Plan](https://github.com/bounswe/2021SpringGroup4/wiki/Project-Plan)
-- [RAM](https://github.com/bounswe/2021SpringGroup4/wiki/Responsibility-Assignment-Matrix-(RAM))
-- [Milestone Report #1](https://github.com/bounswe/2021SpringGroup4/blob/master/deliverables/M1-Group4.pdf)
-- [Milestone Report #2](https://github.com/bounswe/2021SpringGroup4/blob/master/deliverables/M2_Report_Group4.pdf)
+* UML Diagrams
+    - [Class Diagram](https://github.com/bounswe/2021SpringGroup4/wiki/Class-Diagram)
+    - [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup4/wiki/Sequence-Diagrams)
+    - [Use Case Diagram](https://github.com/bounswe/2021SpringGroup4/wiki/Use-Case-Diagram)
+* Plan Documents
+    - [Project Plan](https://github.com/bounswe/2021SpringGroup4/wiki/Project-Plan)
+    - [RAM](https://github.com/bounswe/2021SpringGroup4/wiki/Responsibility-Assignment-Matrix-(RAM))
+* Milestone Reports
+    - [Milestone Report #1](https://github.com/bounswe/2021SpringGroup4/blob/master/deliverables/M1-Group4.pdf)
+    - [Milestone Report #2](https://github.com/bounswe/2021SpringGroup4/blob/master/deliverables/M2_Report_Group4.pdf)
+* API Documentation
 
 :clipboard: **Meeting Notes**<br>
 - [Meeting 1 - 26/03/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---1)<br>
