@@ -8,7 +8,10 @@
 - [Software Requirements Specification Document](https://github.com/bounswe/2021SpringGroup4/wiki/Software-Requirements-Specification-(SRS))
 - [Questions for the Customer](https://github.com/bounswe/2021SpringGroup4/wiki/Questions-for-the-customer)
 - [Similar Domains in the Market](https://github.com/bounswe/2021SpringGroup4/wiki/Similar-Domains-in-the-Market)
-- [Mockups & Scenarios](https://github.com/bounswe/2021SpringGroup4/wiki/Mockups-&-Scenarios)
+* Mockups & Scenarios
+    - [Scenario 1 - Finding and Joining an Event](https://github.com/bounswe/2021SpringGroup4/wiki/Scenario-1)
+    - [Scenario 2 - Creating and Organizing an Event](https://github.com/bounswe/2021SpringGroup4/wiki/Scenario-2)
+    - [Scenario 3 - Finding Sport Equipment](https://github.com/bounswe/2021SpringGroup4/wiki/Scenario-3)
 * UML Diagrams
     - [Class Diagram](https://github.com/bounswe/2021SpringGroup4/wiki/Class-Diagram)
     - [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup4/wiki/Sequence-Diagrams)
@@ -20,6 +23,7 @@
     - [Milestone Report #1](https://github.com/bounswe/2021SpringGroup4/blob/master/deliverables/M1-Group4.pdf)
     - [Milestone Report #2](https://github.com/bounswe/2021SpringGroup4/blob/master/deliverables/M2_Report_Group4.pdf)
 * API Documentation
+    - [API Documentation - Practice App](https://github.com/bounswe/2021SpringGroup4/wiki/Practice-App-API-Documentation)
 
 :clipboard: **Meeting Notes**<br>
 - [Meeting 1 - 26/03/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---1)<br>
