@@ -3,7 +3,7 @@ Hi.. It's me Yiğit, I am currently a Computer Engineering student (3rd year) at
 
 ## :mage_man: Skills 
 * **Programming Languages:**  Java, Python, C, C++
-* **Tools/Frameworks:** Java Spring
+* **Tools/Frameworks:** Django, Flask , Java Spring
 * **Familiar:** Html, CSS, MySQL, Wordpress, Opencart, Arduino, Raspberry pi
 
 
