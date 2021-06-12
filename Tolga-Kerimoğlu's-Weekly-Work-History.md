@@ -51,3 +51,5 @@ This will be the main documentation i will be updating throughout the semester a
     | `Meeting` | Attended and moderated the weekly customer meeting with the TA where we have asked the questions we have compiled for the customer and also received feedback and directions on this weeks assignment  | 2.5 hours |
     | `Documentation` | Did some changes to the SRS document in alignment wih the suggestions from the TA and updated the descriptions of some issues | 30 minutes
     | `Assignment` | Met with Ece and Mert and created detailed Sequence Diagrams for 8 main use cases we have decided upon. | 4.5 hours
+
+### _The rest of the work I have done is documented in the Milestone Report 1, Milestone Report 2 aswell as the individual report submissions._
