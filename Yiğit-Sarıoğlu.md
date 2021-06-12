@@ -5,7 +5,7 @@ Hi.. It's me Yiğit, I am currently a Computer Engineering student (3rd year) at
 * **Programming Languages:**  Java, Python, C, C++
 * **Tools/Frameworks:** Django, Flask , Java Spring
 * **Familiar:** Html, CSS, MySQL, Wordpress, Opencart, Arduino, Raspberry pi, Offensive Security
-* **OS:** Kali Linux, Raspian, Ubuntu, Linux Mint, Windows
+* **OS:** Kali Linux, Raspbian, Ubuntu, Linux Mint, Windows
 
 
 ## :timer_clock: Time Track
