@@ -92,9 +92,11 @@ Created a pull request for other members to review the code pushed so far to the
 Read 'What Really is Docker.pdf' and 'How to CI_CD.pdf', hw study, 5 jun, 30m  
 Group meeting regarding the homework, study, 6 jun, 20m  
 
-**Week 12, 7 jun:** (to be done)  
+**Week 12, 7 jun:**  
 Group meeting, homework, 9 jun, 20m  
 Added two APIs' documentation on our repo's api documentation md file, homework, 9 jun, 10m  
 Added my work on the milestone report contribution section, homework, 9 jun, 5m  
+
+**Week 13, 14 jun:** (to be done)  
 
 task structure: task_name, work_type, date, duration
