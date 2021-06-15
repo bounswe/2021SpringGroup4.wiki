@@ -100,4 +100,6 @@ Added my work on the milestone report contribution section, homework, 9 jun, 5m
 **Week 13, 14 jun:**  
 Read 'Lessons Learned Brainstorming.pdf' and 'Professional  Ethical Considerations.pdf', study, 15 jun, 15m  
 
+**End of semester, 16 jun**  
+
 task structure: task_name, work_type, date, duration
