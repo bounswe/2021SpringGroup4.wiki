@@ -97,7 +97,7 @@ Group meeting, homework, 9 jun, 20m
 Added two APIs' documentation on our repo's api documentation md file, homework, 9 jun, 10m  
 Added my work on the milestone report contribution section, homework, 9 jun, 5m  
 
-**Week 13, 14 jun:** (to be done)  
-Read 'Lessons Learned Brainstorming.pdf', study, 15 jun, 5m  
+**Week 13, 14 jun:**  
+Read 'Lessons Learned Brainstorming.pdf' and 'Professional  Ethical Considerations.pdf', study, 15 jun, 15m  
 
 task structure: task_name, work_type, date, duration
