@@ -2,7 +2,7 @@
 
 At first, I feared I couldn't learn all the technologies mentioned in time. I felt like I had to learn each technology entirely to get a job done. However, as I moved forward, I saw these tools were very well-documented and could find what I sought for.
 
-I also have to mention the help of my teammates, which saved me hours all the time I had a problem. 
+I also have to mention the help of my teammates, which saved me hours most of the times I had a problem. 
 
 
 
@@ -20,7 +20,7 @@ Main thing going wrong for me would be my reports. As I was simply fully focused
 
 * We could have started to research on the technologies even earlier. We weren't late, but obviously we needed more.
 * No matter what's going on, we could have used GitHub on every action we take to keep our friends well-informed.
-* Likewise, we could have stayed connected and shared the issues we faced so we'd spent less time.
+* Likewise, everyone could have stayed connected and shared the issues they faced so we'd spent less time.
 
 **1.4. What have I learned**
 
