@@ -41,7 +41,8 @@ We are developed on using Django, docker, git, and many other tools that we use
 Git is a simple a very nice platform , lets you and others work together on projects from anywhere.
 
 
-**Links for personal pages**
+**Links for personal pages**  
+
 [Yiğit Sarıoğlu Personal](https://github.com/bounswe/2021SpringGroup4/wiki/LESSONS_LEARNED_YIGITSARIOGLU)
 
 [Yağmur Selek Personal](https://github.com/bounswe/2021SpringGroup4/wiki/Lessons_Learned_YagmurSelek)
