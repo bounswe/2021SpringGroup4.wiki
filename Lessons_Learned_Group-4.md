@@ -50,4 +50,4 @@ Git is a simple a very nice platform , lets you and others work together on proj
 
 [Tolga Kerimoğlu Personal](https://github.com/bounswe/2021SpringGroup4/wiki/Lessons_Learned_TolgaKerimoglu)
 
- 
+[Salih Furkan Akkurt Personal](https://github.com/bounswe/2021SpringGroup4/wiki/Lessons_Learned_SalihFurkanAkkurt)
