@@ -10,3 +10,4 @@ We worked in groups while everyone needed to work the same thing.(every group me
 
 1.4 What do I know that ı did not know  at the beginning of this class?
 
+ Git is a simple a very nice platdorm , lets you and others work together on projects from anywhere.
