@@ -6,6 +6,8 @@ We did not create a request for assistant meetings in the pre implementation, bu
 
 
 
+
+
 **1.2. What went wrong ?**
 
 Most of our members were very lacking in technical and tools, and we had a hard time using them and generating code at first.
