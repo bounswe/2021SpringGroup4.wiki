@@ -98,5 +98,6 @@ Added two APIs' documentation on our repo's api documentation md file, homework,
 Added my work on the milestone report contribution section, homework, 9 jun, 5m  
 
 **Week 13, 14 jun:** (to be done)  
+Read 'Lessons Learned Brainstorming.pdf', study, 15 jun, 5m  
 
 task structure: task_name, work_type, date, duration
