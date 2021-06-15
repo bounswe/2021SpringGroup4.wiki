@@ -1,5 +1,6 @@
 1.1 What went well? 
 
+Each groups does this job in correct time.
 
 1.2. What went wrong?
 
