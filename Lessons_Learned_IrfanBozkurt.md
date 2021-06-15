@@ -18,9 +18,9 @@ Main thing going wrong for me would be my reports. As I was simply fully focused
 
 **1.3. Actions we might have taken**
 
-* We could have requested a meeting from the assistant to have a clearer picture of what to do.
 * We could have started to research on the technologies even earlier. We weren't late, but obviously we needed more.
 * No matter what's going on, we could have used GitHub on every action we take to keep our friends well-informed.
+* Likewise, we could have stayed connected and shared the issues we faced so we'd spent less time.
 
 **1.4. What have I learned**
 
