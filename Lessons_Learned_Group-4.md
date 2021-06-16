@@ -43,7 +43,7 @@ Git is a simple a very nice platform , lets you and others work together on proj
 
 **Links for personal pages**  
 
-[Yiğit Sarıoğlu Personal](https://github.com/bounswe/2021SpringGroup4/wiki/LESSONS_LEARNED_YIGITSARIOGLU)
+[Yiğit Sarıoğlu Personal](https://github.com/bounswe/2021SpringGroup4/wiki/Lessons_Learned_YigitSarioglu)
 
 [Yağmur Selek Personal](https://github.com/bounswe/2021SpringGroup4/wiki/Lessons_Learned_YagmurSelek)
 
