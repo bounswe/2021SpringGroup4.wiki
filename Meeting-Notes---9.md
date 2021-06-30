@@ -28,11 +28,8 @@
 *   **5.1.** We decided to use Slack more active for this assignment because there are many parts and we decided that it will be better to communicate under the related channels. 
 *   **5.2.** Everyone needs to write their own work summary. For this, we opened a channel on Slack named #summary-work-done. 
 *   **5.3.** We have discussed and decided that we will split into 3 groups again and everyone wanted to stay in their same subgroups. 
-*   **5.4.**
-*   **5.5.**
-*   **5.6.**
-*   **5.7.**
-
+*   **5.4.** We have divided the milestone into these categories: Project Plan & Responsibility Assignment Matrix, the List and status of deliverables. Then we split these parts into the subgroups as seen in below table 
+*   **5.5.** Since these tasks requires allot of reviews and control we decided to make a meeting at May 2 or 3 according to availability of every member to review the work done so far by each individual. 
  
 
 
