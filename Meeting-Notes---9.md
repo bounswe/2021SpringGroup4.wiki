@@ -41,12 +41,7 @@
 | 1 | Everyone should summarize individually the Work Done so far| every member | 09/05/2021 | https://github.com/bounswe/2021SpringGroup4/issues/44|
 | 2 | The "Project Plan" will be created | Muhammed İrfan Bozkurt, Berkay Gümüş, Yağmur Selek | 09/05/2021 | https://github.com/bounswe/2021SpringGroup4/issues/45|
 | 3 | Create the RAM (Responsibility Assignment Matrix) and add it to the [wiki](https://github.com/bounswe/2021SpringGroup4/wiki/Responsibility-Assignment-Matrix-(RAM)) | Muhammed İrfan Bozkurt, Berkay Gümüş, Yağmur Selek | 09/05/2021 | https://github.com/bounswe/2021SpringGroup4/issues/46|
-| 4 | Create the executive summary | Tolga Kerimoğlu | 09/05/2021 | https://github.com/bounswe/2021SpringGroup4/issues/47|
-| 5 | Create the List and status of deliverables. | Yiğit Sarıoğlu| 09/05/2021 | https://github.com/bounswe/2021SpringGroup4/issues/48|
-| 6 | Create the Evaluation of Tools and Processes | Yiğit Sarıoğlu| 09/05/2021 | https://github.com/bounswe/2021SpringGroup4/issues/49|
-| 7 | Set up the layout and design | Yiğit Sarıoğlu, Tolga Kerimoğlu, Salih Furkan Akkurt| 09/05/2021 | https://github.com/bounswe/2021SpringGroup4/issues/50|
-| 8 | Create the Evaluation of Deliverables | Ece Dilara Aslan| 09/05/2021 | https://github.com/bounswe/2021SpringGroup4/issues/51|
-
+| 4 | Set up the layout and design | Yiğit Sarıoğlu, Tolga Kerimoğlu, Salih Furkan Akkurt| 09/05/2021 | https://github.com/bounswe/2021SpringGroup4/issues/50|
 
 
 
