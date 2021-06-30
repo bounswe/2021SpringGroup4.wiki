@@ -26,6 +26,7 @@
 # 5. Discussions and Decisions 
 *   **5.1.** We realized that we had a lot of questions, especially about the project plan. That's why we expect our friends who can join ps to ask these questions.
 *   **5.2.** This was a short meeting we decided to meet after the problem session that will be take place on May 4. 
+*   **5.3.** For the Milestone report and our questions; Anyone who has time should attend the problem session(04/05/21) and for those who cannot attend, they should be able to report important issues to others at the meeting. 
 
 
 # 6. Tasks
