@@ -30,7 +30,7 @@
 
 * Since Tolga and Yiğit have previously developed projects and have knowledge in this area, we decided that while the other group members were learning Django, they would create the general practice-app project at the weekend and add it to our git repo.
 
-
+* We are going to meet after the May 24th after these tasks are completed and everyone ready to start to generate code.
 
  
 
@@ -42,6 +42,7 @@
 | -----| -------------               | -------------     | ------------- | -------------- |
 | 1 | Create the initial Django app and the structure for the APIs | Yiğit Sarıoğlu, Tolga Kerimoğlu  | 24/05/2021 | https://github.com/bounswe/2021SpringGroup4/issues/53|
 | 2 | Implementation Assignment: Research & Study | everyone  | 24/05/2021 | https://github.com/bounswe/2021SpringGroup4/issues/54|
+| 3 | Configure the Django app for MySQL backend | Tolga Kerimoğlu | - | https://github.com/bounswe/2021SpringGroup4/issues/56 |
 
 
 
