@@ -43,6 +43,7 @@
 | 1 | Create the initial Django app and the structure for the APIs | Yiğit Sarıoğlu, Tolga Kerimoğlu  | 24/05/2021 | https://github.com/bounswe/2021SpringGroup4/issues/53|
 | 2 | Implementation Assignment: Research & Study | everyone  | 24/05/2021 | https://github.com/bounswe/2021SpringGroup4/issues/54|
 | 3 | Configure the Django app for MySQL backend | Tolga Kerimoğlu | - | https://github.com/bounswe/2021SpringGroup4/issues/56 |
+| 4 | Implementation Assignment: Integrate a RESTful API to the Django app | Tolga Kerimoğlu | - | https://github.com/bounswe/2021SpringGroup4/issues/56|
 
 
 
