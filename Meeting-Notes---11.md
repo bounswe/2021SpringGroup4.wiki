@@ -25,6 +25,9 @@
 
 
 # 5. Discussions and Decisions 
+
+* We examined whether we acted in accordance with the feedback given in Customer Meeting.
+
 * Those who do not complete it in RAM should complete their own parts today and act in accordance with the project plan.
 
 * Those who do not complete their personal efforts in the report should complete it by tonight.
