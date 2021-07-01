@@ -50,6 +50,7 @@
 | 5 | Create an API for creating an event  | Yağmur Selek  | 04/06/2021 | https://github.com/bounswe/2021SpringGroup4/issues/71 | 
 | 6 | Create an API about NBA Teams  | Berkay Gümüş  | 04/06/2021 | https://github.com/bounswe/2021SpringGroup4/issues/77 | 
 | 7 | Create an API about NBA Teams  | Berkay Gümüş  | 04/06/2021 | https://github.com/bounswe/2021SpringGroup4/issues/77 | 
+| 8 | Build Frontend for Practice-app | İrfan Bozkurt, Tolga Kerimoğlu, Yiğit Sarıoğlu, İhsan Mert Atalay | 07/06/2021 | https://github.com/bounswe/2021SpringGroup4/issues/84 | 
 
 
 
