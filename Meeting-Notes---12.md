@@ -4,7 +4,9 @@
 
 
 # 2. Pre Meeting
-* 
+* We decided to hold this meeting after Friday ps.
+* Everyone should read the implementation assignment and attend the meeting.
+
 
 
 # 3. Attendees 
@@ -19,11 +21,16 @@
 * Yağmur Selek
 
 # 4. Agenda
-*   **4.1.** 
+*   **4.1.** We will create our overall progress plan for Implementation Assignment.
 
 
 # 5. Discussions and Decisions 
-*   **5.1.** 
+
+* We decided to use Django and for the weekend we decided that we would be in a position to get everyone started on the project by watching Django tutorials.
+
+* Since Tolga and Yiğit have previously developed projects and have knowledge in this area, we decided that while the other group members were learning Django, they would create the general practice-app project at the weekend and add it to our git repo.
+
+
 
  
 
@@ -33,7 +40,9 @@
 
 | Task No | Task                        | Main Responsible  | Due Date      | Related issue (if exists) |
 | -----| -------------               | -------------     | ------------- | -------------- |
-| 1 | Everyone should summarize individually the Work Done so far| every member | 09/05/2021 | https://github.com/bounswe/2021SpringGroup4/issues/44|
+| 1 | Create the initial Django app and the structure for the APIs | Yiğit Sarıoğlu, Tolga Kerimoğlu  | 24/05/2021 | https://github.com/bounswe/2021SpringGroup4/issues/53|
+| 2 | Implementation Assignment: Research & Study | everyone  | 24/05/2021 | https://github.com/bounswe/2021SpringGroup4/issues/54|
+
 
 
 
