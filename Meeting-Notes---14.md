@@ -29,7 +29,17 @@
 
 # 5. Discussions and Decisions 
 
-* 
+* We are going to create a Google Docs to write Milestone 2 Report together.
+
+* Everyone is going to document about the API they have created for the report.
+
+* APIs are completed Tolga and Yiğit merged all the codes written and now just deployment part is left.
+
+* Everyone should write summary of work done individually for the report.
+
+* Everyone should check their pages after deployment.
+
+* We have created detailed issues for the report so you can find task distribution above.
 
 
 
@@ -43,7 +53,15 @@
 | 4 | Implementation Assignment: API Documentation | Everyone  | 09/06/2021 | https://github.com/bounswe/2021SpringGroup4/issues/74 |
 | 5 | Milestone Report 2: Summary Of Work Done | Everyone  | 09/06/2021 | https://github.com/bounswe/2021SpringGroup4/issues/82 |
 | 6 | Milestone Report 2 : Create the Evaluation of Tools and Processes | Yiğit Sarıoğlu, Yağmur Selek  | 09/06/2021 | https://github.com/bounswe/2021SpringGroup4/issues/86 |
-| 6Milestone Report 2 : Create the Evaluation of Tools and Processes| Yiğit Sarıoğlu, Yağmur Selek  | 09/06/2021 | https://github.com/bounswe/2021SpringGroup4/issues/86 |
+| 7 | Milestone Report 2 : Create the Evaluation of Tools and Processes| Yiğit Sarıoğlu, Yağmur Selek  | 09/06/2021 | https://github.com/bounswe/2021SpringGroup4/issues/86 |
+| 8 | Milestone Report 2: Evaluation Of Deliverables | Tolga Kerimoğlu  | 09/06/2021 | https://github.com/bounswe/2021SpringGroup4/issues/90 |
+| 9 | Project Plan Update | Berkay Gümüş  | 09/06/2021 | https://github.com/bounswe/2021SpringGroup4/issues/91 |
+
+
+
+
+
+
 
 
 
