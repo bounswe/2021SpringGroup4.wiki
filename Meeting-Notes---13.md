@@ -35,6 +35,8 @@
 * Everyone should open a separate branch from the dev branch and work there. And after pushing her/his code, she/he should throw a pull request to merge it with dev.
 
 * Pull requests should be accepted when everyone checks and comments on places they think need to be corrected and there are no problems.
+
+* Everyone should reach each other in our whatsapp group where they have problems, and for our questions about django, Yiğit opened a django channel in Slack, we can reach from there.
  
 
 
