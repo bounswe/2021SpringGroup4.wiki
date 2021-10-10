@@ -41,6 +41,7 @@
 - [Meeting 13 - 25/05/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---13)<br>
 - [Meeting 14 - 03/06/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---14)<br>
 - [Meeting 15 - 06/06/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---15)<br>
+- [Meeting 16 - 10/10/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---16)<br>
 
 
 :mag: **Research**<br>
