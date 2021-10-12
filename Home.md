@@ -22,21 +22,6 @@ We are Computer Engineering Students in Boğaziçi University who take CMPE 352 
 Plans and methods to communicate with each other : [Communication Plan](https://github.com/bounswe/2021SpringGroup4/wiki/Communication-Plan)
 
 ## :clipboard: Meeting Notes
-You can reach our meeting notes with link below.
+You can reach our meeting notes for Cmpe 451- Fall 2021 with the links below.
 
 * [Meeting Notes 1 - 26/03/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---1)
-* [Meeting Notes 2 - 30/03/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---2)
-* [Meeting Notes 3 - 03/04/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---3)
-* [Meeting Notes 4 - 13/04/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---4)
-* [Meeting Notes 5 - 16/04/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---5)
-* [Meeting Notes 6 - 20/04/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---6)
-* [Meeting Notes 7 - 23/04/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---7)
-* [Meeting Notes 8 - 27/04/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---8)
-* [Meeting Notes 9 - 30/04/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---9)
-* [Meeting Notes 10 - 02/05/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---10)
-* [Meeting Notes 11 - 08/05/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---11)
-* [Meeting Notes 12 - 21/05/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---12)
-* [Meeting Notes 13 - 25/05/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---13)
-* [Meeting Notes 14 - 03/06/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---14)
-* [Meeting Notes 15 - 06/06/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---15)
-* [Meeting Notes 16 - 10/10/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---16)
