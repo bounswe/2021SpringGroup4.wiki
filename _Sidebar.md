@@ -20,8 +20,10 @@
     - [Project Plan](https://github.com/bounswe/2021SpringGroup4/wiki/Project-Plan)
     - [RAM](https://github.com/bounswe/2021SpringGroup4/wiki/Responsibility-Assignment-Matrix-(RAM))
 * Milestone Reports
+* CMPE 352
     - [Milestone Report #1](https://github.com/bounswe/2021SpringGroup4/blob/master/deliverables/M1-Group4.pdf)
     - [Milestone Report #2](https://github.com/bounswe/2021SpringGroup4/blob/master/deliverables/M2_Report_Group4.pdf)
+* CMPE 451
 * API Documentation
     - [API Documentation - Practice App](https://github.com/bounswe/2021SpringGroup4/wiki/Practice-App-API-Documentation)
 
