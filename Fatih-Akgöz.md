@@ -1,6 +1,6 @@
 # About 
 Senior computer engineering student at Bogazici\
-Feel free to track my work on this project via [this link](https://github.com/bounswe/2021SpringGroup4/wiki/).
+Feel free to track my work on this project via [this link](https://github.com/bounswe/2021SpringGroup4/wiki/Fatih-Akg%C3%B6z-Weekly-Effort).
 # Contact
 fthakg42@gmail.com
 
