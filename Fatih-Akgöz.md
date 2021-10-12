@@ -1,0 +1,5 @@
+# About 
+Senior computer engineering student at Bogazici\
+Feel free to track my work on this project via [this link](https://github.com/bounswe/2021SpringGroup4/wiki/).
+# Contact
+fthakg42@gmail.com
