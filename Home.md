@@ -24,4 +24,4 @@ Plans and methods to communicate with each other : [Communication Plan](https://
 ## :clipboard: Meeting Notes
 You can reach our meeting notes for Cmpe 451- Fall 2021 with the links below.
 
-* [Meeting Notes 1 - 26/03/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---1)
+* [Meeting Notes 16 - 10/10/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---16)
