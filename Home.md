@@ -40,3 +40,4 @@ You can reach our meeting notes with link below.
 * [Meeting Notes 13 - 25/05/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---13)
 * [Meeting Notes 14 - 03/06/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---14)
 * [Meeting Notes 15 - 06/06/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---15)
+* [Meeting Notes 16 - 10/10/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---16)
