@@ -26,6 +26,7 @@
     - [API Documentation - Practice App](https://github.com/bounswe/2021SpringGroup4/wiki/Practice-App-API-Documentation)
 
 :clipboard: **Meeting Notes**<br>
+* CMPE 352
 - [Meeting 1 - 26/03/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---1)<br>
 - [Meeting 2 - 30/03/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---2)<br>
 - [Meeting 3 - 03/04/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---3)<br>
@@ -41,6 +42,7 @@
 - [Meeting 13 - 25/05/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---13)<br>
 - [Meeting 14 - 03/06/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---14)<br>
 - [Meeting 15 - 06/06/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---15)<br>
+* CMPE 451
 - [Meeting 16 - 10/10/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---16)<br>
 
 
