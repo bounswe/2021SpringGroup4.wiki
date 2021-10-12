@@ -1,8 +1,8 @@
 ## Description
-This page is the documentation of my personal efforts, weekly.
+This page is the documentation of my weekly effort on this project.
 
 ## History
-* **Week of March 22-28th**
+* **Week of October 9-15th**
 
     | Type Of Work | Task  | Duration
     | :---: | --- | --- |
