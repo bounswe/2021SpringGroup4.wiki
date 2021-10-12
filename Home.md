@@ -2,9 +2,8 @@
 
 ## 💯 About Us
 
-We are Computer Engineering Students in Boğaziçi University who take CMPE 352 course in Spring 2021 semester.
+We are Computer Engineering Students in Boğaziçi University who take CMPE 451 course in Spring 2021 semester.
 
-<img src="https://user-images.githubusercontent.com/52867310/112771021-4d06fc00-9032-11eb-81f0-05cf696dbd8c.jpeg" width="800" height="450">
 
 ## 🔢  Members
 
