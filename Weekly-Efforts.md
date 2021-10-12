@@ -8,3 +8,4 @@
 * [Tolga Kerimoğlu](https://github.com/bounswe/2021SpringGroup4/wiki/Tolga-Kerimo%C4%9Flu's-Weekly-Work-History)
 * [Yiğit Sarıoğlu](https://github.com/bounswe/2021SpringGroup4/wiki/Yi%C4%9Fit-Sar%C4%B1o%C4%9Flu-Weekly-Effort-Page)
 * [Yağmur Selek](https://github.com/bounswe/2021SpringGroup4/wiki/Ya%C4%9Fmur-Selek-Weekly-Effort-Page)
+* [Fatih Akgöz](https://github.com/bounswe/2021SpringGroup4/wiki/Fatih-Akg%C3%B6z-Weekly-Effort)
