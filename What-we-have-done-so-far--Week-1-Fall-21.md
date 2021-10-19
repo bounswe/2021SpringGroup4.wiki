@@ -1,6 +1,7 @@
 ## Changes in our wiki home page : 
 
 
+
 ## Issues :  
 
 [Assignment 1: Identify tasks to be done and create a backlog on the project board ](https://github.com/bounswe/2021SpringGroup4/issues/100)\
@@ -15,4 +16,4 @@
 [Indıvıdual Issue- Yağmur Selek](https://github.com/bounswe/2021SpringGroup4/issues/109)\
 [Backend: Set up the Django Rest Framework backbone and create a CRUD API for Events](https://github.com/bounswe/2021SpringGroup4/issues/111)\
 [Review and Revise the Readme Document in our repository](https://github.com/bounswe/2021SpringGroup4/issues/112)\
-[Study Android Development - Individual ](https://github.com/bounswe/2021SpringGroup4/issues/113)\
+[Study Android Development - Individual ](https://github.com/bounswe/2021SpringGroup4/issues/113)
