@@ -22,7 +22,7 @@ This page is the documentation of my weekly effort on this project.
     | Type Of Work | Task  | Duration
     | :---: | --- | --- |
     | `Development` | Created Bottom Navigation Bar and Added 3 Pages  | 4 hour |
-    | `Study` | Studied Official Android Libraries [here](developer.android.com)| 2 hour |
+    | `Study` | Studied Official Android Libraries [here](developer.android.com)| 1 hour |
 
 * **Week of November 1-7th**
 
