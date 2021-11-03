@@ -28,5 +28,7 @@ This page is the documentation of my weekly effort on this project.
 
     | Type Of Work | Task  | Duration
     | :---: | --- | --- |
-    | `Development` | Created Login Page, Login Navigation and Configured AndroidManifest File  | 4 hour |
+    | `Development` | Created Login Page, Login Navigation and Configured AndroidManifest File  | 6 hour |
+    | `Planning`| Planned the Event Feature for Android App| 30 minutes
+    | `Meeting` | Discussed the development of the Android App with mobile task force | 1 hour |
     | `Study` | Studied [Volley Library](https://developer.android.com/training/volley)| 2 hour |
