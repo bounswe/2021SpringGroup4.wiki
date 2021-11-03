@@ -29,4 +29,4 @@ This page is the documentation of my weekly effort on this project.
     | Type Of Work | Task  | Duration
     | :---: | --- | --- |
     | `Development` | Created Login Page, Login Navigation and Configured AndroidManifest File  | 4 hour |
-    | `Study` | Studied Official Android Libraries [here](developer.android.com)| 2 hour |
+    | `Study` | Studied [Volley Library](https://developer.android.com/training/volley)| 2 hour |
