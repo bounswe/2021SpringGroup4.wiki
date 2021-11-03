@@ -2,10 +2,31 @@
 This page is the documentation of my weekly effort on this project.
 
 ## History
-* **Week of October 9-15th**
+* **Week of October 11-17th**
 
     | Type Of Work | Task  | Duration
     | :---: | --- | --- |
     | `Documentation` | Created [my personal page](https://github.com/bounswe/2021SpringGroup4/wiki/Fatih-Akgöz) and this [effort page](https://github.com/bounswe/2021SpringGroup4/wiki/Fatih-Akgöz-Weekly-Effort)| 30 minutes |
     | `Meeting` | Attended the [first group meeting](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---16)  | 1 hour |
     | `Study` | Read The [Project Wiki](https://github.com/bounswe/2021SpringGroup4/wiki)| 5 hour |
+
+* **Week of October 18-24th**
+
+    | Type Of Work | Task  | Duration
+    | :---: | --- | --- |
+    | `Development` | Created android-main branch and created an Android project  | 2 hour |
+    | `Study` | Studied Official Android Libraries [here](developer.android.com)| 10 hour |
+
+* **Week of October 25-31th**
+
+    | Type Of Work | Task  | Duration
+    | :---: | --- | --- |
+    | `Development` | Created Bottom Navigation Bar and Added 3 Pages  | 4 hour |
+    | `Study` | Studied Official Android Libraries [here](developer.android.com)| 2 hour |
+
+* **Week of November 1-7th**
+
+    | Type Of Work | Task  | Duration
+    | :---: | --- | --- |
+    | `Development` | Created Login Page, Login Navigation and Configured AndroidManifest File  | 4 hour |
+    | `Study` | Studied Official Android Libraries [here](developer.android.com)| 2 hour |
