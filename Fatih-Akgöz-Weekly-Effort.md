@@ -34,7 +34,7 @@ This page is the documentation of my weekly effort on this project.
 
 * **Week of November 8-14th**
 
- | Type Of Work | Task  | Duration
- | :---: | --- | --- |
- | `Meeting` | Attended the [Android Team Meeting 1](#132)  | 1 hour |
- | `Development` | Created Event Page, Search Bar, Create Event Floating Button | 12 hour |
+    | Type Of Work | Task  | Duration
+    | :---: | --- | --- |
+    | `Meeting` | Attended the [Android Team Meeting 1](#132)  | 1 hour |
+    | `Development` | Created Event Page, Search Bar, Create Event Floating Button | 12 hour |
