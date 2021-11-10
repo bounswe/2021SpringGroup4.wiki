@@ -29,10 +29,10 @@ This page is the documentation of my weekly effort on this project.
     | Type Of Work | Task  | Duration
     | :---: | --- | --- |
     | `Development` | Created Login Page, Login Navigation and Configured AndroidManifest File  | 6 hour |
-    | `Planning`| Planned the Event Feature for Android App| 30 minutes
+    | `Planning`| Planned the Event Feature for Android App| 30 minutes|
     | `Study` | Studied Toolbar and RecyclerView| 2 hour |
 
-* **Week of November 1-7th**
+* **Week of November 8-14th**
  | Type Of Work | Task  | Duration
     | :---: | --- | --- |
 | `Meeting` | Attended the [Android Team Meeting 1](#132)  | 1 hour |
