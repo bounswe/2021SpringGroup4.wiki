@@ -1,0 +1,13 @@
+## What is React?
+React is a declarative, efficient, and flexible JavaScript library for building user interfaces. It lets you compose complex UIs from small and isolated pieces of code called “components”.
+
+## Environment Setup
+NodeJS is the platform needed for the ReactJS development. You should install [Node.js](https://nodejs.org/en/).
+
+1.After successfully installing NodeJS, we can start installing React upon it using npm. You can install ReactJS in two ways
+
+      a.Using webpack and babel.
+
+      b.Using the create-react-app command.
+
+2.I prefer the second one. Open a folder called "react" , then open command-prompt(Terminal). Write "npx create-react-app" command to the terminal.
