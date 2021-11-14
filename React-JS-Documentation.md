@@ -11,3 +11,25 @@ NodeJS is the platform needed for the ReactJS development. You should install [N
       b.Using the create-react-app command.
 
 2.I prefer the second one. Open a folder called "react" , then open command-prompt(Terminal). Write "npx create-react-app" command to the terminal.
+
+## Dockerize the backend
+ 
+Open a terminal (code\backend):
+
+`docker-compose build --no-cache`
+
+`docker-compose up`
+
+Open a new terminal:
+
+First step :  `docker-compose exec backend bash`
+
+Second step :  `python manage.py flush`
+
+Third step: `python manage.py makemigrations authentication`
+
+Fourth step: `python manage.py makemigrations events`
+
+Fifth step :  `python manage.py migrate`
+
+
