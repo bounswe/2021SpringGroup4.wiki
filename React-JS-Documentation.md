@@ -18,6 +18,8 @@ I installed some packages,so you should need them.
 
 `npm install react-router-dom@5.2.0`
 
+`npm install jwt-decode`
+
 ## Run the Server
 
 `npm start`
@@ -45,3 +47,8 @@ Fourth step: `python manage.py makemigrations events`
 Fifth step :  `python manage.py migrate`
 
 
+## CORS FIX
+
+Adding CORS headers allows your resources to be accessed on other domains. It's important you understand the implications before adding the headers, since you could be unintentionally opening up your site's private data to others.
+
+[Django Cors Headers](https://github.com/adamchainz/django-cors-headers)
