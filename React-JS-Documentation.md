@@ -12,6 +12,18 @@ NodeJS is the platform needed for the ReactJS development. You should install [N
 
 2.I prefer the second one. Open a folder called "react" , then open command-prompt(Terminal). Write "npx create-react-app" command to the terminal.
 
+## Install Packages
+
+I installed some packages,so you should need them.
+
+`npm install react-router-dom@5.2.0`
+
+## Run the Server
+
+`npm start`
+
+
+
 ## Dockerize the backend
  
 Open a terminal (code\backend):
