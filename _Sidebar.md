@@ -62,6 +62,7 @@
 * [Yiğit Sarıoğlu](https://github.com/bounswe/2021SpringGroup4/wiki/Yi%C4%9Fit-Sar%C4%B1o%C4%9Flu)
 * [Yağmur Selek](https://github.com/bounswe/2021SpringGroup4/wiki/Ya%C4%9Fmur-Selek)
 * [Fatih Akgöz](https://github.com/bounswe/2021SpringGroup4/wiki/Fatih-Akg%C3%B6z)
+* [Ali Alperen Durak](https://github.com/bounswe/2021SpringGroup4/wiki/Ali-Alperen-Durak)
 
 :file_folder: **Templates**<br>
 * [Meeting Notes Template](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes-Template)
