@@ -14,6 +14,14 @@ NodeJS is the platform needed for the ReactJS development. You should install [N
 
 ## Install Packages
 
+a) Main libraries
+
+If you pull the react code from the github repos, they don't have npm libraries( node-modules folder). So first you should install libraries.
+
+`npm install`
+
+b) Auxillaries
+
 I installed some packages,so you should need them.
 
 `npm install react-router-dom@5.2.0`
