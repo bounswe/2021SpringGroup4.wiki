@@ -1,7 +1,7 @@
 ## Description
 This is the wiki page that I document my effort week by week.
 
-## History
+## CMPE352 History
 * **Week of March 22nd - 28th**
 
     | Type of Work | Task | Duration |
@@ -24,7 +24,7 @@ This is the wiki page that I document my effort week by week.
 * **Week of April 5th - 11th**
 
     | Type Of Work | Task | Duration |
-    | :---: | --- | --- |
+    |:------------:| ---- |:--------:|
     | `Research`<br>`Study` | Looked over system requirements of previous projects, reviewed our project, thought about its system requirements and questions to be asked to the customer | 1.5 hours |
     | `Documentation`| Created a draft of system requirements | 1.5 hours |
     | `Assignment`<br>`Documentation` | Attended a subgroup meeting with Tolga and Mert, documented [system requirements](https://github.com/bounswe/2021SpringGroup4/wiki/Software-Requirements-Specification-(SRS)) of our project | 2 hours |
@@ -33,7 +33,7 @@ This is the wiki page that I document my effort week by week.
 * **Week of April 12th - 18th**
 
     | Type Of Work | Task | Duration |
-    | :---: | --- | --- |
+    |:------------:| ---- |:--------:|
     | `Meeting` | Attended weekly group meeting on Zoom, discussed about the assignment "Scenarios & Mockups" and shared tasks into 3 subgroups, got into the subgroup that deals with scenario on creating an event | 40 minutes |
     | `Assignment`<br>`Documentation` | Attended a subgroup meeting with Tolga and Mert, created scenario on creating an event, [scenario 2](https://github.com/bounswe/2021SpringGroup4/wiki/Scenario-2) | 1 hour |
     | `Meeting`<br>`Review` | Attended a group meeting, reviewed all scenarios and made a plan for mockups | 1 hour |
@@ -43,10 +43,41 @@ This is the wiki page that I document my effort week by week.
 * **Week of April 19th - 25th**
 
     | Type Of Work | Task | Duration |
-    | :---: | --- | --- |
+    |:------------:| ---- |:--------:|
     | `Meeting` | Attended weekly group meeting on Zoom, discussed about the assignment "Design documents" and what was explained in PS | 40 minutes |
     | `Meeting`<br>`Documentation` | Attended customer meeting with TA, asked him our on hand customer questions, received feedback about our SRS, scenarios&mockups and issues, received explanations about this week's assignment and took notes of what TA has told during the meeting | 2 hours |
     | `Meeting` | Attended a group meeting, shared tasks into 3 subgroups, got into the subgroup that deals with sequence diagrams | 45 minutes |
     | `Revision`<br>`Documentation` | Attended a subgroup meeting with Tolga and Mert, updated event creation and profil page of [Web mockup](https://github.com/bounswe/2021SpringGroup4/wiki/Scenario-2) and created [Android mockup](https://github.com/bounswe/2021SpringGroup4/wiki/Scenario-2) of scenario 2 according to the feedback from TA | 1.5 hours |
     | `Research` | Did research on [how to create a sequence diagram](https://creately.com/blog/diagrams/sequence-diagram-tutorial/) and reviewed sequence diagrams of previous CMPE352 teams | 1 hour |
     | `Assignment`<br>`Documentation` | Attended a subgroup meeting with Tolga and Mert, created [sequence diagrams](https://github.com/bounswe/2021SpringGroup4/wiki/Sequence-Diagrams) using Lucidchart and documented them on wiki | 4.5 hours |
+
+## CMPE451 History
+* **Week of October 11th - 17th**
+
+    | Type of Work | Task | Duration | Issue | Pull Request |
+    |:------------:| ---- |:--------:|:-----:|:------------:|
+    | `Meeting` | Attended first group meeting which we decided Android, backend, frontend teams and frameworks, languages that we will use | 45 minutes | - | - |
+    | `Review` | Reviewed requirements | 1 hour | [Issue #103](https://github.com/bounswe/2021SpringGroup4/issues/103) | - |
+    
+* **Week of October 18th - 24th**
+
+    | Type of Work | Task | Duration | Issue | Pull Request |
+    |:------------:| ---- |:--------:|:-----:|:------------:|
+    | `Installation` | Downloaded and installed JDK and Android Studio | 1 hour 30 minutes | [Issue #161](https://github.com/bounswe/2021SpringGroup4/issues/161) | - |
+    | `Study` | Studied Kotlin from a [tutorial](https://www.youtube.com/watch?v=SXLmr4Qp4OM&list=WL&index=53) | 5 hours 45 minutes | [Issue #161](https://github.com/bounswe/2021SpringGroup4/issues/161) | - |
+
+* **Week of October 25th - 31st**
+
+    | Type of Work | Task | Duration | Issue | Pull Request |
+    |:------------:| ---- |:--------:|:-----:|:------------:|
+    | `Set-up` | Set up and discovered the features of Android emulator | 30 minutes | [Issue #161](https://github.com/bounswe/2021SpringGroup4/issues/161) | - |
+    | `Study` | Studied Android Studio and developed a simple app from the rest of the [tutorial](https://www.youtube.com/watch?v=SXLmr4Qp4OM&list=WL&index=53) | 4 hours 45 minutes | [Issue #161](https://github.com/bounswe/2021SpringGroup4/issues/161) | - |
+    | `Study` | Studied activities and layouts of Android development from a [tutorial](https://www.youtube.com/watch?v=0m3uvj68eoY) | 2 hours | [Issue #161](https://github.com/bounswe/2021SpringGroup4/issues/161) | - |
+
+* **Week of November 1st - 7th**
+
+    | Type of Work | Task | Duration | Issue | Pull Request |
+    |:------------:| ---- |:--------:|:-----:|:------------:|
+    | `Study` | Studied Volley library and how to connect an API in an Android app from a [tutorial](https://www.youtube.com/watch?v=xPi-z3nOcn8&t=3765s) | 7 hours | [Issue #161](https://github.com/bounswe/2021SpringGroup4/issues/161) | - |
+    | `Review` | Reviewed Fatih's code | 1 hour | - | - |
+
