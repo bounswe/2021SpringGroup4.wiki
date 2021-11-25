@@ -38,3 +38,11 @@ This page is the documentation of my weekly effort on this project.
     | :---: | --- | --- |
     | `Meeting` | Attended the [Android Team Meeting 1](#132)  | 1 hour |
     | `Development` | Created Event Page, Search Bar, Create Event Floating Button | 12 hour |
+
+* **Week of November 15-21th**
+
+    | Type Of Work | Task  | Duration
+    | :---: | --- | --- |
+    | `Meeting` | Pre-Milestone Meeting  | 1 hour |
+    | `Planning` | Milestone scenarios | 2 hour |
+    | `Development` | Final Preparation for milestone, bug fixes | 2 hour |
