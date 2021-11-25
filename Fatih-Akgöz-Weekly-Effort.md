@@ -46,3 +46,11 @@ This page is the documentation of my weekly effort on this project.
     | `Meeting` | Pre-Milestone Meeting  | 1 hour |
     | `Planning` | Milestone scenarios | 2 hour |
     | `Development` | Final Preparation for milestone, bug fixes | 2 hour |
+
+* **Week of November 22-28th**
+
+    | Type Of Work | Task  | Duration
+    | :---: | --- | --- |
+    | `Meeting` | Milestone Review Meeting  | 1 hour |
+    | `Planning` | Analysis of the requirements for Milestone 2 | 2 hour |
+    | `Development` | Backend Integration fix, Create event page | 6 hour |
