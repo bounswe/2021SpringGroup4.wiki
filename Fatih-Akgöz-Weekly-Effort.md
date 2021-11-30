@@ -53,4 +53,4 @@ This page is the documentation of my weekly effort on this project.
     | :---: | --- | --- |
     | `Meeting` | Milestone Review Meeting  | 1 hour |
     | `Planning` | Analysis of the requirements for Milestone 2 | 2 hour |
-    | `Development` | Backend Integration fix, Create event page | 6 hour |
+    | `Research` | Backend Integration fix with Volley | 2 hour |
