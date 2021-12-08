@@ -63,5 +63,10 @@ Adding CORS headers allows your resources to be accessed on other domains. It's 
 
 [Django Cors Headers](https://github.com/adamchainz/django-cors-headers)
 
+## Google Maps API - React Configuration
+
+https://tomchentw.github.io/react-google-maps/#usage--configuration
+
+
 **Open command line from folde**r : Type cmd in the file path and enter
 
