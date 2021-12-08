@@ -28,6 +28,8 @@ I installed some packages,so you should need them.
 
 `npm install jwt-decode`
 
+`npm install axios --save`
+
 ## Run the Server
 
 `npm start`
