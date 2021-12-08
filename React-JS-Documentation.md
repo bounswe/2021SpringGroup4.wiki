@@ -62,3 +62,6 @@ Fifth step :  `python manage.py migrate`
 Adding CORS headers allows your resources to be accessed on other domains. It's important you understand the implications before adding the headers, since you could be unintentionally opening up your site's private data to others.
 
 [Django Cors Headers](https://github.com/adamchainz/django-cors-headers)
+
+**Open command line from folde**r : Type cmd in the file path and enter
+
