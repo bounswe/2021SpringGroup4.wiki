@@ -12,4 +12,7 @@
 
 
 **06/12/2021 - 12/12/2021**
+- We had a weekly meeting with my teammates(frontend-team meeting). I organized and directed this meeting. At this meeting, the features planned to be made weekly were discussed, work was shared.
+-I have completed the user profile page, the user can edit profile information, add profile photo.
+- I created a google developer console account, created an API here, and enabled google's map, places, geolocation, static map etc. I have placed some of these in the project, of course it needs editing. But now all features are in working condition.
 
