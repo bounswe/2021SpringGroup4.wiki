@@ -30,6 +30,8 @@ I installed some packages,so you should need them.
 
 `npm install axios --save`
 
+`npm install --save react-google-maps`
+
 c) Google Maps Autofill 
 
 `install react-google-autocomplete`
