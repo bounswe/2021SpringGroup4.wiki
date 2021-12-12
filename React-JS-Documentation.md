@@ -32,6 +32,8 @@ I installed some packages,so you should need them.
 
 `npm install --save react-google-maps`
 
+`npm i react-comments-section`
+
 c) Google Maps Autofill 
 
 `install react-google-autocomplete`
