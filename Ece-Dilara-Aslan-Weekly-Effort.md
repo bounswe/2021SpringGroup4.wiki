@@ -81,3 +81,21 @@ This is the wiki page that I document my effort week by week.
     | `Study` | Studied Volley library and how to connect an API in an Android app from a [tutorial](https://www.youtube.com/watch?v=xPi-z3nOcn8&t=3765s) | 7 hours | [Issue #161](https://github.com/bounswe/2021SpringGroup4/issues/161) | - |
     | `Review` | Reviewed Fatih's code | 1 hour | - | - |
 
+* **Week of November 8th - 14th**
+
+    | Type of Work | Task | Duration | Issue | Pull Request |
+    |:------------:| ---- |:--------:|:-----:|:------------:|
+    | `Meeting` | Attended an Android meeting which we decided what will be done until milestone 1 and shared tasks with Fatih | 40 minutes | [Issue #132](https://github.com/bounswe/2021SpringGroup4/issues/132) | - |
+    | `Review` | Reviewed Fatih's code and discussed it with Fatih | 1 hour 15 minutes | - | - |
+    | `Installation` | Downloaded and installed docker, and run the docker image of backend | 1 hour | [Issue #130](https://github.com/bounswe/2021SpringGroup4/issues/130) | - |
+    | `Preparation` | Researched a good resource for my tasks, studied Kotlin data classes | 45 minutes | - | - |
+    | `Meeting` | Attended an Android meeting which we clarified tasks with Fatih | 40 minutes | - | - |
+    | `Meeting` | Attended a meeting which we discussed about backend connections with Fatih and Tolga | 40 minutes | [Issue #131](https://github.com/bounswe/2021SpringGroup4/issues/131) | - |
+    | `Implementation` | Created backend connection of login, register and event list functionalities, and related models | 7 hour 30 minutes | [Issue #130](https://github.com/bounswe/2021SpringGroup4/issues/130) | [Pull Request #145](https://github.com/bounswe/2021SpringGroup4/pull/145) |
+
+* **Week of November 15th - 21st**
+
+    | Type of Work | Task | Duration | Issue | Pull Request |
+    |:------------:| ---- |:--------:|:-----:|:------------:|
+    | `Implementation ` | Created backend connection of create event and search event by location functionalities, and related models | 4 hours 45 minutes | [Issue #130](https://github.com/bounswe/2021SpringGroup4/issues/130) | [Pull Request #145](https://github.com/bounswe/2021SpringGroup4/pull/145) |
+    | `Implementation ` | Added EventCreateFragment and created its UI | 1 hour | [Issue #123](https://github.com/bounswe/2021SpringGroup4/issues/123) | - |
