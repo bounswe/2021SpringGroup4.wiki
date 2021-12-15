@@ -15,4 +15,14 @@
 - We had a weekly meeting with my teammates(frontend-team meeting). I organized and directed this meeting. At this meeting, the features planned to be made weekly were discussed, work was shared.
 -I have completed the user profile page, the user can edit profile information, add profile photo.
 - I created a google developer console account, created an API here, and enabled google's map, places, geolocation, static map etc. I have placed some of these in the project, of course it needs editing. But now all features are in working condition.
+- Adding map functionality for location selection on Event Create Page. When users create an Event; 
+-Users could select a place by clicking on the map
+-Latitude and Longitude values of the adress is kept as a variable and sent to the backend
+-One of the address (from the ten ) values returned from google map is selected and sent to the backend
+
+**13/12/2021 - 19/12/2021**
+
+- We prepared for customer presentation(milestone 2) , team meetings were held and I was involved in all of these meetings, I directed some of them.
+- I completed the google map functions, I made the event create page work in an integrated way.
+- I attended the customer presentation on Tuesday, I watched the presentations of all teams. I also gave my own opinions as feedback.
 
