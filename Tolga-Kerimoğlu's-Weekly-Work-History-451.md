@@ -18,3 +18,29 @@ Mainly worked on improving the events API, adjusting it to W3C standard and addi
 (Issue: https://github.com/bounswe/2021SpringGroup4/issues/124) 
 
 (Related commit: https://github.com/bounswe/2021SpringGroup4/commit/8cfe776ce62050ad514d7792efa3fac5f3458e8f)
+
+**Week 5-6** were part of the Individual Milestone Report 1
+
+**Week 7** 
+After talking it over again with our TA and understanding it better, I implemented a new activity handler module that regulates application-wide data transfer and transforms it to abide the W3C activity stream standards. The streams are also implemented in a way that it makes implementing any ‘activity history’ functionality very easy. Got together with the backend team and walked them through a roadmap of what to accomplish before this demo and our task delegation.
+
+Related issue: https://github.com/bounswe/2021SpringGroup4/issues/176 
+Related pull requests:
+https://github.com/bounswe/2021SpringGroup4/pull/172
+https://github.com/bounswe/2021SpringGroup4/pull/163
+
+
+
+
+**Week 8**
+Worked mainly on implementing comments and docker versioning so that other backend members can control the deploy, rollback or release their own image.
+Related issue: https://github.com/bounswe/2021SpringGroup4/issues/199
+Related pull request: https://github.com/bounswe/2021SpringGroup4/pull/172
+
+**Week 9**
+Worked mainly on implementing badges on the backend. Decided upon 8 badges by browsing Wikidata. Documented the relevant endpoints and usage. 
+Related issue: https://github.com/bounswe/2021SpringGroup4/issues/184
+Related pull request: https://github.com/bounswe/2021SpringGroup4/pull/181
+
+**Week 10**
+Did a pair-programming session before the demo night with the frontend team. I went over the React code with them, fixed some bugs and guided them to implement the functionality for the demo. Also was elected to present the frontend demo as other members did not feel too comfortable I guess.
