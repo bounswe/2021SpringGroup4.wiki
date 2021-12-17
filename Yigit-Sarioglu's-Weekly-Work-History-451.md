@@ -25,4 +25,6 @@
 - We prepared for customer presentation(milestone 2) , team meetings were held and I was involved in all of these meetings, I directed some of them.
 - I completed the google map functions, I made the event create page work in an integrated way.
 - I attended the customer presentation on Tuesday, I watched the presentations of all teams. I also gave my own opinions as feedback.
+- How to write React unit testing has been worked on. Wrote a few simple unit tests and pushed them to a new branch
+- I transferred what was done on the frontend to the master branch by opening pull request. Then  I tagged.
 
