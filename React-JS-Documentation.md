@@ -77,5 +77,12 @@ Adding CORS headers allows your resources to be accessed on other domains. It's 
 https://tomchentw.github.io/react-google-maps/#usage--configuration
 
 
-**Open command line from folde**r : Type cmd in the file path and enter
+**Open command line from folder : Type cmd in the file path and enter
 
+## REACT UNIT TESTING
+
+important sources: 
+
+React Testing Library :  https://testing-library.com/docs/react-testing-library/intro/
+
+Blog :  https://kentcdodds.com/blog/common-mistakes-with-react-testing-library
