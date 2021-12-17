@@ -86,3 +86,8 @@ important sources:
 React Testing Library :  https://testing-library.com/docs/react-testing-library/intro/
 
 Blog :  https://kentcdodds.com/blog/common-mistakes-with-react-testing-library
+
+First of all, a file is created as name.test.js. Necessary tests are written to this file. 
+
+Then the command is run :
+`npm run test`
