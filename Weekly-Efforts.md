@@ -5,7 +5,7 @@
 * [Muhammed İrfan Bozkurt](https://github.com/bounswe/2021SpringGroup4/wiki/Muhammed-Irfan-Bozkurt-Weekly-Efforts)
 * [Mehmet Hilmi Dündar](https://github.com/bounswe/2021SpringGroup4/wiki/Mehmet-Hilmi-D%C3%BCndar's-Weekly-Effort)
 * [Berkay Gümüş](https://github.com/bounswe/2021SpringGroup4/wiki/Berkay-G%C3%BCm%C3%BC%C5%9F-Weekly-Effort)
-* [Tolga Kerimoğlu](https://github.com/bounswe/2021SpringGroup4/wiki/Tolga-Kerimo%C4%9Flu's-Weekly-Work-History)
+* [Tolga Kerimoğlu](https://github.com/bounswe/2021SpringGroup4/wiki/Tolga-Kerimo%C4%9Flu's-Weekly-Work-History-451)
 * [Yiğit Sarıoğlu](https://github.com/bounswe/2021SpringGroup4/wiki/Yi%C4%9Fit-Sar%C4%B1o%C4%9Flu-Weekly-Effort-Page)
 * [Yağmur Selek](https://github.com/bounswe/2021SpringGroup4/wiki/Ya%C4%9Fmur-Selek-Weekly-Effort-Page)
 * [Fatih Akgöz](https://github.com/bounswe/2021SpringGroup4/wiki/Fatih-Akg%C3%B6z-Weekly-Effort)
