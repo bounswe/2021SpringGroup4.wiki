@@ -1,5 +1,14 @@
 
 This page is my personal effort page. Every week my personal efforts are recorded in this page.
+# CMPE 451 WEEKLY EFFORTS:
+## 7th Week (15-21 Nov):
+## 8th Week (22-28 Nov):
+## 9th Week (29-5 Dec):
+## 10th Week (6-12 Dec):
+## 11th Week (13-19 Dec):
+
+
+# CMPE 352 WEEKLY EFFORTS:
 
 ## 1th Week (22-28 March):
 * **Meeting**: Group Meeting (1 hour)
