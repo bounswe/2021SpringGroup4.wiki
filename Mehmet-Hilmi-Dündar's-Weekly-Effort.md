@@ -1,11 +1,25 @@
 
 This page is my personal effort page. Every week my personal efforts are recorded in this page.
 # CMPE 451 WEEKLY EFFORTS:
-## 7th Week (15-21 Nov):
-## 8th Week (22-28 Nov):
-## 9th Week (29-5 Dec):
-## 10th Week (6-12 Dec):
-## 11th Week (13-19 Dec):
+## 6th Week (15-21 Nov):
+* **Meeting**: Group Meeting we recieved feedback from assistant about milestone1. (2 hours)
+## 7th Week (22-28 Nov):
+* **Meeting**: Group Meeting weekly group meeting. The planning the milestone2 updates (2 hours)
+* **Search**: Searching about w3c activity stream standards.(2 hours)
+* **Investigation**: İnvetigating the equipment requirements on project requirments.(30 minutes)
+## 8th Week (29-5 Dec):
+* **Meeting**: Group Meeting (2 hours)
+* **Implementation**: Implementing equipment api (5 hours)
+## 9th Week (6-12 Dec):
+* **Meeting**: Group Meeting (2 hours)
+* **Implentation**: Implementing unit tests for equipment api (2 hours) 
+* **Project**: Closing pull request which are not be used. (5 minutes) 
+## 10th Week (13-19 Dec):
+* **Demonstration**: Participating in demo session (4 hours)
+* **Documentation**: Editing the weekly effort page and adding missing weeks (45 minutes)
+* **Documentation**: Writing on group report (15 minutes)
+* **Documentation**: Writing on individual report (20 minutes)
+
 
 
 # CMPE 352 WEEKLY EFFORTS:
