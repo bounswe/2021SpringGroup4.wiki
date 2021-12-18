@@ -54,3 +54,17 @@ This page is the documentation of my weekly effort on this project.
     | `Meeting` | Milestone Review Meeting  | 1 hour |
     | `Planning` | Analysis of the requirements for Milestone 2 | 2 hour |
     | `Research` | Backend Integration fix with Volley | 2 hour |
+
+* **Week of November 29th-December 5th**
+
+    | Type Of Work | Task  | Duration
+    | :---: | --- | --- |
+    | `Development` | Backend Integration fix with Volley, Event Detail UI | 12 hour |
+    | `Research` | Google maps | 2 hour |
+
+* **Week of December 6-12th**
+
+    | Type Of Work | Task  | Duration
+    | :---: | --- | --- |
+    | `Development` | Map for creating events, Create Event UI | 15 hour |
+    | `Meeting` | Milestone Presentation preparation meeting | 1 hour |
