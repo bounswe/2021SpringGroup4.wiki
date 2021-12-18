@@ -1,5 +1,7 @@
+
 This page is my personal effort page. Every week my personal efforts are recorded in this page.
-# 1th Week (22-28 March):
+
+## 1th Week (22-28 March):
 * **Meeting**: Group Meeting (1 hour)
 * **Study**: Learning general structures of Git (2 hours)
 * **Resarch**: Searching and finding nice Github repositories (2 hours)
@@ -8,19 +10,19 @@ This page is my personal effort page. Every week my personal efforts are recorde
 * **Documentation**: Creating personal Weekly Effort Page(15 minutes)
 * **Resarch**: Finding new labels (20 minutes)
 ***
-# 2th Week (29 March- 5 April):
+## 2th Week (29 March- 5 April):
 * **Meeting**: The First Group Meeting (1 hour)
 * **Study**: Learning about requirement engineering and its applications (1.5 hours)
 * **Resarch**: Searching and selecting project (15 minutes)
 * **Documentation**: Carrying personal Favorite Repositories Page to general Favorite Repositories Page (10 minutes)
 * **Meeting**: The Second Group Meeting (1 hour)
 ***
-# 3th Week (5-11 April):
+## 3th Week (5-11 April):
 * **Meeting**: Attending the first sub group meeting to determine user requirements (1.5 hour)
 * **Study**: Learning about user requirements from project examples (1 hour)
 * **Meeting**: Attending the second sub group meeting to determine glossary part (1.5 hour)
 ***
-# 4th Week (12-18 April):
+## 4th Week (12-18 April):
 * **Meeting**: The first group meeting to determine scenerios and how we preapere the scenarios. (1 hour)
 * **Resarch**: Getting familiar with scenerios and mock-ups through examples. (30 minutes)
 * **Assignment**: We had a meeting to determine equipment finding scenario with Furkan and Yiğit. (1 hour)
@@ -28,21 +30,21 @@ This page is my personal effort page. Every week my personal efforts are recorde
 * **Meeting**: The second gruop meeting to discuss about subgroups scenerios and make them consistent. Also we determined the  mock-ups platform and their genereal structure. (1 hour)
 * **Assignment**: We had a meeting to determine equipment finding scenario mock-ups with Furkan and Yiğit. (1.5 hours)
 ***
-# 5th Week (19-25 April):
+## 5th Week (19-25 April):
 * **Meeting**: The first group meeting to divide the task and assign them to sub groups. (30 minutes)
 * **Resarch**: Getting familiar with use case diagrams through examples. (30 minutes)
 * **Assignment**: We had a meeting to create use case diagram with Furkan and Yiğit. (2.5 hours)
 * **Meeting** We had a custemer meeting with TA and overviewed all parts of the project. (2 hour)
 * **Documentation**: Writing the all steps in the Github use case diagram issue . (10 minutes)
 ***
-# 6th Week (26 April-2 May):
+## 6th Week (26 April-2 May):
 * **Meeting**: : In the ps hour, I share the screen and we overviewed our use case diagram with teaching assitant.
 I take note about necessary change in use case diagram.Also, the other parts are overviewed. (1 hour)
 * **Meeting** We had the first group meeting with all team and divide the task. (30 minutes)
 * **Study**: I got some necessary information about milestone report by previous projects. (20 minutes)
 * **Meeting** We had the second group meeting with all team and divide the task again after some news about project. (30 minutes)
 ***
-# 7th Week (2-9 May):
+## 7th Week (2-9 May):
 * **Assignment**: We had a meeting in google meet to change the use case diagram according to feedback of TA. (1.5 hour)
 * **Meeting**:  We had a customer meeting in google meet with TA to overwiev the new parts of project and show the final version of use
 case diagram. (45 minutes)
