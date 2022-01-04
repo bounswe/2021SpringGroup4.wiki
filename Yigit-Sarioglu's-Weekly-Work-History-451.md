@@ -28,3 +28,21 @@
 - How to write React unit testing has been worked on. Wrote a few simple unit tests and pushed them to a new branch
 - I transferred what was done on the frontend to the master branch by opening pull request. Then  I tagged.
 
+
+**20/12/2021 - 26/12/2021**
+-We planned for the final milestone with the friends at the backend. Additional features and problems that can be put into practice were determined, and the task was distributed accordingly. (date: 21/12/2021)
+- Unit testing in react js was researched.
+- I attended all classes and labs during the week.
+
+**27/12/2021 - 02/01/2022**
+- The equipment post page was worked on, its integration with the backend was provided. The data received from the user is processed and sent to the backend service. Also photo upload and photo preview feature added to the this page. I pushed my work to the frontend-equipment branch, continued working on this branch.
+- I did some work to list and search the equipment. I designed them as card structure to show equipments in search result. I then pushed the code to the frontend-equipment branch.
+-Likewise, a weekly frontend meeting was held, I chaired this meeting. 
+-I attended all classes and labs during the week.
+
+**03/01/2022 - 09/01/2022**
+- The last night before the final milestone, the presentation was discussed (attendeD meeting ) . And both frontend and backend teams participated in this meeting. (03/01/2022)
+- I attended final milestone exam held during the week (04/01/2022).
+- I merged the code we worked in the frontend branch, merged it to master, and tagged it.
+
+
