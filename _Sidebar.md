@@ -27,6 +27,9 @@
 * - CMPE 451
 * API Documentation
     - [API Documentation - Practice App](https://github.com/bounswe/2021SpringGroup4/wiki/Practice-App-API-Documentation)
+* Manuals
+    - User Manual
+    - [System Manual](https://github.com/bounswe/2021SpringGroup4/wiki/System-Manual)
 
 :clipboard: **Meeting Notes**<br>
 * CMPE 352
