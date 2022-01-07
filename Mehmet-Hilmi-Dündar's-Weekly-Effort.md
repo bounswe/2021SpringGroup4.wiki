@@ -21,7 +21,7 @@ This page is my personal effort page. Every week my personal efforts are recorde
 * **Documentation**: Writing on individual report (20 minutes)
 
 
-
+<br><br><br>
 # CMPE 352 WEEKLY EFFORTS:
 
 ## 1th Week (22-28 March):
