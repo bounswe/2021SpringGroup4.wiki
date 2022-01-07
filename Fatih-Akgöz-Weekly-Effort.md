@@ -68,3 +68,25 @@ This page is the documentation of my weekly effort on this project.
     | :---: | --- | --- |
     | `Development` | Map for creating events, Create Event UI | 15 hour |
     | `Meeting` | Milestone Presentation preparation meeting | 1 hour |
+
+* **Week of December 13-19th**
+
+    | Type Of Work | Task  | Duration
+    | :---: | --- | --- |
+    | `Development` | Bug fixes | 4 hour |
+    | `Meeting` | Milestone 2 review meeting | 1 hour |
+    | `Meeting` | Final Milestone planning meeting | 1 hour |
+
+* **Week of December 20-26th**
+
+    | Type Of Work | Task  | Duration
+    | :---: | --- | --- |
+    | `Development` | Filter Event Feature | 10 hour |
+    | `Meeting` | Final Milestone Presentation progress meeting | 1 hour |
+
+* **Week of December 27th-January 2nd**
+
+    | Type Of Work | Task  | Duration
+    | :---: | --- | --- |
+    | `Development` | Equipment Feature(Create, View, Filter) | 14 hour |
+    | `Meeting` | Final Milestone Presentation meeting | 1 hour |
