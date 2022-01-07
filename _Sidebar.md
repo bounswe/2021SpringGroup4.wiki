@@ -32,22 +32,32 @@
     - [System Manual](https://github.com/bounswe/2021SpringGroup4/wiki/System-Manual)
 
 :clipboard: **Meeting Notes**<br>
-- [Meeting 1](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---1)<br>
-- [Meeting 2](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---2)<br>
-- [Meeting 3](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---3)<br>
-- [Meeting 4](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---4)<br>
-- [Meeting 5](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---5)<br>
-- [Meeting 6](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---6)<br>
-- [Meeting 7](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---7)<br>
-- [Meeting 8](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---8)<br>
-- [Meeting 9](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---9)<br>
-- [Meeting 10](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---10)<br>
-- [Meeting 11](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---11)<br>
-- [Meeting 12](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---12)<br>
-- [Meeting 13](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---13)<br>
-- [Meeting 14](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---14)<br>
-- [Meeting 15](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---15)<br>
-
+* CMPE352
+    - [Meeting 1](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---1)<br>
+    - [Meeting 2](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---2)<br>
+    - [Meeting 3](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---3)<br>
+    - [Meeting 4](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---4)<br>
+    - [Meeting 5](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---5)<br>
+    - [Meeting 6](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---6)<br>
+    - [Meeting 7](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---7)<br>
+    - [Meeting 8](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---8)<br>
+    - [Meeting 9](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---9)<br>
+    - [Meeting 10](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---10)<br>
+    - [Meeting 11](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---11)<br>
+    - [Meeting 12](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---12)<br>
+    - [Meeting 13](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---13)<br>
+    - [Meeting 14](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---14)<br>
+    - [Meeting 15](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---15)<br>
+* CMPE451
+    - [Android Meeting 1](https://github.com/bounswe/2021SpringGroup4/wiki/Android-Meeting-1)
+    - [Android Meeting 2](https://github.com/bounswe/2021SpringGroup4/wiki/Android-Meeting-2)
+    - [Android Meeting 3](https://github.com/bounswe/2021SpringGroup4/wiki/Android-Meeting-3)
+    - [Android Meeting 4](https://github.com/bounswe/2021SpringGroup4/wiki/Android-Meeting-4)
+    - [Android Meeting 5](https://github.com/bounswe/2021SpringGroup4/wiki/Android-Meeting-5)
+    - [Android Meeting 6](https://github.com/bounswe/2021SpringGroup4/wiki/Android-Meeting-6)
+    - [Android Meeting 7](https://github.com/bounswe/2021SpringGroup4/wiki/Android-Meeting-7)
+    - [Android Meeting 8](https://github.com/bounswe/2021SpringGroup4/wiki/Android-Meeting-8)
+    - [Android Meeting 9](https://github.com/bounswe/2021SpringGroup4/wiki/Android-Meeting-9)
 
 :mag: **Research**<br>
 - [Git Cheatsheet](https://github.com/bounswe/2021SpringGroup4/wiki/Git-Cheatsheet)
