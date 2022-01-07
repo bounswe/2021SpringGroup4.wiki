@@ -135,3 +135,37 @@ This is the wiki page that I document my effort week by week.
     | `Implementation` | Created backend connection of create event functionality | 3 hours 30 minutes | [Issue #200](https://github.com/bounswe/2021SpringGroup4/issues/200) | [Pull Request #197](https://github.com/bounswe/2021SpringGroup4/pull/197) |
     | `Revision` | Redesigned event list and event detail pages | 1 hour 30 minutes | - | [Pull Request #197](https://github.com/bounswe/2021SpringGroup4/pull/197) |
     | `Meeting` | Attended an Android meeting which we created a scenario for milestone 2 customer presentation with Fatih | 30 minutes | - | - |
+
+* **Week of December 20th - 26th**
+
+    | Type of Work | Task | Duration | Issue | Pull Request |
+    |:------------:| ---- |:--------:|:-----:|:------------:|
+    | `Meeting` | Attended an Android meeting which we made a plan for the final milestone, prioritized and shared tasks with Fatih | 1 hour | [Issue #207](https://github.com/bounswe/2021SpringGroup4/issues/207) | - |
+    | `Implementation` | Implemented comment list functionality | 2 hours 45 minutes | [Issue #208](https://github.com/bounswe/2021SpringGroup4/issues/208) | [Pull Request #212](https://github.com/bounswe/2021SpringGroup4/pull/212) |
+    | `Implementation` | Implemented add comment functionality | 1 hour 30 minutes | [Issue #209](https://github.com/bounswe/2021SpringGroup4/issues/209) | [Pull Request #212](https://github.com/bounswe/2021SpringGroup4/pull/212) |
+    | `Implementation` | Implemented delete event functionality | 4 hours 30 minutes | [Issue #211](https://github.com/bounswe/2021SpringGroup4/issues/211) | [Pull Request #212](https://github.com/bounswe/2021SpringGroup4/pull/212) |
+    | `Implementation` | Implemented update event functionality | 4 hours | [Issue #210](https://github.com/bounswe/2021SpringGroup4/issues/210) | [Pull Request #212](https://github.com/bounswe/2021SpringGroup4/pull/212) |
+
+* **Week of December 27th - January 2nd**
+
+    | Type of Work | Task | Duration | Issue | Pull Request |
+    |:------------:| ---- |:--------:|:-----:|:------------:|
+    | `Study ` | Studied SharedViewModel | 40 minutes | - | - |
+    | `Implementation` | Implemented update event functionality (continued) | 6 hours | [Issue #210](https://github.com/bounswe/2021SpringGroup4/issues/210) | [Pull Request #212](https://github.com/bounswe/2021SpringGroup4/pull/212) |
+    | `Implementation` | Created profile page with upcoming events, applied events and badges | 7 hours | [Issue #216](https://github.com/bounswe/2021SpringGroup4/issues/216) | [Pull Request #226](https://github.com/bounswe/2021SpringGroup4/pull/226) |
+    | `Implementation` | Implemented search profile functionality | 1 hour | [Issue #216](https://github.com/bounswe/2021SpringGroup4/issues/216) | [Pull Request #226](https://github.com/bounswe/2021SpringGroup4/pull/226) |
+    | `Implementation` | Refactored event items on profile page in order to show event details when they are clicked | 1 hour | [Issue #216](https://github.com/bounswe/2021SpringGroup4/issues/216) | [Pull Request #226](https://github.com/bounswe/2021SpringGroup4/pull/226) |
+    | `Implementation` | Refactored badge items with the selected badge icons | 1 hour 45 minutes | [Issue #216](https://github.com/bounswe/2021SpringGroup4/issues/216) | [Pull Request #226](https://github.com/bounswe/2021SpringGroup4/pull/226) |
+    | `Study`<br>`Implementation` | Studied Spinner, implemented give badge functionality | 2 hours 30 minutes | [Issue #217](https://github.com/bounswe/2021SpringGroup4/issues/217) | [Pull Request #226](https://github.com/bounswe/2021SpringGroup4/pull/226) |
+
+* **Week of January 3rd - 9th**
+
+    | Type of Work | Task | Duration | Issue | Pull Request |
+    |:------------:| ---- |:--------:|:-----:|:------------:|
+    | `Review` | Reviewed Fatih's code and merged it to android-main | 1 hour | - | - |
+    | `Implementation` | Implemented log out functionality | 1 hour | [Issue #230](https://github.com/bounswe/2021SpringGroup4/issues/230) | [Pull Request #231](https://github.com/bounswe/2021SpringGroup4/pull/231) |
+    | `Review` | Reviewed Fatih's code and merged it to android-main | 1 hour 15 minutes | - | - |
+    | `Bug Fix` | Refactored event create and event update pages in order to store event create and event update information when map is opened | 4 hours | - | [Pull Request #231](https://github.com/bounswe/2021SpringGroup4/pull/231) |
+    | `Revision` | Refactored event detail and profile pages in order to keep comments and badges up-to-date | 1 hour 30 minutes | - | [Pull Request #231](https://github.com/bounswe/2021SpringGroup4/pull/231) |
+    | `Meeting` | Attended an Android meeting which we created a scenario for final milestone customer presentation with Fatih | 30 minutes | - | - |
+    | `Meeting` | Attended an Android meeting which we shared tasks of final project deliverables and created System Manual for Android with Fatih | 1 hour | - | - |
