@@ -32,24 +32,21 @@
     - [System Manual](https://github.com/bounswe/2021SpringGroup4/wiki/System-Manual)
 
 :clipboard: **Meeting Notes**<br>
-* CMPE 352
-- [Meeting 1 - 26/03/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---1)<br>
-- [Meeting 2 - 30/03/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---2)<br>
-- [Meeting 3 - 03/04/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---3)<br>
-- [Meeting 4 - 13/04/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---4)<br>
-- [Meeting 5 - 16/04/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---5)<br>
-- [Meeting 6 - 20/04/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---6)<br>
-- [Meeting 7 - 23/04/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---7)<br>
-- [Meeting 8 - 27/04/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---8)<br>
-- [Meeting 9 - 30/04/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---9)<br>
-- [Meeting 10 - 02/05/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---10)<br>
-- [Meeting 11 - 08/05/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---11)<br>
-- [Meeting 12 - 21/05/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---12)<br>
-- [Meeting 13 - 25/05/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---13)<br>
-- [Meeting 14 - 03/06/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---14)<br>
-- [Meeting 15 - 06/06/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---15)<br>
-* CMPE 451
-- [Meeting 16 - 10/10/2021](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---16)<br>
+- [Meeting 1](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---1)<br>
+- [Meeting 2](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---2)<br>
+- [Meeting 3](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---3)<br>
+- [Meeting 4](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---4)<br>
+- [Meeting 5](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---5)<br>
+- [Meeting 6](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---6)<br>
+- [Meeting 7](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---7)<br>
+- [Meeting 8](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---8)<br>
+- [Meeting 9](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---9)<br>
+- [Meeting 10](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---10)<br>
+- [Meeting 11](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---11)<br>
+- [Meeting 12](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---12)<br>
+- [Meeting 13](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---13)<br>
+- [Meeting 14](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---14)<br>
+- [Meeting 15](https://github.com/bounswe/2021SpringGroup4/wiki/Meeting-Notes---15)<br>
 
 
 :mag: **Research**<br>
