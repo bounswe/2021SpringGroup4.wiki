@@ -19,6 +19,18 @@ This page is my personal effort page. Every week my personal efforts are recorde
 * **Documentation**: Editing the weekly effort page and adding missing weeks (45 minutes)
 * **Documentation**: Writing on group report (15 minutes)
 * **Documentation**: Writing on individual report (20 minutes)
+## 11th Week (20-26 Dec):
+* **Meeting**: Group Meeting (2 hours)
+* **Implementation**: Implementing equipment api (5 hours)
+## 12th Week (27-2 Dec):
+* **Meeting**: Group Meeting (1 hour)
+* **Implentation**: Implementing new version of the equipment api(5 hours) 
+* **Documentation**: Writing documentation for the new version of equipment api(1 hours)
+* **Testing**: Implementing unit tests for new version of equipment api (2 hours)
+## 13th Week (3-8 Jan):
+* **Demonstration**: Participating in demo session (30 minutes)
+* **Documentation**: Editing the weekly effort page and adding missing weeks (30 minutes)
+* **Demonstration**: Contributing to create database dump(1 hour)
 
 
 <br><br><br>
