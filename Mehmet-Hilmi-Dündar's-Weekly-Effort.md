@@ -20,8 +20,7 @@ This page is my personal effort page. Every week my personal efforts are recorde
 * **Documentation**: Writing on group report (15 minutes)
 * **Documentation**: Writing on individual report (20 minutes)
 ## 11th Week (20-26 Dec):
-* **Meeting**: Group Meeting (2 hours)
-* **Implementation**: Implementing equipment api (5 hours)
+* **Meeting**: Group Meeting we recieved feedback from assistant about milestone2. (2 hours)
 ## 12th Week (27-2 Dec):
 * **Meeting**: Group Meeting (1 hour)
 * **Implentation**: Implementing new version of the equipment api(5 hours) 
