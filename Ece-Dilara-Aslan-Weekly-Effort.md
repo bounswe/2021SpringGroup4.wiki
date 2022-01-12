@@ -168,5 +168,6 @@ This is the wiki page that I document my effort week by week.
     | `Bug Fix` | Refactored event create and event update pages in order to store event create and event update information when map is opened | 4 hours | - | [Pull Request #231](https://github.com/bounswe/2021SpringGroup4/pull/231) |
     | `Revision` | Refactored event detail and profile pages in order to keep comments and badges up-to-date | 1 hour 30 minutes | - | [Pull Request #231](https://github.com/bounswe/2021SpringGroup4/pull/231) |
     | `Meeting` | Attended an Android meeting which we created a scenario for final milestone customer presentation with Fatih | 30 minutes | - | - |
-    | `Meeting` | Attended an Android meeting which we shared tasks of final project deliverables and created [System Manual](https://github.com/bounswe/2021SpringGroup4/wiki/System-Manual) for Android with Fatih | 1 hour | - | - |
+    | `Meeting`<br>`Documentation` | Attended an Android meeting which we shared tasks of final project deliverables and created [System Manual](https://github.com/bounswe/2021SpringGroup4/wiki/System-Manual) for Android with Fatih | 1 hour | - | - |
     | `Documentation` | Wrote Android meeting notes from the start of the semester | 2 hours | - | - |
+    | `Meeting`<br>`Documentation` | Attended an Android meeting which we created User Manual for Android, added Android user interfaces and group specific core functionality to final group report with Fatih | 2 hours 30 minutes | - | - |
