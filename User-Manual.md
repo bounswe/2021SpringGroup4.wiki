@@ -1,1 +1,0 @@
-[user manual](https://github.com/bounswe/2021SpringGroup4/blob/master/SportsHub-%20User%20Manuel%20(1).pdf)
