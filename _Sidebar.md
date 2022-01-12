@@ -27,6 +27,7 @@
 * - CMPE 451
     - [Customer Milestone Report #1](https://github.com/bounswe/2021SpringGroup4/blob/master/deliverables/Customer%20Milestone%20Report%201.pdf)
     - [Customer Milestone Report #2](https://github.com/bounswe/2021SpringGroup4/blob/master/deliverables/Customer%20Milestone%20Report%202.pdf)
+    - [Final Delivery Group Report](https://github.com/bounswe/2021SpringGroup4/blob/master/deliverables/Final%20Milestone%20Report%20-%20Group%204.pdf)
 * API Documentation
     - [API Documentation - Practice App](https://github.com/bounswe/2021SpringGroup4/wiki/Practice-App-API-Documentation)
 * Manuals
